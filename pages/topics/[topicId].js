@@ -20,9 +20,33 @@ import environmentalQuestions from '../../data/environmentalQuestions.json';
 import astronomyQuestions from '../../data/astronomyQuestions.json';
 import spaceExplorationQuestions from '../../data/spaceExplorationQuestions.json';
 import personalSafetyQuestions from '../../data/personalSafetyQuestions.json';
+import insectStudyQuestions from '../../data/insectStudyQuestions.json';
+import reptileAmphibianQuestions from '../../data/reptileAmphibianQuestions.json';
+import birdStudyQuestions from '../../data/birdStudyQuestions.json';
 
 // Topic configuration with questions data
 const topicConfig = {
+  'insect-study': {
+    title: 'Insect Study',
+    icon: '🐝',
+    subtitle: 'Explore how insects grow, signal, build, and keep the world running',
+    gradient: 'linear-gradient(135deg, #D4A017 0%, #5B3A1A 100%)',
+    questions: insectStudyQuestions
+  },
+  'reptile-amphibian-study': {
+    title: 'Reptile and Amphibian Study',
+    icon: '🐢',
+    subtitle: 'Meet snakes, lizards, turtles, frogs, and salamanders, and learn to stay safe around them',
+    gradient: 'linear-gradient(135deg, #4A7C3F 0%, #C49A3C 100%)',
+    questions: reptileAmphibianQuestions
+  },
+  'bird-study': {
+    title: 'Bird Study',
+    icon: '🐦',
+    subtitle: 'Learn how birds live, fly, sing, and how we can protect them',
+    gradient: 'linear-gradient(135deg, #2E86AB 0%, #A23B72 100%)',
+    questions: birdStudyQuestions
+  },
   'geology': {
     title: 'Geology',
     icon: '🪨',

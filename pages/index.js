@@ -10,6 +10,9 @@ const topics = [
   { id: 'nature', title: 'Nature', icon: '🌿', description: 'Explore plants, animals, ecosystems, and the natural world', questionCount: 50, color: '#27AE60', category: 'Natural Science' },
   { id: 'environmental-science', title: 'Environmental Science', icon: '🌍', description: 'Understand ecosystems, conservation, and protecting our planet', questionCount: 40, color: '#16A085', category: 'Natural Science' },
   { id: 'astronomy', title: 'Astronomy', icon: '🔭', description: 'Explore stars, planets, and the wonders of the universe', questionCount: 40, color: '#2C3E50', category: 'Natural Science' },
+  { id: 'bird-study', title: 'Bird Study', icon: '🐦', description: 'Learn how birds live, fly, sing, and how we can protect them', questionCount: 50, color: '#2E86AB', category: 'Natural Science' },
+  { id: 'reptile-amphibian-study', title: 'Reptile and Amphibian Study', icon: '🐢', description: 'Meet snakes, lizards, turtles, frogs, and salamanders, and learn to stay safe around them', questionCount: 51, color: '#4A7C3F', category: 'Natural Science' },
+  { id: 'insect-study', title: 'Insect Study', icon: '🐝', description: 'Explore how insects grow, signal, build, and keep the world running', questionCount: 50, color: '#D4A017', category: 'Natural Science' },
   
   // Space & Exploration
   { id: 'space-exploration', title: 'Space Exploration', icon: '🚀', description: 'Discover rockets, missions, and humanity\'s journey to the stars', questionCount: 40, color: '#1A1A2E', category: 'Space & Exploration' },

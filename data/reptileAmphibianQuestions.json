@@ -1,0 +1,3438 @@
+[
+  {
+    "text_segment": "Reptiles have dry skin covered in scales. They breathe with lungs their whole lives. Most lay eggs with leathery or hard shells on land, and their babies hatch looking like small adults. Snakes, lizards, turtles, and alligators are all reptiles.",
+    "question": "Explain what makes an animal a reptile",
+    "topic": "what_they_are",
+    "tiles_active": [
+      "reptiles",
+      "breathe",
+      "with lungs"
+    ],
+    "tiles_active_advanced": [
+      "reptiles",
+      "breathe",
+      "with",
+      "lungs"
+    ],
+    "order_active_beginner_1": "reptiles,breathe,with lungs",
+    "order_active_1": "reptiles,breathe,with,lungs",
+    "tiles_progressive": [
+      "reptiles",
+      "are breathing",
+      "with lungs"
+    ],
+    "tiles_progressive_advanced": [
+      "reptiles",
+      "are",
+      "breathing",
+      "with",
+      "lungs"
+    ],
+    "order_progressive_beginner_1": "reptiles,are breathing,with lungs",
+    "order_progressive_1": "reptiles,are,breathing,with,lungs",
+    "tiles_passive": [
+      "reptile bodies",
+      "are covered",
+      "in scales"
+    ],
+    "tiles_passive_advanced": [
+      "reptile",
+      "bodies",
+      "are",
+      "covered",
+      "in",
+      "scales"
+    ],
+    "order_passive_beginner_1": "reptile bodies,are covered,in scales",
+    "order_passive_1": "reptile,bodies,are,covered,in,scales",
+    "tiles_subordinate": [
+      "because their eggs have shells",
+      "reptiles",
+      "lay them on land"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "their",
+      "eggs",
+      "have",
+      "shells",
+      "reptiles",
+      "lay",
+      "them",
+      "on",
+      "land"
+    ],
+    "order_subordinate_beginner_1": "because their eggs have shells,reptiles,lay them on land",
+    "order_subordinate_1": "because,their,eggs,have,shells,reptiles,lay,them,on,land",
+    "order_subordinate_beginner_2": "reptiles,lay them on land,because their eggs have shells",
+    "order_subordinate_2": "reptiles,lay,them,on,land,because,their,eggs,have,shells"
+  },
+  {
+    "text_segment": "Amphibians have smooth, moist skin with no scales, and many of them take in air through their skin as well as their lungs. Most lay eggs without shells in water, and their young go through a big change as they grow. Frogs, toads, and salamanders are amphibians. The name means \"double life,\" because many live first in water and then on land.",
+    "question": "Explain what makes an animal an amphibian",
+    "topic": "what_they_are",
+    "tiles_active": [
+      "many amphibians",
+      "breathe",
+      "through skin"
+    ],
+    "tiles_active_advanced": [
+      "many",
+      "amphibians",
+      "breathe",
+      "through",
+      "skin"
+    ],
+    "order_active_beginner_1": "many amphibians,breathe,through skin",
+    "order_active_1": "many,amphibians,breathe,through,skin",
+    "tiles_progressive": [
+      "many amphibians",
+      "are breathing",
+      "through skin"
+    ],
+    "tiles_progressive_advanced": [
+      "many",
+      "amphibians",
+      "are",
+      "breathing",
+      "through",
+      "skin"
+    ],
+    "order_progressive_beginner_1": "many amphibians,are breathing,through skin",
+    "order_progressive_1": "many,amphibians,are,breathing,through,skin",
+    "tiles_passive": [
+      "amphibian eggs",
+      "are laid",
+      "in water"
+    ],
+    "tiles_passive_advanced": [
+      "amphibian",
+      "eggs",
+      "are",
+      "laid",
+      "in",
+      "water"
+    ],
+    "order_passive_beginner_1": "amphibian eggs,are laid,in water",
+    "order_passive_1": "amphibian,eggs,are,laid,in,water",
+    "tiles_subordinate": [
+      "because many live in water first",
+      "amphibians",
+      "have double lives"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "many",
+      "live",
+      "in",
+      "water",
+      "first",
+      "amphibians",
+      "have",
+      "double",
+      "lives"
+    ],
+    "order_subordinate_beginner_1": "because many live in water first,amphibians,have double lives",
+    "order_subordinate_1": "because,many,live,in,water,first,amphibians,have,double,lives",
+    "order_subordinate_beginner_2": "amphibians,have double lives,because many live in water first",
+    "order_subordinate_2": "amphibians,have,double,lives,because,many,live,in,water,first"
+  },
+  {
+    "text_segment": "The easiest way to tell a reptile from an amphibian is to look at the skin. Reptile skin is dry and scaly. Amphibian skin is moist and smooth. Their eggs differ too: a reptile egg has a shell and can survive on dry land, while an amphibian egg is soft and jelly-covered and must stay wet.",
+    "question": "Explain how to tell reptiles from amphibians",
+    "topic": "what_they_are",
+    "tiles_active": [
+      "shells",
+      "protect",
+      "reptile eggs"
+    ],
+    "tiles_active_advanced": [
+      "shells",
+      "protect",
+      "reptile",
+      "eggs"
+    ],
+    "order_active_beginner_1": "shells,protect,reptile eggs",
+    "order_active_1": "shells,protect,reptile,eggs",
+    "tiles_progressive": [
+      "shells",
+      "are protecting",
+      "reptile eggs"
+    ],
+    "tiles_progressive_advanced": [
+      "shells",
+      "are",
+      "protecting",
+      "reptile",
+      "eggs"
+    ],
+    "order_progressive_beginner_1": "shells,are protecting,reptile eggs",
+    "order_progressive_1": "shells,are,protecting,reptile,eggs",
+    "tiles_passive": [
+      "amphibian eggs",
+      "are covered",
+      "in jelly"
+    ],
+    "tiles_passive_advanced": [
+      "amphibian",
+      "eggs",
+      "are",
+      "covered",
+      "in",
+      "jelly"
+    ],
+    "order_passive_beginner_1": "amphibian eggs,are covered,in jelly",
+    "order_passive_1": "amphibian,eggs,are,covered,in,jelly",
+    "tiles_subordinate": [
+      "while reptile skin is dry",
+      "amphibians",
+      "stay moist"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "reptile",
+      "skin",
+      "is",
+      "dry",
+      "amphibians",
+      "stay",
+      "moist"
+    ],
+    "order_subordinate_beginner_1": "while reptile skin is dry,amphibians,stay moist",
+    "order_subordinate_1": "while,reptile,skin,is,dry,amphibians,stay,moist",
+    "order_subordinate_beginner_2": "amphibians,stay moist,while reptile skin is dry",
+    "order_subordinate_2": "amphibians,stay,moist,while,reptile,skin,is,dry"
+  },
+  {
+    "text_segment": "Reptiles and amphibians cannot make their own body heat. Their bodies take on the temperature around them, so they bask in the sun to warm up and move into shade or water to cool down. On a cold morning a lizard is slow, and on a warm afternoon it is fast.",
+    "question": "Explain how reptiles warm up",
+    "topic": "what_they_are",
+    "tiles_active": [
+      "lizards",
+      "bask",
+      "in sun"
+    ],
+    "tiles_active_advanced": [
+      "lizards",
+      "bask",
+      "in",
+      "sun"
+    ],
+    "order_active_beginner_1": "lizards,bask,in sun",
+    "order_active_1": "lizards,bask,in,sun",
+    "tiles_progressive": [
+      "lizards",
+      "are basking",
+      "in sun"
+    ],
+    "tiles_progressive_advanced": [
+      "lizards",
+      "are",
+      "basking",
+      "in",
+      "sun"
+    ],
+    "order_progressive_beginner_1": "lizards,are basking,in sun",
+    "order_progressive_1": "lizards,are,basking,in,sun",
+    "tiles_passive": [
+      "lizards",
+      "are warmed",
+      "by sun"
+    ],
+    "tiles_passive_advanced": [
+      "lizards",
+      "are",
+      "warmed",
+      "by",
+      "sun"
+    ],
+    "order_passive_beginner_1": "lizards,are warmed,by sun",
+    "order_passive_1": "lizards,are,warmed,by,sun",
+    "tiles_subordinate": [
+      "when mornings are cold",
+      "lizards",
+      "move slowly"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "mornings",
+      "are",
+      "cold",
+      "lizards",
+      "move",
+      "slowly"
+    ],
+    "order_subordinate_beginner_1": "when mornings are cold,lizards,move slowly",
+    "order_subordinate_1": "when,mornings,are,cold,lizards,move,slowly",
+    "order_subordinate_beginner_2": "lizards,move slowly,when mornings are cold",
+    "order_subordinate_2": "lizards,move,slowly,when,mornings,are,cold"
+  },
+  {
+    "text_segment": "Several hundred kinds of reptiles and amphibians live in the United States. They are found in every state, but not evenly. The warm Southeast has the most species. The deserts of the Southwest are rich in lizards and snakes. The mountains of the southern Appalachians have more kinds of salamanders than anywhere else on Earth.",
+    "question": "Explain where reptiles and amphibians live",
+    "topic": "where_they_live",
+    "tiles_active": [
+      "Southeast",
+      "has",
+      "most species"
+    ],
+    "tiles_active_advanced": [
+      "Southeast",
+      "has",
+      "most",
+      "species"
+    ],
+    "order_active_beginner_1": "Southeast,has,most species",
+    "order_active_1": "Southeast,has,most,species",
+    "tiles_progressive": [
+      "Southwest deserts",
+      "are holding",
+      "many lizards"
+    ],
+    "tiles_progressive_advanced": [
+      "Southwest",
+      "deserts",
+      "are",
+      "holding",
+      "many",
+      "lizards"
+    ],
+    "order_progressive_beginner_1": "Southwest deserts,are holding,many lizards",
+    "order_progressive_1": "Southwest,deserts,are,holding,many,lizards",
+    "tiles_passive": [
+      "salamanders",
+      "are found",
+      "in Appalachian mountains"
+    ],
+    "tiles_passive_advanced": [
+      "salamanders",
+      "are",
+      "found",
+      "in",
+      "Appalachian",
+      "mountains"
+    ],
+    "order_passive_beginner_1": "salamanders,are found,in Appalachian mountains",
+    "order_passive_1": "salamanders,are,found,in,Appalachian,mountains",
+    "tiles_subordinate": [
+      "although they live in every state",
+      "species",
+      "are spread unevenly"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "they",
+      "live",
+      "in",
+      "every",
+      "state",
+      "species",
+      "are",
+      "spread",
+      "unevenly"
+    ],
+    "order_subordinate_beginner_1": "although they live in every state,species,are spread unevenly",
+    "order_subordinate_1": "although,they,live,in,every,state,species,are,spread,unevenly",
+    "order_subordinate_beginner_2": "species,are spread unevenly,although they live in every state",
+    "order_subordinate_2": "species,are,spread,unevenly,although,they,live,in,every,state"
+  },
+  {
+    "text_segment": "To identify a reptile or amphibian, notice its size and shape, its colors and pattern, and where you found it. A stripe down the back, a pattern of blotches, or the color of the belly can tell two similar species apart. Habitat helps too, since many species live only in certain places.",
+    "question": "Explain how to identify a species",
+    "topic": "where_they_live",
+    "tiles_active": [
+      "stripes",
+      "separate",
+      "similar species"
+    ],
+    "tiles_active_advanced": [
+      "stripes",
+      "separate",
+      "similar",
+      "species"
+    ],
+    "order_active_beginner_1": "stripes,separate,similar species",
+    "order_active_1": "stripes,separate,similar,species",
+    "tiles_progressive": [
+      "stripes",
+      "are separating",
+      "similar species"
+    ],
+    "tiles_progressive_advanced": [
+      "stripes",
+      "are",
+      "separating",
+      "similar",
+      "species"
+    ],
+    "order_progressive_beginner_1": "stripes,are separating,similar species",
+    "order_progressive_1": "stripes,are,separating,similar,species",
+    "tiles_passive": [
+      "similar species",
+      "are told apart",
+      "by patterns"
+    ],
+    "tiles_passive_advanced": [
+      "similar",
+      "species",
+      "are",
+      "told",
+      "apart",
+      "by",
+      "patterns"
+    ],
+    "order_passive_beginner_1": "similar species,are told apart,by patterns",
+    "order_passive_1": "similar,species,are,told,apart,by,patterns",
+    "tiles_subordinate": [
+      "because many species need certain places",
+      "habitat",
+      "helps identification"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "many",
+      "species",
+      "need",
+      "certain",
+      "places",
+      "habitat",
+      "helps",
+      "identification"
+    ],
+    "order_subordinate_beginner_1": "because many species need certain places,habitat,helps identification",
+    "order_subordinate_1": "because,many,species,need,certain,places,habitat,helps,identification",
+    "order_subordinate_beginner_2": "habitat,helps identification,because many species need certain places",
+    "order_subordinate_2": "habitat,helps,identification,because,many,species,need,certain,places"
+  },
+  {
+    "text_segment": "Each species has its own habits. Box turtles wander through woods and fields. Painted turtles bask on logs in ponds. Garter snakes hunt in grass near water. Many salamanders spend the day hidden under logs and rocks and come out on damp nights to hunt.",
+    "question": "Describe the habits of some species",
+    "topic": "where_they_live",
+    "tiles_active": [
+      "painted turtles",
+      "bask",
+      "on logs"
+    ],
+    "tiles_active_advanced": [
+      "painted",
+      "turtles",
+      "bask",
+      "on",
+      "logs"
+    ],
+    "order_active_beginner_1": "painted turtles,bask,on logs",
+    "order_active_1": "painted,turtles,bask,on,logs",
+    "tiles_progressive": [
+      "painted turtles",
+      "are basking",
+      "on logs"
+    ],
+    "tiles_progressive_advanced": [
+      "painted",
+      "turtles",
+      "are",
+      "basking",
+      "on",
+      "logs"
+    ],
+    "order_progressive_beginner_1": "painted turtles,are basking,on logs",
+    "order_progressive_1": "painted,turtles,are,basking,on,logs",
+    "tiles_passive": [
+      "salamanders",
+      "are hidden",
+      "under logs"
+    ],
+    "tiles_passive_advanced": [
+      "salamanders",
+      "are",
+      "hidden",
+      "under",
+      "logs"
+    ],
+    "order_passive_beginner_1": "salamanders,are hidden,under logs",
+    "order_passive_1": "salamanders,are,hidden,under,logs",
+    "tiles_subordinate": [
+      "when nights are damp",
+      "salamanders",
+      "come out to hunt"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "nights",
+      "are",
+      "damp",
+      "salamanders",
+      "come",
+      "out",
+      "to",
+      "hunt"
+    ],
+    "order_subordinate_beginner_1": "when nights are damp,salamanders,come out to hunt",
+    "order_subordinate_1": "when,nights,are,damp,salamanders,come,out,to,hunt",
+    "order_subordinate_beginner_2": "salamanders,come out to hunt,when nights are damp",
+    "order_subordinate_2": "salamanders,come,out,to,hunt,when,nights,are,damp"
+  },
+  {
+    "text_segment": "An alligator has a wide, rounded snout shaped like a U. A crocodile has a narrower, pointed snout shaped like a V, and when it closes its mouth, some of its lower teeth still show. American alligators live across the Southeast. American crocodiles live only in the salty coastal waters of southern Florida, the one place both can be found.",
+    "question": "Explain how to tell alligators from crocodiles",
+    "topic": "telling_them_apart",
+    "tiles_active": [
+      "alligators",
+      "have",
+      "U-shaped snouts"
+    ],
+    "tiles_active_advanced": [
+      "alligators",
+      "have",
+      "U-shaped",
+      "snouts"
+    ],
+    "order_active_beginner_1": "alligators,have,U-shaped snouts",
+    "order_active_1": "alligators,have,U-shaped,snouts",
+    "tiles_progressive": [
+      "American crocodiles",
+      "are living",
+      "in southern Florida"
+    ],
+    "tiles_progressive_advanced": [
+      "American",
+      "crocodiles",
+      "are",
+      "living",
+      "in",
+      "southern",
+      "Florida"
+    ],
+    "order_progressive_beginner_1": "American crocodiles,are living,in southern Florida",
+    "order_progressive_1": "American,crocodiles,are,living,in,southern,Florida",
+    "tiles_passive": [
+      "lower teeth",
+      "are shown",
+      "by crocodiles"
+    ],
+    "tiles_passive_advanced": [
+      "lower",
+      "teeth",
+      "are",
+      "shown",
+      "by",
+      "crocodiles"
+    ],
+    "order_passive_beginner_1": "lower teeth,are shown,by crocodiles",
+    "order_passive_1": "lower,teeth,are,shown,by,crocodiles",
+    "tiles_subordinate": [
+      "when crocodiles close their mouths",
+      "some teeth",
+      "still show"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "crocodiles",
+      "close",
+      "their",
+      "mouths",
+      "some",
+      "teeth",
+      "still",
+      "show"
+    ],
+    "order_subordinate_beginner_1": "when crocodiles close their mouths,some teeth,still show",
+    "order_subordinate_1": "when,crocodiles,close,their,mouths,some,teeth,still,show",
+    "order_subordinate_beginner_2": "some teeth,still show,when crocodiles close their mouths",
+    "order_subordinate_2": "some,teeth,still,show,when,crocodiles,close,their,mouths"
+  },
+  {
+    "text_segment": "Frogs usually have smooth, moist skin and long back legs for jumping, and they stay near water. Toads usually have dry, bumpy skin and shorter legs for hopping, and they can live farther from water. Toads have large glands behind their eyes that release a bad-tasting poison. In fact, toads are one kind of frog.",
+    "question": "Explain how to tell frogs from toads",
+    "topic": "telling_them_apart",
+    "tiles_active": [
+      "frogs",
+      "jump",
+      "with long legs"
+    ],
+    "tiles_active_advanced": [
+      "frogs",
+      "jump",
+      "with",
+      "long",
+      "legs"
+    ],
+    "order_active_beginner_1": "frogs,jump,with long legs",
+    "order_active_1": "frogs,jump,with,long,legs",
+    "tiles_progressive": [
+      "frogs",
+      "are jumping",
+      "with long legs"
+    ],
+    "tiles_progressive_advanced": [
+      "frogs",
+      "are",
+      "jumping",
+      "with",
+      "long",
+      "legs"
+    ],
+    "order_progressive_beginner_1": "frogs,are jumping,with long legs",
+    "order_progressive_1": "frogs,are,jumping,with,long,legs",
+    "tiles_passive": [
+      "poison",
+      "is released",
+      "by toad glands"
+    ],
+    "tiles_passive_advanced": [
+      "poison",
+      "is",
+      "released",
+      "by",
+      "toad",
+      "glands"
+    ],
+    "order_passive_beginner_1": "poison,is released,by toad glands",
+    "order_passive_1": "poison,is,released,by,toad,glands",
+    "tiles_subordinate": [
+      "while frogs stay near water",
+      "toads",
+      "can live farther away"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "frogs",
+      "stay",
+      "near",
+      "water",
+      "toads",
+      "can",
+      "live",
+      "farther",
+      "away"
+    ],
+    "order_subordinate_beginner_1": "while frogs stay near water,toads,can live farther away",
+    "order_subordinate_1": "while,frogs,stay,near,water,toads,can,live,farther,away",
+    "order_subordinate_beginner_2": "toads,can live farther away,while frogs stay near water",
+    "order_subordinate_2": "toads,can,live,farther,away,while,frogs,stay,near,water"
+  },
+  {
+    "text_segment": "Most lizards have legs, eyelids they can close, and ear openings on the sides of their heads. Snakes have no legs, no eyelids, and no outer ears. A clear scale covers and protects each snake's eye, which is why snakes seem to stare.",
+    "question": "Explain how to tell snakes from lizards",
+    "topic": "telling_them_apart",
+    "tiles_active": [
+      "clear scales",
+      "cover",
+      "snake eyes"
+    ],
+    "tiles_active_advanced": [
+      "clear",
+      "scales",
+      "cover",
+      "snake",
+      "eyes"
+    ],
+    "order_active_beginner_1": "clear scales,cover,snake eyes",
+    "order_active_1": "clear,scales,cover,snake,eyes",
+    "tiles_progressive": [
+      "clear scales",
+      "are covering",
+      "snake eyes"
+    ],
+    "tiles_progressive_advanced": [
+      "clear",
+      "scales",
+      "are",
+      "covering",
+      "snake",
+      "eyes"
+    ],
+    "order_progressive_beginner_1": "clear scales,are covering,snake eyes",
+    "order_progressive_1": "clear,scales,are,covering,snake,eyes",
+    "tiles_passive": [
+      "snake eyes",
+      "are protected",
+      "by clear scales"
+    ],
+    "tiles_passive_advanced": [
+      "snake",
+      "eyes",
+      "are",
+      "protected",
+      "by",
+      "clear",
+      "scales"
+    ],
+    "order_passive_beginner_1": "snake eyes,are protected,by clear scales",
+    "order_passive_1": "snake,eyes,are,protected,by,clear,scales",
+    "tiles_subordinate": [
+      "because snakes have no eyelids",
+      "they",
+      "seem to stare"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "snakes",
+      "have",
+      "no",
+      "eyelids",
+      "they",
+      "seem",
+      "to",
+      "stare"
+    ],
+    "order_subordinate_beginner_1": "because snakes have no eyelids,they,seem to stare",
+    "order_subordinate_1": "because,snakes,have,no,eyelids,they,seem,to,stare",
+    "order_subordinate_beginner_2": "they,seem to stare,because snakes have no eyelids",
+    "order_subordinate_2": "they,seem,to,stare,because,snakes,have,no,eyelids"
+  },
+  {
+    "text_segment": "Not every animal without legs is a snake. Glass lizards have no legs at all, but they have eyelids and ear openings, so they are lizards. That is how you can tell them from snakes.",
+    "question": "Explain how glass lizards differ from snakes",
+    "topic": "telling_them_apart",
+    "tiles_active": [
+      "glass lizards",
+      "lack",
+      "legs"
+    ],
+    "tiles_active_advanced": [
+      "glass",
+      "lizards",
+      "lack",
+      "legs"
+    ],
+    "order_active_beginner_1": "glass lizards,lack,legs",
+    "order_active_1": "glass,lizards,lack,legs",
+    "tiles_progressive": [
+      "glass lizards",
+      "are crawling",
+      "without legs"
+    ],
+    "tiles_progressive_advanced": [
+      "glass",
+      "lizards",
+      "are",
+      "crawling",
+      "without",
+      "legs"
+    ],
+    "order_progressive_beginner_1": "glass lizards,are crawling,without legs",
+    "order_progressive_1": "glass,lizards,are,crawling,without,legs",
+    "tiles_passive": [
+      "glass lizards",
+      "are classed",
+      "as reptiles"
+    ],
+    "tiles_passive_advanced": [
+      "glass",
+      "lizards",
+      "are",
+      "classed",
+      "as",
+      "reptiles"
+    ],
+    "order_passive_beginner_1": "glass lizards,are classed,as reptiles",
+    "order_passive_1": "glass,lizards,are,classed,as,reptiles",
+    "tiles_subordinate": [
+      "although glass lizards lack legs",
+      "they",
+      "have eyelids"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "glass",
+      "lizards",
+      "lack",
+      "legs",
+      "they",
+      "have",
+      "eyelids"
+    ],
+    "order_subordinate_beginner_1": "although glass lizards lack legs,they,have eyelids",
+    "order_subordinate_1": "although,glass,lizards,lack,legs,they,have,eyelids",
+    "order_subordinate_beginner_2": "they,have eyelids,although glass lizards lack legs",
+    "order_subordinate_2": "they,have,eyelids,although,glass,lizards,lack,legs"
+  },
+  {
+    "text_segment": "Salamanders and lizards can look alike, but they are not closely related. A salamander has moist skin with no scales and no claws on its toes. A lizard has dry, scaly skin and claws. A salamander is an amphibian; a lizard is a reptile.",
+    "question": "Explain how to tell salamanders from lizards",
+    "topic": "telling_them_apart",
+    "tiles_active": [
+      "lizards",
+      "have",
+      "claws"
+    ],
+    "tiles_active_advanced": [
+      "lizards",
+      "have",
+      "claws"
+    ],
+    "order_active_beginner_1": "lizards,have,claws",
+    "order_active_1": "lizards,have,claws",
+    "tiles_progressive": [
+      "salamanders",
+      "are keeping",
+      "moist skin"
+    ],
+    "tiles_progressive_advanced": [
+      "salamanders",
+      "are",
+      "keeping",
+      "moist",
+      "skin"
+    ],
+    "order_progressive_beginner_1": "salamanders,are keeping,moist skin",
+    "order_progressive_1": "salamanders,are,keeping,moist,skin",
+    "tiles_passive": [
+      "claws",
+      "are found",
+      "on lizards"
+    ],
+    "tiles_passive_advanced": [
+      "claws",
+      "are",
+      "found",
+      "on",
+      "lizards"
+    ],
+    "order_passive_beginner_1": "claws,are found,on lizards",
+    "order_passive_1": "claws,are,found,on,lizards",
+    "tiles_subordinate": [
+      "while salamanders are amphibians",
+      "lizards",
+      "count as reptiles"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "salamanders",
+      "are",
+      "amphibians",
+      "lizards",
+      "count",
+      "as",
+      "reptiles"
+    ],
+    "order_subordinate_beginner_1": "while salamanders are amphibians,lizards,count as reptiles",
+    "order_subordinate_1": "while,salamanders,are,amphibians,lizards,count,as,reptiles",
+    "order_subordinate_beginner_2": "lizards,count as reptiles,while salamanders are amphibians",
+    "order_subordinate_2": "lizards,count,as,reptiles,while,salamanders,are,amphibians"
+  },
+  {
+    "text_segment": "Reptiles and amphibians do important work. Snakes eat mice and rats that damage crops and spread disease. Frogs and salamanders eat huge numbers of insects, including mosquitoes. Tadpoles graze on algae in ponds. And all of them are food for birds, mammals, fish, and one another.",
+    "question": "Describe the jobs reptiles and amphibians do",
+    "topic": "in_nature",
+    "tiles_active": [
+      "snakes",
+      "eat",
+      "mice and rats"
+    ],
+    "tiles_active_advanced": [
+      "snakes",
+      "eat",
+      "mice",
+      "and",
+      "rats"
+    ],
+    "order_active_beginner_1": "snakes,eat,mice and rats",
+    "order_active_1": "snakes,eat,mice,and,rats",
+    "tiles_progressive": [
+      "frogs",
+      "are eating",
+      "mosquitoes"
+    ],
+    "tiles_progressive_advanced": [
+      "frogs",
+      "are",
+      "eating",
+      "mosquitoes"
+    ],
+    "order_progressive_beginner_1": "frogs,are eating,mosquitoes",
+    "order_progressive_1": "frogs,are,eating,mosquitoes",
+    "tiles_passive": [
+      "algae",
+      "is grazed",
+      "by tadpoles"
+    ],
+    "tiles_passive_advanced": [
+      "algae",
+      "is",
+      "grazed",
+      "by",
+      "tadpoles"
+    ],
+    "order_passive_beginner_1": "algae,is grazed,by tadpoles",
+    "order_passive_1": "algae,is,grazed,by,tadpoles",
+    "tiles_subordinate": [
+      "while snakes catch rats",
+      "frogs",
+      "eat insects"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "snakes",
+      "catch",
+      "rats",
+      "frogs",
+      "eat",
+      "insects"
+    ],
+    "order_subordinate_beginner_1": "while snakes catch rats,frogs,eat insects",
+    "order_subordinate_1": "while,snakes,catch,rats,frogs,eat,insects",
+    "order_subordinate_beginner_2": "frogs,eat insects,while snakes catch rats",
+    "order_subordinate_2": "frogs,eat,insects,while,snakes,catch,rats"
+  },
+  {
+    "text_segment": "Gopher tortoises dig long burrows in the sandy soil of the Southeast. Hundreds of other kinds of animals use those burrows, including snakes, frogs, mice, and insects, especially to escape fire and heat. If the tortoises disappeared, many of those animals would lose their shelter.",
+    "question": "Explain why gopher tortoise burrows matter",
+    "topic": "in_nature",
+    "tiles_active": [
+      "gopher tortoises",
+      "dig",
+      "long burrows"
+    ],
+    "tiles_active_advanced": [
+      "gopher",
+      "tortoises",
+      "dig",
+      "long",
+      "burrows"
+    ],
+    "order_active_beginner_1": "gopher tortoises,dig,long burrows",
+    "order_active_1": "gopher,tortoises,dig,long,burrows",
+    "tiles_progressive": [
+      "gopher tortoises",
+      "are digging",
+      "long burrows"
+    ],
+    "tiles_progressive_advanced": [
+      "gopher",
+      "tortoises",
+      "are",
+      "digging",
+      "long",
+      "burrows"
+    ],
+    "order_progressive_beginner_1": "gopher tortoises,are digging,long burrows",
+    "order_progressive_1": "gopher,tortoises,are,digging,long,burrows",
+    "tiles_passive": [
+      "burrows",
+      "are used",
+      "by other animals"
+    ],
+    "tiles_passive_advanced": [
+      "burrows",
+      "are",
+      "used",
+      "by",
+      "other",
+      "animals"
+    ],
+    "order_passive_beginner_1": "burrows,are used,by other animals",
+    "order_passive_1": "burrows,are,used,by,other,animals",
+    "tiles_subordinate": [
+      "if tortoises disappeared",
+      "many animals",
+      "would lose shelter"
+    ],
+    "tiles_subordinate_advanced": [
+      "if",
+      "tortoises",
+      "disappeared",
+      "many",
+      "animals",
+      "would",
+      "lose",
+      "shelter"
+    ],
+    "order_subordinate_beginner_1": "if tortoises disappeared,many animals,would lose shelter",
+    "order_subordinate_1": "if,tortoises,disappeared,many,animals,would,lose,shelter",
+    "order_subordinate_beginner_2": "many animals,would lose shelter,if tortoises disappeared",
+    "order_subordinate_2": "many,animals,would,lose,shelter,if,tortoises,disappeared"
+  },
+  {
+    "text_segment": "Because amphibians take in water and air through their thin skin, they also take in whatever pollution is in the water. That makes them early warnings of trouble. A pond that suddenly loses its frogs may be telling scientists that something in it has gone wrong.",
+    "question": "Explain why amphibians warn of pollution",
+    "topic": "in_nature",
+    "tiles_active": [
+      "thin skin",
+      "absorbs",
+      "pollution"
+    ],
+    "tiles_active_advanced": [
+      "thin",
+      "skin",
+      "absorbs",
+      "pollution"
+    ],
+    "order_active_beginner_1": "thin skin,absorbs,pollution",
+    "order_active_1": "thin,skin,absorbs,pollution",
+    "tiles_progressive": [
+      "thin skin",
+      "is absorbing",
+      "pollution"
+    ],
+    "tiles_progressive_advanced": [
+      "thin",
+      "skin",
+      "is",
+      "absorbing",
+      "pollution"
+    ],
+    "order_progressive_beginner_1": "thin skin,is absorbing,pollution",
+    "order_progressive_1": "thin,skin,is,absorbing,pollution",
+    "tiles_passive": [
+      "pollution",
+      "is absorbed",
+      "through thin skin"
+    ],
+    "tiles_passive_advanced": [
+      "pollution",
+      "is",
+      "absorbed",
+      "through",
+      "thin",
+      "skin"
+    ],
+    "order_passive_beginner_1": "pollution,is absorbed,through thin skin",
+    "order_passive_1": "pollution,is,absorbed,through,thin,skin",
+    "tiles_subordinate": [
+      "when ponds lose frogs",
+      "something",
+      "may have gone wrong"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "ponds",
+      "lose",
+      "frogs",
+      "something",
+      "may",
+      "have",
+      "gone",
+      "wrong"
+    ],
+    "order_subordinate_beginner_1": "when ponds lose frogs,something,may have gone wrong",
+    "order_subordinate_1": "when,ponds,lose,frogs,something,may,have,gone,wrong",
+    "order_subordinate_beginner_2": "something,may have gone wrong,when ponds lose frogs",
+    "order_subordinate_2": "something,may,have,gone,wrong,when,ponds,lose,frogs"
+  },
+  {
+    "text_segment": "Most frogs and toads sit still and wait for food to come close. Then a sticky tongue flips out, grabs an insect, and pulls it back in a fraction of a second. Frogs even use their eyes to help swallow: they pull their eyeballs down into their heads to push the food toward the throat.",
+    "question": "Explain how frogs catch food",
+    "topic": "in_nature",
+    "tiles_active": [
+      "sticky tongues",
+      "grab",
+      "insects"
+    ],
+    "tiles_active_advanced": [
+      "sticky",
+      "tongues",
+      "grab",
+      "insects"
+    ],
+    "order_active_beginner_1": "sticky tongues,grab,insects",
+    "order_active_1": "sticky,tongues,grab,insects",
+    "tiles_progressive": [
+      "sticky tongues",
+      "are grabbing",
+      "insects"
+    ],
+    "tiles_progressive_advanced": [
+      "sticky",
+      "tongues",
+      "are",
+      "grabbing",
+      "insects"
+    ],
+    "order_progressive_beginner_1": "sticky tongues,are grabbing,insects",
+    "order_progressive_1": "sticky,tongues,are,grabbing,insects",
+    "tiles_passive": [
+      "insects",
+      "are grabbed",
+      "by sticky tongues"
+    ],
+    "tiles_passive_advanced": [
+      "insects",
+      "are",
+      "grabbed",
+      "by",
+      "sticky",
+      "tongues"
+    ],
+    "order_passive_beginner_1": "insects,are grabbed,by sticky tongues",
+    "order_passive_1": "insects,are,grabbed,by,sticky,tongues",
+    "tiles_subordinate": [
+      "when frogs swallow",
+      "their eyes",
+      "push food down"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "frogs",
+      "swallow",
+      "their",
+      "eyes",
+      "push",
+      "food",
+      "down"
+    ],
+    "order_subordinate_beginner_1": "when frogs swallow,their eyes,push food down",
+    "order_subordinate_1": "when,frogs,swallow,their,eyes,push,food,down",
+    "order_subordinate_beginner_2": "their eyes,push food down,when frogs swallow",
+    "order_subordinate_2": "their,eyes,push,food,down,when,frogs,swallow"
+  },
+  {
+    "text_segment": "Snakes swallow their food whole, usually headfirst. The two halves of a snake's lower jaw are joined by stretchy tissue, and its skull bones can spread apart, so it can swallow prey wider than its own head. A big meal can last a snake for weeks.",
+    "question": "Explain how snakes swallow prey",
+    "topic": "in_nature",
+    "tiles_active": [
+      "snakes",
+      "swallow",
+      "food whole"
+    ],
+    "tiles_active_advanced": [
+      "snakes",
+      "swallow",
+      "food",
+      "whole"
+    ],
+    "order_active_beginner_1": "snakes,swallow,food whole",
+    "order_active_1": "snakes,swallow,food,whole",
+    "tiles_progressive": [
+      "snakes",
+      "are swallowing",
+      "food whole"
+    ],
+    "tiles_progressive_advanced": [
+      "snakes",
+      "are",
+      "swallowing",
+      "food",
+      "whole"
+    ],
+    "order_progressive_beginner_1": "snakes,are swallowing,food whole",
+    "order_progressive_1": "snakes,are,swallowing,food,whole",
+    "tiles_passive": [
+      "prey",
+      "is swallowed",
+      "headfirst"
+    ],
+    "tiles_passive_advanced": [
+      "prey",
+      "is",
+      "swallowed",
+      "headfirst"
+    ],
+    "order_passive_beginner_1": "prey,is swallowed,headfirst",
+    "order_passive_1": "prey,is,swallowed,headfirst",
+    "tiles_subordinate": [
+      "because jaws are joined by stretchy tissue",
+      "snakes",
+      "swallow wide prey"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "jaws",
+      "are",
+      "joined",
+      "by",
+      "stretchy",
+      "tissue",
+      "snakes",
+      "swallow",
+      "wide",
+      "prey"
+    ],
+    "order_subordinate_beginner_1": "because jaws are joined by stretchy tissue,snakes,swallow wide prey",
+    "order_subordinate_1": "because,jaws,are,joined,by,stretchy,tissue,snakes,swallow,wide,prey",
+    "order_subordinate_beginner_2": "snakes,swallow wide prey,because jaws are joined by stretchy tissue",
+    "order_subordinate_2": "snakes,swallow,wide,prey,because,jaws,are,joined,by,stretchy,tissue"
+  },
+  {
+    "text_segment": "Turtles have no teeth. Instead they have hard, sharp-edged beaks. Many turtles eat both plants and animals: box turtles eat berries, mushrooms, worms, and slugs. Snapping turtles grab fish and frogs, and they also eat water plants and dead animals.",
+    "question": "Explain how turtles eat",
+    "topic": "in_nature",
+    "tiles_active": [
+      "box turtles",
+      "eat",
+      "berries and slugs"
+    ],
+    "tiles_active_advanced": [
+      "box",
+      "turtles",
+      "eat",
+      "berries",
+      "and",
+      "slugs"
+    ],
+    "order_active_beginner_1": "box turtles,eat,berries and slugs",
+    "order_active_1": "box,turtles,eat,berries,and,slugs",
+    "tiles_progressive": [
+      "box turtles",
+      "are eating",
+      "berries and slugs"
+    ],
+    "tiles_progressive_advanced": [
+      "box",
+      "turtles",
+      "are",
+      "eating",
+      "berries",
+      "and",
+      "slugs"
+    ],
+    "order_progressive_beginner_1": "box turtles,are eating,berries and slugs",
+    "order_progressive_1": "box,turtles,are,eating,berries,and,slugs",
+    "tiles_passive": [
+      "food",
+      "is cut",
+      "by sharp beaks"
+    ],
+    "tiles_passive_advanced": [
+      "food",
+      "is",
+      "cut",
+      "by",
+      "sharp",
+      "beaks"
+    ],
+    "order_passive_beginner_1": "food,is cut,by sharp beaks",
+    "order_passive_1": "food,is,cut,by,sharp,beaks",
+    "tiles_subordinate": [
+      "although turtles lack teeth",
+      "they",
+      "have sharp beaks"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "turtles",
+      "lack",
+      "teeth",
+      "they",
+      "have",
+      "sharp",
+      "beaks"
+    ],
+    "order_subordinate_beginner_1": "although turtles lack teeth,they,have sharp beaks",
+    "order_subordinate_1": "although,turtles,lack,teeth,they,have,sharp,beaks",
+    "order_subordinate_beginner_2": "they,have sharp beaks,although turtles lack teeth",
+    "order_subordinate_2": "they,have,sharp,beaks,although,turtles,lack,teeth"
+  },
+  {
+    "text_segment": "Many reptiles and amphibians are in trouble. Wetlands are drained and forests cleared. Roads cut through their habitats, and many are killed crossing them. Some are taken from the wild to be sold as pets. Pollution and invasive species harm others.",
+    "question": "Explain why reptiles and amphibians decline",
+    "topic": "protection",
+    "tiles_active": [
+      "roads",
+      "cut through",
+      "habitats"
+    ],
+    "tiles_active_advanced": [
+      "roads",
+      "cut",
+      "through",
+      "habitats"
+    ],
+    "order_active_beginner_1": "roads,cut through,habitats",
+    "order_active_1": "roads,cut,through,habitats",
+    "tiles_progressive": [
+      "roads",
+      "are cutting through",
+      "habitats"
+    ],
+    "tiles_progressive_advanced": [
+      "roads",
+      "are",
+      "cutting",
+      "through",
+      "habitats"
+    ],
+    "order_progressive_beginner_1": "roads,are cutting through,habitats",
+    "order_progressive_1": "roads,are,cutting,through,habitats",
+    "tiles_passive": [
+      "wetlands",
+      "are drained",
+      "by people"
+    ],
+    "tiles_passive_advanced": [
+      "wetlands",
+      "are",
+      "drained",
+      "by",
+      "people"
+    ],
+    "order_passive_beginner_1": "wetlands,are drained,by people",
+    "order_passive_1": "wetlands,are,drained,by,people",
+    "tiles_subordinate": [
+      "when animals cross roads",
+      "many",
+      "are killed"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "animals",
+      "cross",
+      "roads",
+      "many",
+      "are",
+      "killed"
+    ],
+    "order_subordinate_beginner_1": "when animals cross roads,many,are killed",
+    "order_subordinate_1": "when,animals,cross,roads,many,are,killed",
+    "order_subordinate_beginner_2": "many,are killed,when animals cross roads",
+    "order_subordinate_2": "many,are,killed,when,animals,cross,roads"
+  },
+  {
+    "text_segment": "A fungus called chytrid infects the skin of frogs and other amphibians, making it hard for them to breathe and take in water. Spread around the world, often by people moving animals from place to place, it has wiped out many populations and even whole species.",
+    "question": "Explain how chytrid harms amphibians",
+    "topic": "protection",
+    "tiles_active": [
+      "chytrid",
+      "infects",
+      "amphibian skin"
+    ],
+    "tiles_active_advanced": [
+      "chytrid",
+      "infects",
+      "amphibian",
+      "skin"
+    ],
+    "order_active_beginner_1": "chytrid,infects,amphibian skin",
+    "order_active_1": "chytrid,infects,amphibian,skin",
+    "tiles_progressive": [
+      "chytrid",
+      "is infecting",
+      "amphibian skin"
+    ],
+    "tiles_progressive_advanced": [
+      "chytrid",
+      "is",
+      "infecting",
+      "amphibian",
+      "skin"
+    ],
+    "order_progressive_beginner_1": "chytrid,is infecting,amphibian skin",
+    "order_progressive_1": "chytrid,is,infecting,amphibian,skin",
+    "tiles_passive": [
+      "chytrid",
+      "is spread",
+      "by people"
+    ],
+    "tiles_passive_advanced": [
+      "chytrid",
+      "is",
+      "spread",
+      "by",
+      "people"
+    ],
+    "order_passive_beginner_1": "chytrid,is spread,by people",
+    "order_passive_1": "chytrid,is,spread,by,people",
+    "tiles_subordinate": [
+      "because chytrid infects skin",
+      "frogs",
+      "struggle to breathe"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "chytrid",
+      "infects",
+      "skin",
+      "frogs",
+      "struggle",
+      "to",
+      "breathe"
+    ],
+    "order_subordinate_beginner_1": "because chytrid infects skin,frogs,struggle to breathe",
+    "order_subordinate_1": "because,chytrid,infects,skin,frogs,struggle,to,breathe",
+    "order_subordinate_beginner_2": "frogs,struggle to breathe,because chytrid infects skin",
+    "order_subordinate_2": "frogs,struggle,to,breathe,because,chytrid,infects,skin"
+  },
+  {
+    "text_segment": "Some species are protected by law because so few are left. The Endangered Species Act of 1973 protects species in danger across the country, and states protect others. All the sea turtles that nest on United States beaches are protected, and so are the desert tortoise and the eastern indigo snake. Collecting a protected species is against the law.",
+    "question": "Explain how laws protect species",
+    "topic": "protection",
+    "tiles_active": [
+      "laws",
+      "protect",
+      "rare species"
+    ],
+    "tiles_active_advanced": [
+      "laws",
+      "protect",
+      "rare",
+      "species"
+    ],
+    "order_active_beginner_1": "laws,protect,rare species",
+    "order_active_1": "laws,protect,rare,species",
+    "tiles_progressive": [
+      "laws",
+      "are protecting",
+      "rare species"
+    ],
+    "tiles_progressive_advanced": [
+      "laws",
+      "are",
+      "protecting",
+      "rare",
+      "species"
+    ],
+    "order_progressive_beginner_1": "laws,are protecting,rare species",
+    "order_progressive_1": "laws,are,protecting,rare,species",
+    "tiles_passive": [
+      "sea turtles",
+      "are protected",
+      "by law"
+    ],
+    "tiles_passive_advanced": [
+      "sea",
+      "turtles",
+      "are",
+      "protected",
+      "by",
+      "law"
+    ],
+    "order_passive_beginner_1": "sea turtles,are protected,by law",
+    "order_passive_1": "sea,turtles,are,protected,by,law",
+    "tiles_subordinate": [
+      "because so few remain",
+      "some species",
+      "are protected"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "so",
+      "few",
+      "remain",
+      "some",
+      "species",
+      "are",
+      "protected"
+    ],
+    "order_subordinate_beginner_1": "because so few remain,some species,are protected",
+    "order_subordinate_1": "because,so,few,remain,some,species,are,protected",
+    "order_subordinate_beginner_2": "some species,are protected,because so few remain",
+    "order_subordinate_2": "some,species,are,protected,because,so,few,remain"
+  },
+  {
+    "text_segment": "Female sea turtles crawl onto beaches at night to dig nests and lay their eggs. The hatchlings dig out and head for the brightest horizon, which should be the moonlit sea. Lights from buildings can confuse them and lead them the wrong way, so many beach towns dim their lights during nesting season.",
+    "question": "Explain how lights confuse sea turtles",
+    "topic": "protection",
+    "tiles_active": [
+      "hatchlings",
+      "head",
+      "toward brightest horizon"
+    ],
+    "tiles_active_advanced": [
+      "hatchlings",
+      "head",
+      "toward",
+      "brightest",
+      "horizon"
+    ],
+    "order_active_beginner_1": "hatchlings,head,toward brightest horizon",
+    "order_active_1": "hatchlings,head,toward,brightest,horizon",
+    "tiles_progressive": [
+      "hatchlings",
+      "are heading",
+      "toward brightest horizon"
+    ],
+    "tiles_progressive_advanced": [
+      "hatchlings",
+      "are",
+      "heading",
+      "toward",
+      "brightest",
+      "horizon"
+    ],
+    "order_progressive_beginner_1": "hatchlings,are heading,toward brightest horizon",
+    "order_progressive_1": "hatchlings,are,heading,toward,brightest,horizon",
+    "tiles_passive": [
+      "hatchlings",
+      "are confused",
+      "by building lights"
+    ],
+    "tiles_passive_advanced": [
+      "hatchlings",
+      "are",
+      "confused",
+      "by",
+      "building",
+      "lights"
+    ],
+    "order_passive_beginner_1": "hatchlings,are confused,by building lights",
+    "order_passive_1": "hatchlings,are,confused,by,building,lights",
+    "tiles_subordinate": [
+      "because lights confuse hatchlings",
+      "beach towns",
+      "dim them"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "lights",
+      "confuse",
+      "hatchlings",
+      "beach",
+      "towns",
+      "dim",
+      "them"
+    ],
+    "order_subordinate_beginner_1": "because lights confuse hatchlings,beach towns,dim them",
+    "order_subordinate_1": "because,lights,confuse,hatchlings,beach,towns,dim,them",
+    "order_subordinate_beginner_2": "beach towns,dim them,because lights confuse hatchlings",
+    "order_subordinate_2": "beach,towns,dim,them,because,lights,confuse,hatchlings"
+  },
+  {
+    "text_segment": "Most amphibians lay their eggs in water. The eggs have no shells, only a coat of clear jelly. Many frogs lay hundreds or thousands at once. Because the eggs would dry out on land, even toads that live far from water return to ponds to breed.",
+    "question": "Describe amphibian eggs",
+    "topic": "new_life",
+    "tiles_active": [
+      "clear jelly",
+      "coats",
+      "amphibian eggs"
+    ],
+    "tiles_active_advanced": [
+      "clear",
+      "jelly",
+      "coats",
+      "amphibian",
+      "eggs"
+    ],
+    "order_active_beginner_1": "clear jelly,coats,amphibian eggs",
+    "order_active_1": "clear,jelly,coats,amphibian,eggs",
+    "tiles_progressive": [
+      "clear jelly",
+      "is coating",
+      "amphibian eggs"
+    ],
+    "tiles_progressive_advanced": [
+      "clear",
+      "jelly",
+      "is",
+      "coating",
+      "amphibian",
+      "eggs"
+    ],
+    "order_progressive_beginner_1": "clear jelly,is coating,amphibian eggs",
+    "order_progressive_1": "clear,jelly,is,coating,amphibian,eggs",
+    "tiles_passive": [
+      "eggs",
+      "are laid",
+      "in water"
+    ],
+    "tiles_passive_advanced": [
+      "eggs",
+      "are",
+      "laid",
+      "in",
+      "water"
+    ],
+    "order_passive_beginner_1": "eggs,are laid,in water",
+    "order_passive_1": "eggs,are,laid,in,water",
+    "tiles_subordinate": [
+      "because eggs dry out on land",
+      "toads",
+      "return to ponds"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "eggs",
+      "dry",
+      "out",
+      "on",
+      "land",
+      "toads",
+      "return",
+      "to",
+      "ponds"
+    ],
+    "order_subordinate_beginner_1": "because eggs dry out on land,toads,return to ponds",
+    "order_subordinate_1": "because,eggs,dry,out,on,land,toads,return,to,ponds",
+    "order_subordinate_beginner_2": "toads,return to ponds,because eggs dry out on land",
+    "order_subordinate_2": "toads,return,to,ponds,because,eggs,dry,out,on,land"
+  },
+  {
+    "text_segment": "A frog egg hatches into a tadpole, which lives underwater, breathes with gills, and swims with its tail. As it grows, back legs appear, then front legs. Its lungs develop, and its tail shrinks until it is gone. The tadpole has become a frog that can live on land.",
+    "question": "Explain how a tadpole becomes a frog",
+    "topic": "new_life",
+    "tiles_active": [
+      "tadpoles",
+      "breathe",
+      "with gills"
+    ],
+    "tiles_active_advanced": [
+      "tadpoles",
+      "breathe",
+      "with",
+      "gills"
+    ],
+    "order_active_beginner_1": "tadpoles,breathe,with gills",
+    "order_active_1": "tadpoles,breathe,with,gills",
+    "tiles_progressive": [
+      "tadpoles",
+      "are growing",
+      "back legs"
+    ],
+    "tiles_progressive_advanced": [
+      "tadpoles",
+      "are",
+      "growing",
+      "back",
+      "legs"
+    ],
+    "order_progressive_beginner_1": "tadpoles,are growing,back legs",
+    "order_progressive_1": "tadpoles,are,growing,back,legs",
+    "tiles_passive": [
+      "tails",
+      "are absorbed",
+      "as frogs grow"
+    ],
+    "tiles_passive_advanced": [
+      "tails",
+      "are",
+      "absorbed",
+      "as",
+      "frogs",
+      "grow"
+    ],
+    "order_passive_beginner_1": "tails,are absorbed,as frogs grow",
+    "order_passive_1": "tails,are,absorbed,as,frogs,grow",
+    "tiles_subordinate": [
+      "as lungs develop",
+      "tail",
+      "shrinks away"
+    ],
+    "tiles_subordinate_advanced": [
+      "as",
+      "lungs",
+      "develop",
+      "tail",
+      "shrinks",
+      "away"
+    ],
+    "order_subordinate_beginner_1": "as lungs develop,tail,shrinks away",
+    "order_subordinate_1": "as,lungs,develop,tail,shrinks,away",
+    "order_subordinate_beginner_2": "tail,shrinks away,as lungs develop",
+    "order_subordinate_2": "tail,shrinks,away,as,lungs,develop"
+  },
+  {
+    "text_segment": "Salamanders hatch as larvae with feathery gills on the outsides of their heads. Unlike tadpoles, the larvae already look much like small salamanders. Most lose their gills as they grow up and leave the water, but some salamanders keep their gills and live in water all their lives.",
+    "question": "Describe salamander larvae",
+    "topic": "new_life",
+    "tiles_active": [
+      "larvae",
+      "have",
+      "feathery gills"
+    ],
+    "tiles_active_advanced": [
+      "larvae",
+      "have",
+      "feathery",
+      "gills"
+    ],
+    "order_active_beginner_1": "larvae,have,feathery gills",
+    "order_active_1": "larvae,have,feathery,gills",
+    "tiles_progressive": [
+      "larvae",
+      "are breathing",
+      "through feathery gills"
+    ],
+    "tiles_progressive_advanced": [
+      "larvae",
+      "are",
+      "breathing",
+      "through",
+      "feathery",
+      "gills"
+    ],
+    "order_progressive_beginner_1": "larvae,are breathing,through feathery gills",
+    "order_progressive_1": "larvae,are,breathing,through,feathery,gills",
+    "tiles_passive": [
+      "gills",
+      "are lost",
+      "by most adults"
+    ],
+    "tiles_passive_advanced": [
+      "gills",
+      "are",
+      "lost",
+      "by",
+      "most",
+      "adults"
+    ],
+    "order_passive_beginner_1": "gills,are lost,by most adults",
+    "order_passive_1": "gills,are,lost,by,most,adults",
+    "tiles_subordinate": [
+      "although most lose gills",
+      "some salamanders",
+      "keep them"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "most",
+      "lose",
+      "gills",
+      "some",
+      "salamanders",
+      "keep",
+      "them"
+    ],
+    "order_subordinate_beginner_1": "although most lose gills,some salamanders,keep them",
+    "order_subordinate_1": "although,most,lose,gills,some,salamanders,keep,them",
+    "order_subordinate_beginner_2": "some salamanders,keep them,although most lose gills",
+    "order_subordinate_2": "some,salamanders,keep,them,although,most,lose,gills"
+  },
+  {
+    "text_segment": "Most reptiles lay eggs on land, in holes, under logs, or in rotting leaves. A reptile egg has a shell that keeps the baby from drying out while it grows. Some snakes and lizards, including garter snakes and rattlesnakes, give birth to live young instead.",
+    "question": "Describe reptile eggs",
+    "topic": "new_life",
+    "tiles_active": [
+      "shells",
+      "keep",
+      "babies moist"
+    ],
+    "tiles_active_advanced": [
+      "shells",
+      "keep",
+      "babies",
+      "moist"
+    ],
+    "order_active_beginner_1": "shells,keep,babies moist",
+    "order_active_1": "shells,keep,babies,moist",
+    "tiles_progressive": [
+      "shells",
+      "are keeping",
+      "babies moist"
+    ],
+    "tiles_progressive_advanced": [
+      "shells",
+      "are",
+      "keeping",
+      "babies",
+      "moist"
+    ],
+    "order_progressive_beginner_1": "shells,are keeping,babies moist",
+    "order_progressive_1": "shells,are,keeping,babies,moist",
+    "tiles_passive": [
+      "reptile eggs",
+      "are laid",
+      "on land"
+    ],
+    "tiles_passive_advanced": [
+      "reptile",
+      "eggs",
+      "are",
+      "laid",
+      "on",
+      "land"
+    ],
+    "order_passive_beginner_1": "reptile eggs,are laid,on land",
+    "order_passive_1": "reptile,eggs,are,laid,on,land",
+    "tiles_subordinate": [
+      "while most reptiles lay eggs",
+      "garter snakes",
+      "bear live young"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "most",
+      "reptiles",
+      "lay",
+      "eggs",
+      "garter",
+      "snakes",
+      "bear",
+      "live",
+      "young"
+    ],
+    "order_subordinate_beginner_1": "while most reptiles lay eggs,garter snakes,bear live young",
+    "order_subordinate_1": "while,most,reptiles,lay,eggs,garter,snakes,bear,live,young",
+    "order_subordinate_beginner_2": "garter snakes,bear live young,while most reptiles lay eggs",
+    "order_subordinate_2": "garter,snakes,bear,live,young,while,most,reptiles,lay,eggs"
+  },
+  {
+    "text_segment": "In many turtles and in alligators, the temperature of the nest decides whether the babies will be male or female. The same clutch of eggs could hatch into all males or all females, depending on how warm the nest stayed.",
+    "question": "Explain how temperature decides a baby's sex",
+    "topic": "new_life",
+    "tiles_active": [
+      "nest temperature",
+      "decides",
+      "babies' sex"
+    ],
+    "tiles_active_advanced": [
+      "nest",
+      "temperature",
+      "decides",
+      "babies'",
+      "sex"
+    ],
+    "order_active_beginner_1": "nest temperature,decides,babies' sex",
+    "order_active_1": "nest,temperature,decides,babies',sex",
+    "tiles_progressive": [
+      "nest temperature",
+      "is deciding",
+      "babies' sex"
+    ],
+    "tiles_progressive_advanced": [
+      "nest",
+      "temperature",
+      "is",
+      "deciding",
+      "babies'",
+      "sex"
+    ],
+    "order_progressive_beginner_1": "nest temperature,is deciding,babies' sex",
+    "order_progressive_1": "nest,temperature,is,deciding,babies',sex",
+    "tiles_passive": [
+      "babies' sex",
+      "is decided",
+      "by nest temperature"
+    ],
+    "tiles_passive_advanced": [
+      "babies'",
+      "sex",
+      "is",
+      "decided",
+      "by",
+      "nest",
+      "temperature"
+    ],
+    "order_passive_beginner_1": "babies' sex,is decided,by nest temperature",
+    "order_passive_1": "babies',sex,is,decided,by,nest,temperature",
+    "tiles_subordinate": [
+      "because nest warmth decides sex",
+      "one clutch",
+      "can be all males"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "nest",
+      "warmth",
+      "decides",
+      "sex",
+      "one",
+      "clutch",
+      "can",
+      "be",
+      "all",
+      "males"
+    ],
+    "order_subordinate_beginner_1": "because nest warmth decides sex,one clutch,can be all males",
+    "order_subordinate_1": "because,nest,warmth,decides,sex,one,clutch,can,be,all,males",
+    "order_subordinate_beginner_2": "one clutch,can be all males,because nest warmth decides sex",
+    "order_subordinate_2": "one,clutch,can,be,all,males,because,nest,warmth,decides,sex"
+  },
+  {
+    "text_segment": "Many female sea turtles return to lay their eggs on the same stretch of beach where they themselves hatched, years before. Scientists think they may find their way using Earth's magnetic field.",
+    "question": "Explain how sea turtles return home",
+    "topic": "new_life",
+    "tiles_active": [
+      "females",
+      "return",
+      "to home beaches"
+    ],
+    "tiles_active_advanced": [
+      "females",
+      "return",
+      "to",
+      "home",
+      "beaches"
+    ],
+    "order_active_beginner_1": "females,return,to home beaches",
+    "order_active_1": "females,return,to,home,beaches",
+    "tiles_progressive": [
+      "females",
+      "are returning",
+      "to home beaches"
+    ],
+    "tiles_progressive_advanced": [
+      "females",
+      "are",
+      "returning",
+      "to",
+      "home",
+      "beaches"
+    ],
+    "order_progressive_beginner_1": "females,are returning,to home beaches",
+    "order_progressive_1": "females,are,returning,to,home,beaches",
+    "tiles_passive": [
+      "eggs",
+      "are laid",
+      "where mothers hatched"
+    ],
+    "tiles_passive_advanced": [
+      "eggs",
+      "are",
+      "laid",
+      "where",
+      "mothers",
+      "hatched"
+    ],
+    "order_passive_beginner_1": "eggs,are laid,where mothers hatched",
+    "order_passive_1": "eggs,are,laid,where,mothers,hatched",
+    "tiles_subordinate": [
+      "because they may sense magnetism",
+      "turtles",
+      "find their way"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "they",
+      "may",
+      "sense",
+      "magnetism",
+      "turtles",
+      "find",
+      "their",
+      "way"
+    ],
+    "order_subordinate_beginner_1": "because they may sense magnetism,turtles,find their way",
+    "order_subordinate_1": "because,they,may,sense,magnetism,turtles,find,their,way",
+    "order_subordinate_beginner_2": "turtles,find their way,because they may sense magnetism",
+    "order_subordinate_2": "turtles,find,their,way,because,they,may,sense,magnetism"
+  },
+  {
+    "text_segment": "A snake has a long backbone with hundreds of ribs. Strong muscles connect the ribs, the backbone, and the wide scales on its belly, called belly plates. By tightening these muscles in waves, a snake pushes its body against the ground and moves forward.",
+    "question": "Explain how muscles move a snake",
+    "topic": "how_snakes_move",
+    "tiles_active": [
+      "muscles",
+      "push",
+      "snake forward"
+    ],
+    "tiles_active_advanced": [
+      "muscles",
+      "push",
+      "snake",
+      "forward"
+    ],
+    "order_active_beginner_1": "muscles,push,snake forward",
+    "order_active_1": "muscles,push,snake,forward",
+    "tiles_progressive": [
+      "muscles",
+      "are pushing",
+      "snake forward"
+    ],
+    "tiles_progressive_advanced": [
+      "muscles",
+      "are",
+      "pushing",
+      "snake",
+      "forward"
+    ],
+    "order_progressive_beginner_1": "muscles,are pushing,snake forward",
+    "order_progressive_1": "muscles,are,pushing,snake,forward",
+    "tiles_passive": [
+      "belly plates",
+      "are moved",
+      "by muscles"
+    ],
+    "tiles_passive_advanced": [
+      "belly",
+      "plates",
+      "are",
+      "moved",
+      "by",
+      "muscles"
+    ],
+    "order_passive_beginner_1": "belly plates,are moved,by muscles",
+    "order_passive_1": "belly,plates,are,moved,by,muscles",
+    "tiles_subordinate": [
+      "when muscles tighten in waves",
+      "snake",
+      "moves forward"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "muscles",
+      "tighten",
+      "in",
+      "waves",
+      "snake",
+      "moves",
+      "forward"
+    ],
+    "order_subordinate_beginner_1": "when muscles tighten in waves,snake,moves forward",
+    "order_subordinate_1": "when,muscles,tighten,in,waves,snake,moves,forward",
+    "order_subordinate_beginner_2": "snake,moves forward,when muscles tighten in waves",
+    "order_subordinate_2": "snake,moves,forward,when,muscles,tighten,in,waves"
+  },
+  {
+    "text_segment": "Snakes move in several ways. Most wriggle in S-shaped curves, pushing against bumps in the ground, while their belly scales catch so that they slide forward more easily than sideways. Heavy snakes can creep in a straight line, lifting and pulling their belly plates forward like a caterpillar. In tunnels, snakes bunch up and stretch out like an accordion. On loose sand, some rattlesnakes sidewind, throwing their bodies sideways in loops.",
+    "question": "Describe four ways snakes move",
+    "topic": "how_snakes_move",
+    "tiles_active": [
+      "rattlesnakes",
+      "sidewind",
+      "on sand"
+    ],
+    "tiles_active_advanced": [
+      "rattlesnakes",
+      "sidewind",
+      "on",
+      "sand"
+    ],
+    "order_active_beginner_1": "rattlesnakes,sidewind,on sand",
+    "order_active_1": "rattlesnakes,sidewind,on,sand",
+    "tiles_progressive": [
+      "rattlesnakes",
+      "are sidewinding",
+      "on sand"
+    ],
+    "tiles_progressive_advanced": [
+      "rattlesnakes",
+      "are",
+      "sidewinding",
+      "on",
+      "sand"
+    ],
+    "order_progressive_beginner_1": "rattlesnakes,are sidewinding,on sand",
+    "order_progressive_1": "rattlesnakes,are,sidewinding,on,sand",
+    "tiles_passive": [
+      "belly plates",
+      "are pulled forward",
+      "by heavy snakes"
+    ],
+    "tiles_passive_advanced": [
+      "belly",
+      "plates",
+      "are",
+      "pulled",
+      "forward",
+      "by",
+      "heavy",
+      "snakes"
+    ],
+    "order_passive_beginner_1": "belly plates,are pulled forward,by heavy snakes",
+    "order_passive_1": "belly,plates,are,pulled,forward,by,heavy,snakes",
+    "tiles_subordinate": [
+      "while most snakes wriggle",
+      "heavy ones",
+      "creep straight"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "most",
+      "snakes",
+      "wriggle",
+      "heavy",
+      "ones",
+      "creep",
+      "straight"
+    ],
+    "order_subordinate_beginner_1": "while most snakes wriggle,heavy ones,creep straight",
+    "order_subordinate_1": "while,most,snakes,wriggle,heavy,ones,creep,straight",
+    "order_subordinate_beginner_2": "heavy ones,creep straight,while most snakes wriggle",
+    "order_subordinate_2": "heavy,ones,creep,straight,while,most,snakes,wriggle"
+  },
+  {
+    "text_segment": "Most venomous snakes in the United States are pit vipers. They are named for a small pit on each side of the head, between the eye and the nostril, that senses heat. Using these pits, a pit viper can find a warm mouse even in total darkness.",
+    "question": "Explain how pit vipers find prey",
+    "topic": "venomous_species",
+    "tiles_active": [
+      "pits",
+      "sense",
+      "heat"
+    ],
+    "tiles_active_advanced": [
+      "pits",
+      "sense",
+      "heat"
+    ],
+    "order_active_beginner_1": "pits,sense,heat",
+    "order_active_1": "pits,sense,heat",
+    "tiles_progressive": [
+      "pits",
+      "are sensing",
+      "heat"
+    ],
+    "tiles_progressive_advanced": [
+      "pits",
+      "are",
+      "sensing",
+      "heat"
+    ],
+    "order_progressive_beginner_1": "pits,are sensing,heat",
+    "order_progressive_1": "pits,are,sensing,heat",
+    "tiles_passive": [
+      "warm mice",
+      "are found",
+      "in darkness"
+    ],
+    "tiles_passive_advanced": [
+      "warm",
+      "mice",
+      "are",
+      "found",
+      "in",
+      "darkness"
+    ],
+    "order_passive_beginner_1": "warm mice,are found,in darkness",
+    "order_passive_1": "warm,mice,are,found,in,darkness",
+    "tiles_subordinate": [
+      "because pits sense heat",
+      "vipers",
+      "find mice at night"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "pits",
+      "sense",
+      "heat",
+      "vipers",
+      "find",
+      "mice",
+      "at",
+      "night"
+    ],
+    "order_subordinate_beginner_1": "because pits sense heat,vipers,find mice at night",
+    "order_subordinate_1": "because,pits,sense,heat,vipers,find,mice,at,night",
+    "order_subordinate_beginner_2": "vipers,find mice at night,because pits sense heat",
+    "order_subordinate_2": "vipers,find,mice,at,night,because,pits,sense,heat"
+  },
+  {
+    "text_segment": "Rattlesnakes are pit vipers with a rattle at the tip of the tail, made of loose, hollow segments. When a rattlesnake shakes it, the buzzing warns large animals to keep away. The eastern diamondback of the southeastern pine lands is the largest venomous snake in North America. The western diamondback lives in the Southwest, and the timber rattlesnake lives in eastern forests.",
+    "question": "Explain how rattlesnakes warn animals",
+    "topic": "venomous_species",
+    "tiles_active": [
+      "rattles",
+      "warn",
+      "large animals"
+    ],
+    "tiles_active_advanced": [
+      "rattles",
+      "warn",
+      "large",
+      "animals"
+    ],
+    "order_active_beginner_1": "rattles,warn,large animals",
+    "order_active_1": "rattles,warn,large,animals",
+    "tiles_progressive": [
+      "rattles",
+      "are warning",
+      "large animals"
+    ],
+    "tiles_progressive_advanced": [
+      "rattles",
+      "are",
+      "warning",
+      "large",
+      "animals"
+    ],
+    "order_progressive_beginner_1": "rattles,are warning,large animals",
+    "order_progressive_1": "rattles,are,warning,large,animals",
+    "tiles_passive": [
+      "large animals",
+      "are warned",
+      "by rattles"
+    ],
+    "tiles_passive_advanced": [
+      "large",
+      "animals",
+      "are",
+      "warned",
+      "by",
+      "rattles"
+    ],
+    "order_passive_beginner_1": "large animals,are warned,by rattles",
+    "order_passive_1": "large,animals,are,warned,by,rattles",
+    "tiles_subordinate": [
+      "when rattlesnakes shake their tails",
+      "buzzing",
+      "warns animals away"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "rattlesnakes",
+      "shake",
+      "their",
+      "tails",
+      "buzzing",
+      "warns",
+      "animals",
+      "away"
+    ],
+    "order_subordinate_beginner_1": "when rattlesnakes shake their tails,buzzing,warns animals away",
+    "order_subordinate_1": "when,rattlesnakes,shake,their,tails,buzzing,warns,animals,away",
+    "order_subordinate_beginner_2": "buzzing,warns animals away,when rattlesnakes shake their tails",
+    "order_subordinate_2": "buzzing,warns,animals,away,when,rattlesnakes,shake,their,tails"
+  },
+  {
+    "text_segment": "Copperheads have tan bodies crossed with bands shaped like hourglasses, and they blend into dead leaves in eastern woods. Cottonmouths, also called water moccasins, live in southeastern swamps and streams. When threatened, a cottonmouth opens its mouth wide to show the white inside, which gives the snake its name.",
+    "question": "Describe copperheads and cottonmouths",
+    "topic": "venomous_species",
+    "tiles_active": [
+      "copperheads",
+      "blend into",
+      "dead leaves"
+    ],
+    "tiles_active_advanced": [
+      "copperheads",
+      "blend",
+      "into",
+      "dead",
+      "leaves"
+    ],
+    "order_active_beginner_1": "copperheads,blend into,dead leaves",
+    "order_active_1": "copperheads,blend,into,dead,leaves",
+    "tiles_progressive": [
+      "copperheads",
+      "are blending into",
+      "dead leaves"
+    ],
+    "tiles_progressive_advanced": [
+      "copperheads",
+      "are",
+      "blending",
+      "into",
+      "dead",
+      "leaves"
+    ],
+    "order_progressive_beginner_1": "copperheads,are blending into,dead leaves",
+    "order_progressive_1": "copperheads,are,blending,into,dead,leaves",
+    "tiles_passive": [
+      "white mouths",
+      "are shown",
+      "by cottonmouths"
+    ],
+    "tiles_passive_advanced": [
+      "white",
+      "mouths",
+      "are",
+      "shown",
+      "by",
+      "cottonmouths"
+    ],
+    "order_passive_beginner_1": "white mouths,are shown,by cottonmouths",
+    "order_passive_1": "white,mouths,are,shown,by,cottonmouths",
+    "tiles_subordinate": [
+      "when cottonmouths are threatened",
+      "they",
+      "open their mouths"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "cottonmouths",
+      "are",
+      "threatened",
+      "they",
+      "open",
+      "their",
+      "mouths"
+    ],
+    "order_subordinate_beginner_1": "when cottonmouths are threatened,they,open their mouths",
+    "order_subordinate_1": "when,cottonmouths,are,threatened,they,open,their,mouths",
+    "order_subordinate_beginner_2": "they,open their mouths,when cottonmouths are threatened",
+    "order_subordinate_2": "they,open,their,mouths,when,cottonmouths,are,threatened"
+  },
+  {
+    "text_segment": "Coral snakes are not pit vipers. They are slender snakes with bands of red, yellow, and black, found in the Southeast and Southwest, and their venom is very strong. Several harmless snakes, like the scarlet kingsnake, have similar bands. Predators that have learned to avoid coral snakes tend to leave the look-alikes alone too.",
+    "question": "Explain how look-alikes copy coral snakes",
+    "topic": "venomous_species",
+    "tiles_active": [
+      "predators",
+      "avoid",
+      "coral snakes"
+    ],
+    "tiles_active_advanced": [
+      "predators",
+      "avoid",
+      "coral",
+      "snakes"
+    ],
+    "order_active_beginner_1": "predators,avoid,coral snakes",
+    "order_active_1": "predators,avoid,coral,snakes",
+    "tiles_progressive": [
+      "predators",
+      "are avoiding",
+      "coral snakes"
+    ],
+    "tiles_progressive_advanced": [
+      "predators",
+      "are",
+      "avoiding",
+      "coral",
+      "snakes"
+    ],
+    "order_progressive_beginner_1": "predators,are avoiding,coral snakes",
+    "order_progressive_1": "predators,are,avoiding,coral,snakes",
+    "tiles_passive": [
+      "look-alikes",
+      "are left alone",
+      "by predators"
+    ],
+    "tiles_passive_advanced": [
+      "look-alikes",
+      "are",
+      "left",
+      "alone",
+      "by",
+      "predators"
+    ],
+    "order_passive_beginner_1": "look-alikes,are left alone,by predators",
+    "order_passive_1": "look-alikes,are,left,alone,by,predators",
+    "tiles_subordinate": [
+      "because predators avoid coral snakes",
+      "look-alikes",
+      "stay safer"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "predators",
+      "avoid",
+      "coral",
+      "snakes",
+      "look-alikes",
+      "stay",
+      "safer"
+    ],
+    "order_subordinate_beginner_1": "because predators avoid coral snakes,look-alikes,stay safer",
+    "order_subordinate_1": "because,predators,avoid,coral,snakes,look-alikes,stay,safer",
+    "order_subordinate_beginner_2": "look-alikes,stay safer,because predators avoid coral snakes",
+    "order_subordinate_2": "look-alikes,stay,safer,because,predators,avoid,coral,snakes"
+  },
+  {
+    "text_segment": "The Gila monster, a heavy lizard with beaded black and orange or pink skin, is the only venomous lizard in the United States. It lives in the deserts of the Southwest. Instead of striking like a snake, it bites and holds on, and venom flows along grooves in its teeth. It is slow and shy, and it rarely bites people.",
+    "question": "Describe the Gila monster",
+    "topic": "venomous_species",
+    "tiles_active": [
+      "Gila monsters",
+      "bite",
+      "and hold on"
+    ],
+    "tiles_active_advanced": [
+      "Gila",
+      "monsters",
+      "bite",
+      "and",
+      "hold",
+      "on"
+    ],
+    "order_active_beginner_1": "Gila monsters,bite,and hold on",
+    "order_active_1": "Gila,monsters,bite,and,hold,on",
+    "tiles_progressive": [
+      "Gila monsters",
+      "are living",
+      "in deserts"
+    ],
+    "tiles_progressive_advanced": [
+      "Gila",
+      "monsters",
+      "are",
+      "living",
+      "in",
+      "deserts"
+    ],
+    "order_progressive_beginner_1": "Gila monsters,are living,in deserts",
+    "order_progressive_1": "Gila,monsters,are,living,in,deserts",
+    "tiles_passive": [
+      "venom",
+      "is carried",
+      "along tooth grooves"
+    ],
+    "tiles_passive_advanced": [
+      "venom",
+      "is",
+      "carried",
+      "along",
+      "tooth",
+      "grooves"
+    ],
+    "order_passive_beginner_1": "venom,is carried,along tooth grooves",
+    "order_passive_1": "venom,is,carried,along,tooth,grooves",
+    "tiles_subordinate": [
+      "although its venom is real",
+      "Gila monster",
+      "rarely bites people"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "its",
+      "venom",
+      "is",
+      "real",
+      "Gila",
+      "monster",
+      "rarely",
+      "bites",
+      "people"
+    ],
+    "order_subordinate_beginner_1": "although its venom is real,Gila monster,rarely bites people",
+    "order_subordinate_1": "although,its,venom,is,real,Gila,monster,rarely,bites,people",
+    "order_subordinate_beginner_2": "Gila monster,rarely bites people,although its venom is real",
+    "order_subordinate_2": "Gila,monster,rarely,bites,people,although,its,venom,is,real"
+  },
+  {
+    "text_segment": "If someone is bitten by a venomous snake, stay calm, move away from the snake, and call for emergency help at once. Keep the person still and remove rings or tight clothing near the bite, because it may swell. Do not cut the bite, try to suck out venom, apply ice, or use a tight band. The treatment that works is antivenom, given at a hospital.",
+    "question": "Explain what to do after a snakebite",
+    "topic": "venomous_species",
+    "tiles_active": [
+      "rescuers",
+      "call",
+      "for help"
+    ],
+    "tiles_active_advanced": [
+      "rescuers",
+      "call",
+      "for",
+      "help"
+    ],
+    "order_active_beginner_1": "rescuers,call,for help",
+    "order_active_1": "rescuers,call,for,help",
+    "tiles_progressive": [
+      "rescuers",
+      "are calling",
+      "for help"
+    ],
+    "tiles_progressive_advanced": [
+      "rescuers",
+      "are",
+      "calling",
+      "for",
+      "help"
+    ],
+    "order_progressive_beginner_1": "rescuers,are calling,for help",
+    "order_progressive_1": "rescuers,are,calling,for,help",
+    "tiles_passive": [
+      "antivenom",
+      "is given",
+      "at hospitals"
+    ],
+    "tiles_passive_advanced": [
+      "antivenom",
+      "is",
+      "given",
+      "at",
+      "hospitals"
+    ],
+    "order_passive_beginner_1": "antivenom,is given,at hospitals",
+    "order_passive_1": "antivenom,is,given,at,hospitals",
+    "tiles_subordinate": [
+      "because bites may swell",
+      "rescuers",
+      "remove rings"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "bites",
+      "may",
+      "swell",
+      "rescuers",
+      "remove",
+      "rings"
+    ],
+    "order_subordinate_beginner_1": "because bites may swell,rescuers,remove rings",
+    "order_subordinate_1": "because,bites,may,swell,rescuers,remove,rings",
+    "order_subordinate_beginner_2": "rescuers,remove rings,because bites may swell",
+    "order_subordinate_2": "rescuers,remove,rings,because,bites,may,swell"
+  },
+  {
+    "text_segment": "Because reptiles depend on outside heat, a reptile kept in captivity needs a warm end and a cool end in its enclosure. It moves back and forth between them to control its temperature, just as it would in the wild. Many reptiles also need special ultraviolet light to build strong bones.",
+    "question": "Explain how a reptile controls its temperature",
+    "topic": "caring_for_them",
+    "tiles_active": [
+      "reptiles",
+      "move",
+      "between warm and cool"
+    ],
+    "tiles_active_advanced": [
+      "reptiles",
+      "move",
+      "between",
+      "warm",
+      "and",
+      "cool"
+    ],
+    "order_active_beginner_1": "reptiles,move,between warm and cool",
+    "order_active_1": "reptiles,move,between,warm,and,cool",
+    "tiles_progressive": [
+      "reptiles",
+      "are moving",
+      "between warm and cool"
+    ],
+    "tiles_progressive_advanced": [
+      "reptiles",
+      "are",
+      "moving",
+      "between",
+      "warm",
+      "and",
+      "cool"
+    ],
+    "order_progressive_beginner_1": "reptiles,are moving,between warm and cool",
+    "order_progressive_1": "reptiles,are,moving,between,warm,and,cool",
+    "tiles_passive": [
+      "enclosures",
+      "are given",
+      "warm ends"
+    ],
+    "tiles_passive_advanced": [
+      "enclosures",
+      "are",
+      "given",
+      "warm",
+      "ends"
+    ],
+    "order_passive_beginner_1": "enclosures,are given,warm ends",
+    "order_passive_1": "enclosures,are,given,warm,ends",
+    "tiles_subordinate": [
+      "because reptiles need outside heat",
+      "enclosures",
+      "have warm ends"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "reptiles",
+      "need",
+      "outside",
+      "heat",
+      "enclosures",
+      "have",
+      "warm",
+      "ends"
+    ],
+    "order_subordinate_beginner_1": "because reptiles need outside heat,enclosures,have warm ends",
+    "order_subordinate_1": "because,reptiles,need,outside,heat,enclosures,have,warm,ends",
+    "order_subordinate_beginner_2": "enclosures,have warm ends,because reptiles need outside heat",
+    "order_subordinate_2": "enclosures,have,warm,ends,because,reptiles,need,outside,heat"
+  },
+  {
+    "text_segment": "Snakes shed their whole skin, often in one piece, turned inside out like a sock. A few days before, the snake's eyes turn cloudy and blue, and it may hide. Lizards shed in patches. The right humidity helps the old skin come off cleanly.",
+    "question": "Explain how snakes shed",
+    "topic": "caring_for_them",
+    "tiles_active": [
+      "snakes",
+      "shed",
+      "whole skins"
+    ],
+    "tiles_active_advanced": [
+      "snakes",
+      "shed",
+      "whole",
+      "skins"
+    ],
+    "order_active_beginner_1": "snakes,shed,whole skins",
+    "order_active_1": "snakes,shed,whole,skins",
+    "tiles_progressive": [
+      "snakes",
+      "are shedding",
+      "whole skins"
+    ],
+    "tiles_progressive_advanced": [
+      "snakes",
+      "are",
+      "shedding",
+      "whole",
+      "skins"
+    ],
+    "order_progressive_beginner_1": "snakes,are shedding,whole skins",
+    "order_progressive_1": "snakes,are,shedding,whole,skins",
+    "tiles_passive": [
+      "old skin",
+      "is shed",
+      "in one piece"
+    ],
+    "tiles_passive_advanced": [
+      "old",
+      "skin",
+      "is",
+      "shed",
+      "in",
+      "one",
+      "piece"
+    ],
+    "order_passive_beginner_1": "old skin,is shed,in one piece",
+    "order_passive_1": "old,skin,is,shed,in,one,piece",
+    "tiles_subordinate": [
+      "before snakes shed",
+      "their eyes",
+      "turn cloudy"
+    ],
+    "tiles_subordinate_advanced": [
+      "before",
+      "snakes",
+      "shed",
+      "their",
+      "eyes",
+      "turn",
+      "cloudy"
+    ],
+    "order_subordinate_beginner_1": "before snakes shed,their eyes,turn cloudy",
+    "order_subordinate_1": "before,snakes,shed,their,eyes,turn,cloudy",
+    "order_subordinate_beginner_2": "their eyes,turn cloudy,before snakes shed",
+    "order_subordinate_2": "their,eyes,turn,cloudy,before,snakes,shed"
+  },
+  {
+    "text_segment": "Amphibians need clean, cool, damp homes. Because their skin absorbs almost anything it touches, water for amphibians must be free of chlorine, and hands should be wet and free of soap or lotion before touching them.",
+    "question": "Explain how to care for amphibians",
+    "topic": "caring_for_them",
+    "tiles_active": [
+      "amphibian skin",
+      "absorbs",
+      "chemicals"
+    ],
+    "tiles_active_advanced": [
+      "amphibian",
+      "skin",
+      "absorbs",
+      "chemicals"
+    ],
+    "order_active_beginner_1": "amphibian skin,absorbs,chemicals",
+    "order_active_1": "amphibian,skin,absorbs,chemicals",
+    "tiles_progressive": [
+      "amphibian skin",
+      "is absorbing",
+      "chemicals"
+    ],
+    "tiles_progressive_advanced": [
+      "amphibian",
+      "skin",
+      "is",
+      "absorbing",
+      "chemicals"
+    ],
+    "order_progressive_beginner_1": "amphibian skin,is absorbing,chemicals",
+    "order_progressive_1": "amphibian,skin,is,absorbing,chemicals",
+    "tiles_passive": [
+      "chlorine",
+      "is removed",
+      "from water"
+    ],
+    "tiles_passive_advanced": [
+      "chlorine",
+      "is",
+      "removed",
+      "from",
+      "water"
+    ],
+    "order_passive_beginner_1": "chlorine,is removed,from water",
+    "order_passive_1": "chlorine,is,removed,from,water",
+    "tiles_subordinate": [
+      "because skin absorbs everything",
+      "water",
+      "must be clean"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "skin",
+      "absorbs",
+      "everything",
+      "water",
+      "must",
+      "be",
+      "clean"
+    ],
+    "order_subordinate_beginner_1": "because skin absorbs everything,water,must be clean",
+    "order_subordinate_1": "because,skin,absorbs,everything,water,must,be,clean",
+    "order_subordinate_beginner_2": "water,must be clean,because skin absorbs everything",
+    "order_subordinate_2": "water,must,be,clean,because,skin,absorbs,everything"
+  },
+  {
+    "text_segment": "Always wash your hands after handling a reptile or amphibian, because many carry germs that can make people sick. When a study is over, an animal taken from the wild should go back to the exact place it was found, or to a caretaker approved by an expert. Pet reptiles and amphibians must never be released into the wild.",
+    "question": "Explain how to study animals safely and fairly",
+    "topic": "caring_for_them",
+    "tiles_active": [
+      "you",
+      "wash",
+      "hands afterward"
+    ],
+    "tiles_active_advanced": [
+      "you",
+      "wash",
+      "hands",
+      "afterward"
+    ],
+    "order_active_beginner_1": "you,wash,hands afterward",
+    "order_active_1": "you,wash,hands,afterward",
+    "tiles_progressive": [
+      "you",
+      "are washing",
+      "hands afterward"
+    ],
+    "tiles_progressive_advanced": [
+      "you",
+      "are",
+      "washing",
+      "hands",
+      "afterward"
+    ],
+    "order_progressive_beginner_1": "you,are washing,hands afterward",
+    "order_progressive_1": "you,are,washing,hands,afterward",
+    "tiles_passive": [
+      "wild animals",
+      "are returned",
+      "to where they were found"
+    ],
+    "tiles_passive_advanced": [
+      "wild",
+      "animals",
+      "are",
+      "returned",
+      "to",
+      "where",
+      "they",
+      "were",
+      "found"
+    ],
+    "order_passive_beginner_1": "wild animals,are returned,to where they were found",
+    "order_passive_1": "wild,animals,are,returned,to,where,they,were,found",
+    "tiles_subordinate": [
+      "when studies end",
+      "wild animals",
+      "go back home"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "studies",
+      "end",
+      "wild",
+      "animals",
+      "go",
+      "back",
+      "home"
+    ],
+    "order_subordinate_beginner_1": "when studies end,wild animals,go back home",
+    "order_subordinate_1": "when,studies,end,wild,animals,go,back,home",
+    "order_subordinate_beginner_2": "wild animals,go back home,when studies end",
+    "order_subordinate_2": "wild,animals,go,back,home,when,studies,end"
+  },
+  {
+    "text_segment": "On warm, wet nights in spring, male frogs and toads call to attract females. Each species has its own call, so females can find males of their own kind even in a crowded pond.",
+    "question": "Explain why frogs call",
+    "topic": "night_voices",
+    "tiles_active": [
+      "males",
+      "call",
+      "to attract females"
+    ],
+    "tiles_active_advanced": [
+      "males",
+      "call",
+      "to",
+      "attract",
+      "females"
+    ],
+    "order_active_beginner_1": "males,call,to attract females",
+    "order_active_1": "males,call,to,attract,females",
+    "tiles_progressive": [
+      "males",
+      "are calling",
+      "to attract females"
+    ],
+    "tiles_progressive_advanced": [
+      "males",
+      "are",
+      "calling",
+      "to",
+      "attract",
+      "females"
+    ],
+    "order_progressive_beginner_1": "males,are calling,to attract females",
+    "order_progressive_1": "males,are,calling,to,attract,females",
+    "tiles_passive": [
+      "females",
+      "are attracted",
+      "by calls"
+    ],
+    "tiles_passive_advanced": [
+      "females",
+      "are",
+      "attracted",
+      "by",
+      "calls"
+    ],
+    "order_passive_beginner_1": "females,are attracted,by calls",
+    "order_passive_1": "females,are,attracted,by,calls",
+    "tiles_subordinate": [
+      "because each species calls differently",
+      "females",
+      "find their own kind"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "each",
+      "species",
+      "calls",
+      "differently",
+      "females",
+      "find",
+      "their",
+      "own",
+      "kind"
+    ],
+    "order_subordinate_beginner_1": "because each species calls differently,females,find their own kind",
+    "order_subordinate_1": "because,each,species,calls,differently,females,find,their,own,kind",
+    "order_subordinate_beginner_2": "females,find their own kind,because each species calls differently",
+    "order_subordinate_2": "females,find,their,own,kind,because,each,species,calls,differently"
+  },
+  {
+    "text_segment": "A calling frog fills a stretchy pouch of skin called a vocal sac. The sac swells like a balloon and makes the call louder, so it carries across the water.",
+    "question": "Explain how the vocal sac works",
+    "topic": "night_voices",
+    "tiles_active": [
+      "vocal sacs",
+      "amplify",
+      "calls"
+    ],
+    "tiles_active_advanced": [
+      "vocal",
+      "sacs",
+      "amplify",
+      "calls"
+    ],
+    "order_active_beginner_1": "vocal sacs,amplify,calls",
+    "order_active_1": "vocal,sacs,amplify,calls",
+    "tiles_progressive": [
+      "vocal sacs",
+      "are swelling",
+      "like balloons"
+    ],
+    "tiles_progressive_advanced": [
+      "vocal",
+      "sacs",
+      "are",
+      "swelling",
+      "like",
+      "balloons"
+    ],
+    "order_progressive_beginner_1": "vocal sacs,are swelling,like balloons",
+    "order_progressive_1": "vocal,sacs,are,swelling,like,balloons",
+    "tiles_passive": [
+      "calls",
+      "are made louder",
+      "by vocal sacs"
+    ],
+    "tiles_passive_advanced": [
+      "calls",
+      "are",
+      "made",
+      "louder",
+      "by",
+      "vocal",
+      "sacs"
+    ],
+    "order_passive_beginner_1": "calls,are made louder,by vocal sacs",
+    "order_passive_1": "calls,are,made,louder,by,vocal,sacs",
+    "tiles_subordinate": [
+      "as sacs swell",
+      "calls",
+      "grow louder"
+    ],
+    "tiles_subordinate_advanced": [
+      "as",
+      "sacs",
+      "swell",
+      "calls",
+      "grow",
+      "louder"
+    ],
+    "order_subordinate_beginner_1": "as sacs swell,calls,grow louder",
+    "order_subordinate_1": "as,sacs,swell,calls,grow,louder",
+    "order_subordinate_beginner_2": "calls,grow louder,as sacs swell",
+    "order_subordinate_2": "calls,grow,louder,as,sacs,swell"
+  },
+  {
+    "text_segment": "You can learn frogs by ear. Spring peepers make a high, sharp peep. American toads give a long, musical trill. Bullfrogs, the largest frogs in North America, make a deep \"jug-o-rum.\" The famous \"ribbit\" heard in movies is the call of the Pacific chorus frog.",
+    "question": "Explain how to learn frog calls",
+    "topic": "night_voices",
+    "tiles_active": [
+      "spring peepers",
+      "make",
+      "high peeps"
+    ],
+    "tiles_active_advanced": [
+      "spring",
+      "peepers",
+      "make",
+      "high",
+      "peeps"
+    ],
+    "order_active_beginner_1": "spring peepers,make,high peeps",
+    "order_active_1": "spring,peepers,make,high,peeps",
+    "tiles_progressive": [
+      "spring peepers",
+      "are peeping",
+      "in ponds"
+    ],
+    "tiles_progressive_advanced": [
+      "spring",
+      "peepers",
+      "are",
+      "peeping",
+      "in",
+      "ponds"
+    ],
+    "order_progressive_beginner_1": "spring peepers,are peeping,in ponds",
+    "order_progressive_1": "spring,peepers,are,peeping,in,ponds",
+    "tiles_passive": [
+      "ribbit calls",
+      "are made",
+      "by Pacific chorus frogs"
+    ],
+    "tiles_passive_advanced": [
+      "ribbit",
+      "calls",
+      "are",
+      "made",
+      "by",
+      "Pacific",
+      "chorus",
+      "frogs"
+    ],
+    "order_passive_beginner_1": "ribbit calls,are made,by Pacific chorus frogs",
+    "order_passive_1": "ribbit,calls,are,made,by,Pacific,chorus,frogs",
+    "tiles_subordinate": [
+      "although movies use ribbits",
+      "only one frog",
+      "makes them"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "movies",
+      "use",
+      "ribbits",
+      "only",
+      "one",
+      "frog",
+      "makes",
+      "them"
+    ],
+    "order_subordinate_beginner_1": "although movies use ribbits,only one frog,makes them",
+    "order_subordinate_1": "although,movies,use,ribbits,only,one,frog,makes,them",
+    "order_subordinate_beginner_2": "only one frog,makes them,although movies use ribbits",
+    "order_subordinate_2": "only,one,frog,makes,them,although,movies,use,ribbits"
+  },
+  {
+    "text_segment": "Many people once believed that touching a toad gives you warts. It does not. Warts are caused by a human virus, not by toads. The bumps on a toad's skin are not warts either; many of them are glands.",
+    "question": "Explain the myth about toads and warts",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "viruses",
+      "cause",
+      "warts"
+    ],
+    "tiles_active_advanced": [
+      "viruses",
+      "cause",
+      "warts"
+    ],
+    "order_active_beginner_1": "viruses,cause,warts",
+    "order_active_1": "viruses,cause,warts",
+    "tiles_progressive": [
+      "viruses",
+      "are causing",
+      "warts"
+    ],
+    "tiles_progressive_advanced": [
+      "viruses",
+      "are",
+      "causing",
+      "warts"
+    ],
+    "order_progressive_beginner_1": "viruses,are causing,warts",
+    "order_progressive_1": "viruses,are,causing,warts",
+    "tiles_passive": [
+      "warts",
+      "are caused",
+      "by viruses"
+    ],
+    "tiles_passive_advanced": [
+      "warts",
+      "are",
+      "caused",
+      "by",
+      "viruses"
+    ],
+    "order_passive_beginner_1": "warts,are caused,by viruses",
+    "order_passive_1": "warts,are,caused,by,viruses",
+    "tiles_subordinate": [
+      "although people once believed it",
+      "toads",
+      "do not cause warts"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "people",
+      "once",
+      "believed",
+      "it",
+      "toads",
+      "do",
+      "not",
+      "cause",
+      "warts"
+    ],
+    "order_subordinate_beginner_1": "although people once believed it,toads,do not cause warts",
+    "order_subordinate_1": "although,people,once,believed,it,toads,do,not,cause,warts",
+    "order_subordinate_beginner_2": "toads,do not cause warts,although people once believed it",
+    "order_subordinate_2": "toads,do,not,cause,warts,although,people,once,believed,it"
+  },
+  {
+    "text_segment": "People often think snakes are slimy, but snake skin is dry and smooth. Another false belief is that you can tell a rattlesnake's age by counting its rattle segments. A snake adds a segment each time it sheds, which can happen several times a year, and old segments break off.",
+    "question": "Explain myths about snake skin and rattles",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "snakes",
+      "add segments",
+      "when shedding"
+    ],
+    "tiles_active_advanced": [
+      "snakes",
+      "add",
+      "segments",
+      "when",
+      "shedding"
+    ],
+    "order_active_beginner_1": "snakes,add segments,when shedding",
+    "order_active_1": "snakes,add,segments,when,shedding",
+    "tiles_progressive": [
+      "snakes",
+      "are adding",
+      "rattle segments"
+    ],
+    "tiles_progressive_advanced": [
+      "snakes",
+      "are",
+      "adding",
+      "rattle",
+      "segments"
+    ],
+    "order_progressive_beginner_1": "snakes,are adding,rattle segments",
+    "order_progressive_1": "snakes,are,adding,rattle,segments",
+    "tiles_passive": [
+      "old segments",
+      "are broken off",
+      "over time"
+    ],
+    "tiles_passive_advanced": [
+      "old",
+      "segments",
+      "are",
+      "broken",
+      "off",
+      "over",
+      "time"
+    ],
+    "order_passive_beginner_1": "old segments,are broken off,over time",
+    "order_passive_1": "old,segments,are,broken,off,over,time",
+    "tiles_subordinate": [
+      "because snakes shed often",
+      "rattles",
+      "do not show age"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "snakes",
+      "shed",
+      "often",
+      "rattles",
+      "do",
+      "not",
+      "show",
+      "age"
+    ],
+    "order_subordinate_beginner_1": "because snakes shed often,rattles,do not show age",
+    "order_subordinate_1": "because,snakes,shed,often,rattles,do,not,show,age",
+    "order_subordinate_beginner_2": "rattles,do not show age,because snakes shed often",
+    "order_subordinate_2": "rattles,do,not,show,age,because,snakes,shed,often"
+  },
+  {
+    "text_segment": "Snakes do not really unhinge their jaws; stretchy tissue lets the jaw open wide. And milk snakes do not drink milk from cows, as an old story claimed. They were probably seen in barns hunting mice.",
+    "question": "Explain myths about snake jaws and milk snakes",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "stretchy tissue",
+      "opens",
+      "jaws wide"
+    ],
+    "tiles_active_advanced": [
+      "stretchy",
+      "tissue",
+      "opens",
+      "jaws",
+      "wide"
+    ],
+    "order_active_beginner_1": "stretchy tissue,opens,jaws wide",
+    "order_active_1": "stretchy,tissue,opens,jaws,wide",
+    "tiles_progressive": [
+      "milk snakes",
+      "were hunting",
+      "mice in barns"
+    ],
+    "tiles_progressive_advanced": [
+      "milk",
+      "snakes",
+      "were",
+      "hunting",
+      "mice",
+      "in",
+      "barns"
+    ],
+    "order_progressive_beginner_1": "milk snakes,were hunting,mice in barns",
+    "order_progressive_1": "milk,snakes,were,hunting,mice,in,barns",
+    "tiles_passive": [
+      "jaws",
+      "are opened wide",
+      "by stretchy tissue"
+    ],
+    "tiles_passive_advanced": [
+      "jaws",
+      "are",
+      "opened",
+      "wide",
+      "by",
+      "stretchy",
+      "tissue"
+    ],
+    "order_passive_beginner_1": "jaws,are opened wide,by stretchy tissue",
+    "order_passive_1": "jaws,are,opened,wide,by,stretchy,tissue",
+    "tiles_subordinate": [
+      "although old stories said so",
+      "these snakes",
+      "never drink milk"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "old",
+      "stories",
+      "said",
+      "so",
+      "these",
+      "snakes",
+      "never",
+      "drink",
+      "milk"
+    ],
+    "order_subordinate_beginner_1": "although old stories said so,these snakes,never drink milk",
+    "order_subordinate_1": "although,old,stories,said,so,these,snakes,never,drink,milk",
+    "order_subordinate_beginner_2": "these snakes,never drink milk,although old stories said so",
+    "order_subordinate_2": "these,snakes,never,drink,milk,although,old,stories,said,so"
+  },
+  {
+    "text_segment": "When the eastern hognose snake is threatened, it flattens its neck and hisses. If that fails, it rolls onto its back, opens its mouth, and plays dead. If someone turns it right side up, it rolls onto its back again, as if a dead snake had to lie belly up.",
+    "question": "Explain how the hognose snake plays dead",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "hognose snakes",
+      "play",
+      "dead"
+    ],
+    "tiles_active_advanced": [
+      "hognose",
+      "snakes",
+      "play",
+      "dead"
+    ],
+    "order_active_beginner_1": "hognose snakes,play,dead",
+    "order_active_1": "hognose,snakes,play,dead",
+    "tiles_progressive": [
+      "hognose snakes",
+      "are playing",
+      "dead"
+    ],
+    "tiles_progressive_advanced": [
+      "hognose",
+      "snakes",
+      "are",
+      "playing",
+      "dead"
+    ],
+    "order_progressive_beginner_1": "hognose snakes,are playing,dead",
+    "order_progressive_1": "hognose,snakes,are,playing,dead",
+    "tiles_passive": [
+      "threats",
+      "are met",
+      "with hissing"
+    ],
+    "tiles_passive_advanced": [
+      "threats",
+      "are",
+      "met",
+      "with",
+      "hissing"
+    ],
+    "order_passive_beginner_1": "threats,are met,with hissing",
+    "order_passive_1": "threats,are,met,with,hissing",
+    "tiles_subordinate": [
+      "if hissing fails",
+      "hognose snake",
+      "rolls over"
+    ],
+    "tiles_subordinate_advanced": [
+      "if",
+      "hissing",
+      "fails",
+      "hognose",
+      "snake",
+      "rolls",
+      "over"
+    ],
+    "order_subordinate_beginner_1": "if hissing fails,hognose snake,rolls over",
+    "order_subordinate_1": "if,hissing,fails,hognose,snake,rolls,over",
+    "order_subordinate_beginner_2": "hognose snake,rolls over,if hissing fails",
+    "order_subordinate_2": "hognose,snake,rolls,over,if,hissing,fails"
+  },
+  {
+    "text_segment": "Wood frogs survive winter by freezing. Much of the water in their bodies turns to ice, and their hearts stop beating. Sugar in their cells keeps the cells from being destroyed. In spring they thaw out and hop away.",
+    "question": "Explain how wood frogs survive freezing",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "wood frogs",
+      "freeze",
+      "in winter"
+    ],
+    "tiles_active_advanced": [
+      "wood",
+      "frogs",
+      "freeze",
+      "in",
+      "winter"
+    ],
+    "order_active_beginner_1": "wood frogs,freeze,in winter",
+    "order_active_1": "wood,frogs,freeze,in,winter",
+    "tiles_progressive": [
+      "wood frogs",
+      "are thawing",
+      "in spring"
+    ],
+    "tiles_progressive_advanced": [
+      "wood",
+      "frogs",
+      "are",
+      "thawing",
+      "in",
+      "spring"
+    ],
+    "order_progressive_beginner_1": "wood frogs,are thawing,in spring",
+    "order_progressive_1": "wood,frogs,are,thawing,in,spring",
+    "tiles_passive": [
+      "cells",
+      "are protected",
+      "by sugar"
+    ],
+    "tiles_passive_advanced": [
+      "cells",
+      "are",
+      "protected",
+      "by",
+      "sugar"
+    ],
+    "order_passive_beginner_1": "cells,are protected,by sugar",
+    "order_passive_1": "cells,are,protected,by,sugar",
+    "tiles_subordinate": [
+      "when spring comes",
+      "frozen frogs",
+      "thaw out"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "spring",
+      "comes",
+      "frozen",
+      "frogs",
+      "thaw",
+      "out"
+    ],
+    "order_subordinate_beginner_1": "when spring comes,frozen frogs,thaw out",
+    "order_subordinate_1": "when,spring,comes,frozen,frogs,thaw,out",
+    "order_subordinate_beginner_2": "frozen frogs,thaw out,when spring comes",
+    "order_subordinate_2": "frozen,frogs,thaw,out,when,spring,comes"
+  },
+  {
+    "text_segment": "Rough-skinned newts of the West carry a poison strong enough to kill most predators. But in some places, common garter snakes have become resistant to it and can eat the newts. Over many generations, the newts' poison and the snakes' resistance have both grown stronger.",
+    "question": "Explain the newt and garter snake contest",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "garter snakes",
+      "eat",
+      "poisonous newts"
+    ],
+    "tiles_active_advanced": [
+      "garter",
+      "snakes",
+      "eat",
+      "poisonous",
+      "newts"
+    ],
+    "order_active_beginner_1": "garter snakes,eat,poisonous newts",
+    "order_active_1": "garter,snakes,eat,poisonous,newts",
+    "tiles_progressive": [
+      "newt poison",
+      "is growing",
+      "stronger"
+    ],
+    "tiles_progressive_advanced": [
+      "newt",
+      "poison",
+      "is",
+      "growing",
+      "stronger"
+    ],
+    "order_progressive_beginner_1": "newt poison,is growing,stronger",
+    "order_progressive_1": "newt,poison,is,growing,stronger",
+    "tiles_passive": [
+      "newt poison",
+      "is resisted",
+      "by garter snakes"
+    ],
+    "tiles_passive_advanced": [
+      "newt",
+      "poison",
+      "is",
+      "resisted",
+      "by",
+      "garter",
+      "snakes"
+    ],
+    "order_passive_beginner_1": "newt poison,is resisted,by garter snakes",
+    "order_passive_1": "newt,poison,is,resisted,by,garter,snakes",
+    "tiles_subordinate": [
+      "because snakes became resistant",
+      "they",
+      "can eat newts"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "snakes",
+      "became",
+      "resistant",
+      "they",
+      "can",
+      "eat",
+      "newts"
+    ],
+    "order_subordinate_beginner_1": "because snakes became resistant,they,can eat newts",
+    "order_subordinate_1": "because,snakes,became,resistant,they,can,eat,newts",
+    "order_subordinate_beginner_2": "they,can eat newts,because snakes became resistant",
+    "order_subordinate_2": "they,can,eat,newts,because,snakes,became,resistant"
+  },
+  {
+    "text_segment": "When a coyote or dog attacks, some horned lizards squirt a stream of blood from the corners of their eyes. The blood tastes bad to dogs and coyotes, which often back off.",
+    "question": "Explain how horned lizards defend themselves",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "horned lizards",
+      "squirt",
+      "blood"
+    ],
+    "tiles_active_advanced": [
+      "horned",
+      "lizards",
+      "squirt",
+      "blood"
+    ],
+    "order_active_beginner_1": "horned lizards,squirt,blood",
+    "order_active_1": "horned,lizards,squirt,blood",
+    "tiles_progressive": [
+      "horned lizards",
+      "are squirting",
+      "blood"
+    ],
+    "tiles_progressive_advanced": [
+      "horned",
+      "lizards",
+      "are",
+      "squirting",
+      "blood"
+    ],
+    "order_progressive_beginner_1": "horned lizards,are squirting,blood",
+    "order_progressive_1": "horned,lizards,are,squirting,blood",
+    "tiles_passive": [
+      "coyotes",
+      "are driven off",
+      "by bad-tasting blood"
+    ],
+    "tiles_passive_advanced": [
+      "coyotes",
+      "are",
+      "driven",
+      "off",
+      "by",
+      "bad-tasting",
+      "blood"
+    ],
+    "order_passive_beginner_1": "coyotes,are driven off,by bad-tasting blood",
+    "order_passive_1": "coyotes,are,driven,off,by,bad-tasting,blood",
+    "tiles_subordinate": [
+      "when coyotes attack",
+      "some lizards",
+      "squirt blood"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "coyotes",
+      "attack",
+      "some",
+      "lizards",
+      "squirt",
+      "blood"
+    ],
+    "order_subordinate_beginner_1": "when coyotes attack,some lizards,squirt blood",
+    "order_subordinate_1": "when,coyotes,attack,some,lizards,squirt,blood",
+    "order_subordinate_beginner_2": "some lizards,squirt blood,when coyotes attack",
+    "order_subordinate_2": "some,lizards,squirt,blood,when,coyotes,attack"
+  },
+  {
+    "text_segment": "A box turtle has a hinge on the bottom of its shell. When it is threatened, it pulls in its head and legs and closes the shell tight, like a box. Box turtles can live longer than many people, sometimes more than fifty years.",
+    "question": "Explain how box turtles protect themselves",
+    "topic": "myths_and_marvels",
+    "tiles_active": [
+      "box turtles",
+      "close",
+      "their shells"
+    ],
+    "tiles_active_advanced": [
+      "box",
+      "turtles",
+      "close",
+      "their",
+      "shells"
+    ],
+    "order_active_beginner_1": "box turtles,close,their shells",
+    "order_active_1": "box,turtles,close,their,shells",
+    "tiles_progressive": [
+      "box turtles",
+      "are closing",
+      "their shells"
+    ],
+    "tiles_progressive_advanced": [
+      "box",
+      "turtles",
+      "are",
+      "closing",
+      "their",
+      "shells"
+    ],
+    "order_progressive_beginner_1": "box turtles,are closing,their shells",
+    "order_progressive_1": "box,turtles,are,closing,their,shells",
+    "tiles_passive": [
+      "shells",
+      "are closed",
+      "with hinges"
+    ],
+    "tiles_passive_advanced": [
+      "shells",
+      "are",
+      "closed",
+      "with",
+      "hinges"
+    ],
+    "order_passive_beginner_1": "shells,are closed,with hinges",
+    "order_passive_1": "shells,are,closed,with,hinges",
+    "tiles_subordinate": [
+      "when box turtles are threatened",
+      "they",
+      "close up tight"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "box",
+      "turtles",
+      "are",
+      "threatened",
+      "they",
+      "close",
+      "up",
+      "tight"
+    ],
+    "order_subordinate_beginner_1": "when box turtles are threatened,they,close up tight",
+    "order_subordinate_1": "when,box,turtles,are,threatened,they,close,up,tight",
+    "order_subordinate_beginner_2": "they,close up tight,when box turtles are threatened",
+    "order_subordinate_2": "they,close,up,tight,when,box,turtles,are,threatened"
+  }
+]

@@ -1,0 +1,3339 @@
+[
+  {
+    "text_segment": "When a predator such as a fox, a dog, or a person comes near, a parent pretends to be hurt. It drags one wing, spreads its tail to flash its orange rump, calls loudly, and moves away from the nest. The predator follows what looks like easy prey. When the predator is far enough away, the killdeer suddenly recovers and flies off.",
+    "question": "Explain how a killdeer protects its nest",
+    "topic": "bird_behavior",
+    "tiles_active": [
+      "parent",
+      "leads predator",
+      "away from nest"
+    ],
+    "tiles_active_advanced": [
+      "parent",
+      "leads",
+      "predator",
+      "away",
+      "from",
+      "nest"
+    ],
+    "order_active_beginner_1": "parent,leads predator,away from nest",
+    "order_active_1": "parent,leads,predator,away,from,nest",
+    "tiles_progressive": [
+      "parent",
+      "is leading predator",
+      "away from nest"
+    ],
+    "tiles_progressive_advanced": [
+      "parent",
+      "is",
+      "leading",
+      "predator",
+      "away",
+      "from",
+      "nest"
+    ],
+    "order_progressive_beginner_1": "parent,is leading predator,away from nest",
+    "order_progressive_1": "parent,is,leading,predator,away,from,nest",
+    "tiles_passive": [
+      "predator",
+      "is led",
+      "away from nest"
+    ],
+    "tiles_passive_advanced": [
+      "predator",
+      "is",
+      "led",
+      "away",
+      "from",
+      "nest"
+    ],
+    "order_passive_beginner_1": "predator,is led,away from nest",
+    "order_passive_1": "predator,is,led,away,from,nest",
+    "tiles_subordinate": [
+      "when predator comes near",
+      "parent",
+      "pretends to be hurt"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "predator",
+      "comes",
+      "near",
+      "parent",
+      "pretends",
+      "to",
+      "be",
+      "hurt"
+    ],
+    "order_subordinate_beginner_1": "when predator comes near,parent,pretends to be hurt",
+    "order_subordinate_1": "when,predator,comes,near,parent,pretends,to,be,hurt",
+    "order_subordinate_beginner_2": "parent,pretends to be hurt,when predator comes near",
+    "order_subordinate_2": "parent,pretends,to,be,hurt,when,predator,comes,near"
+  },
+  {
+    "text_segment": "Every bird has feathers, and birds are the only living animals that do. Birds have beaks with no teeth, they lay eggs with hard shells, and they keep their bodies warm from the inside, the way mammals do. Most birds can fly, but not all. Penguins swim with their wings instead, and ostriches run.",
+    "question": "Explain what makes a bird a bird",
+    "topic": "what_is_a_bird",
+    "tiles_active": [
+      "birds",
+      "lay",
+      "hard-shelled eggs"
+    ],
+    "tiles_active_advanced": [
+      "birds",
+      "lay",
+      "hard-shelled",
+      "eggs"
+    ],
+    "order_active_beginner_1": "birds,lay,hard-shelled eggs",
+    "order_active_1": "birds,lay,hard-shelled,eggs",
+    "tiles_progressive": [
+      "birds",
+      "are laying",
+      "hard-shelled eggs"
+    ],
+    "tiles_progressive_advanced": [
+      "birds",
+      "are",
+      "laying",
+      "hard-shelled",
+      "eggs"
+    ],
+    "order_progressive_beginner_1": "birds,are laying,hard-shelled eggs",
+    "order_progressive_1": "birds,are,laying,hard-shelled,eggs",
+    "tiles_passive": [
+      "hard-shelled eggs",
+      "are laid",
+      "by birds"
+    ],
+    "tiles_passive_advanced": [
+      "hard-shelled",
+      "eggs",
+      "are",
+      "laid",
+      "by",
+      "birds"
+    ],
+    "order_passive_beginner_1": "hard-shelled eggs,are laid,by birds",
+    "order_passive_1": "hard-shelled,eggs,are,laid,by,birds",
+    "tiles_subordinate": [
+      "although most birds fly",
+      "penguins",
+      "swim with wings"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "most",
+      "birds",
+      "fly",
+      "penguins",
+      "swim",
+      "with",
+      "wings"
+    ],
+    "order_subordinate_beginner_1": "although most birds fly,penguins,swim with wings",
+    "order_subordinate_1": "although,most,birds,fly,penguins,swim,with,wings",
+    "order_subordinate_beginner_2": "penguins,swim with wings,although most birds fly",
+    "order_subordinate_2": "penguins,swim,with,wings,although,most,birds,fly"
+  },
+  {
+    "text_segment": "Birds live almost everywhere on Earth, and they are easy to see, hear, and count. That makes them useful to scientists. When a place starts losing its birds, something has usually changed there: the food, the water, or the places to nest. Birds are an early warning that a habitat is in trouble.",
+    "question": "Explain why birds are an early warning",
+    "topic": "what_is_a_bird",
+    "tiles_active": [
+      "scientists",
+      "count",
+      "birds"
+    ],
+    "tiles_active_advanced": [
+      "scientists",
+      "count",
+      "birds"
+    ],
+    "order_active_beginner_1": "scientists,count,birds",
+    "order_active_1": "scientists,count,birds",
+    "tiles_progressive": [
+      "scientists",
+      "are counting",
+      "birds"
+    ],
+    "tiles_progressive_advanced": [
+      "scientists",
+      "are",
+      "counting",
+      "birds"
+    ],
+    "order_progressive_beginner_1": "scientists,are counting,birds",
+    "order_progressive_1": "scientists,are,counting,birds",
+    "tiles_passive": [
+      "birds",
+      "are counted",
+      "by scientists"
+    ],
+    "tiles_passive_advanced": [
+      "birds",
+      "are",
+      "counted",
+      "by",
+      "scientists"
+    ],
+    "order_passive_beginner_1": "birds,are counted,by scientists",
+    "order_passive_1": "birds,are,counted,by,scientists",
+    "tiles_subordinate": [
+      "when birds disappear",
+      "something",
+      "has usually changed"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "birds",
+      "disappear",
+      "something",
+      "has",
+      "usually",
+      "changed"
+    ],
+    "order_subordinate_beginner_1": "when birds disappear,something,has usually changed",
+    "order_subordinate_1": "when,birds,disappear,something,has,usually,changed",
+    "order_subordinate_beginner_2": "something,has usually changed,when birds disappear",
+    "order_subordinate_2": "something,has,usually,changed,when,birds,disappear"
+  },
+  {
+    "text_segment": "The pesticide DDT washed from farm fields into rivers and lakes, where it built up in fish. Birds that ate those fish, or ate animals that did, took in large amounts of it. DDT made their eggshells so thin that the eggs broke under the parents sitting on them. Bald eagles, ospreys, brown pelicans, and peregrine falcons all declined.",
+    "question": "Explain how DDT harmed birds",
+    "topic": "what_is_a_bird",
+    "tiles_active": [
+      "DDT",
+      "thinned",
+      "eggshells"
+    ],
+    "tiles_active_advanced": [
+      "DDT",
+      "thinned",
+      "eggshells"
+    ],
+    "order_active_beginner_1": "DDT,thinned,eggshells",
+    "order_active_1": "DDT,thinned,eggshells",
+    "tiles_progressive": [
+      "DDT",
+      "was thinning",
+      "eggshells"
+    ],
+    "tiles_progressive_advanced": [
+      "DDT",
+      "was",
+      "thinning",
+      "eggshells"
+    ],
+    "order_progressive_beginner_1": "DDT,was thinning,eggshells",
+    "order_progressive_1": "DDT,was,thinning,eggshells",
+    "tiles_passive": [
+      "eggshells",
+      "were thinned",
+      "by DDT"
+    ],
+    "tiles_passive_advanced": [
+      "eggshells",
+      "were",
+      "thinned",
+      "by",
+      "DDT"
+    ],
+    "order_passive_beginner_1": "eggshells,were thinned,by DDT",
+    "order_passive_1": "eggshells,were,thinned,by,DDT",
+    "tiles_subordinate": [
+      "because shells were thin",
+      "eggs",
+      "broke"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "shells",
+      "were",
+      "thin",
+      "eggs",
+      "broke"
+    ],
+    "order_subordinate_beginner_1": "because shells were thin,eggs,broke",
+    "order_subordinate_1": "because,shells,were,thin,eggs,broke",
+    "order_subordinate_beginner_2": "eggs,broke,because shells were thin",
+    "order_subordinate_2": "eggs,broke,because,shells,were,thin"
+  },
+  {
+    "text_segment": "The United States banned DDT in 1972. With the poison gone, eggshells thickened again, and the birds began to recover. The bald eagle came back so well that it was taken off the endangered species list in 2007. Scientists had learned what was wrong by watching the birds.",
+    "question": "Explain how the birds recovered",
+    "topic": "what_is_a_bird",
+    "tiles_active": [
+      "eggshells",
+      "thickened",
+      "again"
+    ],
+    "tiles_active_advanced": [
+      "eggshells",
+      "thickened",
+      "again"
+    ],
+    "order_active_beginner_1": "eggshells,thickened,again",
+    "order_active_1": "eggshells,thickened,again",
+    "tiles_progressive": [
+      "eggshells",
+      "were thickening",
+      "again"
+    ],
+    "tiles_progressive_advanced": [
+      "eggshells",
+      "were",
+      "thickening",
+      "again"
+    ],
+    "order_progressive_beginner_1": "eggshells,were thickening,again",
+    "order_progressive_1": "eggshells,were,thickening,again",
+    "tiles_passive": [
+      "DDT",
+      "was banned",
+      "in 1972"
+    ],
+    "tiles_passive_advanced": [
+      "DDT",
+      "was",
+      "banned",
+      "in",
+      "1972"
+    ],
+    "order_passive_beginner_1": "DDT,was banned,in 1972",
+    "order_passive_1": "DDT,was,banned,in,1972",
+    "tiles_subordinate": [
+      "after DDT was banned",
+      "birds",
+      "recovered"
+    ],
+    "tiles_subordinate_advanced": [
+      "after",
+      "DDT",
+      "was",
+      "banned",
+      "birds",
+      "recovered"
+    ],
+    "order_subordinate_beginner_1": "after DDT was banned,birds,recovered",
+    "order_subordinate_1": "after,DDT,was,banned,birds,recovered",
+    "order_subordinate_beginner_2": "birds,recovered,after DDT was banned",
+    "order_subordinate_2": "birds,recovered,after,DDT,was,banned"
+  },
+  {
+    "text_segment": "Birds do many jobs in nature. They eat huge numbers of insects, including pests that damage crops and trees. Hummingbirds carry pollen from flower to flower. Vultures clean up dead animals. And birds are food for hawks, foxes, snakes, and many other animals.",
+    "question": "Describe jobs birds do in nature",
+    "topic": "what_is_a_bird",
+    "tiles_active": [
+      "hummingbirds",
+      "carry pollen",
+      "between flowers"
+    ],
+    "tiles_active_advanced": [
+      "hummingbirds",
+      "carry",
+      "pollen",
+      "between",
+      "flowers"
+    ],
+    "order_active_beginner_1": "hummingbirds,carry pollen,between flowers",
+    "order_active_1": "hummingbirds,carry,pollen,between,flowers",
+    "tiles_progressive": [
+      "hummingbirds",
+      "are carrying pollen",
+      "between flowers"
+    ],
+    "tiles_progressive_advanced": [
+      "hummingbirds",
+      "are",
+      "carrying",
+      "pollen",
+      "between",
+      "flowers"
+    ],
+    "order_progressive_beginner_1": "hummingbirds,are carrying pollen,between flowers",
+    "order_progressive_1": "hummingbirds,are,carrying,pollen,between,flowers",
+    "tiles_passive": [
+      "pollen",
+      "is carried",
+      "by hummingbirds"
+    ],
+    "tiles_passive_advanced": [
+      "pollen",
+      "is",
+      "carried",
+      "by",
+      "hummingbirds"
+    ],
+    "order_passive_beginner_1": "pollen,is carried,by hummingbirds",
+    "order_passive_1": "pollen,is,carried,by,hummingbirds",
+    "tiles_subordinate": [
+      "while hummingbirds carry pollen",
+      "vultures",
+      "clean up dead animals"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "hummingbirds",
+      "carry",
+      "pollen",
+      "vultures",
+      "clean",
+      "up",
+      "dead",
+      "animals"
+    ],
+    "order_subordinate_beginner_1": "while hummingbirds carry pollen,vultures,clean up dead animals",
+    "order_subordinate_1": "while,hummingbirds,carry,pollen,vultures,clean,up,dead,animals",
+    "order_subordinate_beginner_2": "vultures,clean up dead animals,while hummingbirds carry pollen",
+    "order_subordinate_2": "vultures,clean,up,dead,animals,while,hummingbirds,carry,pollen"
+  },
+  {
+    "text_segment": "Birds also plant trees. A bird that eats a berry carries the seed inside it and drops it far away. Jays bury acorns to eat in winter, and the acorns they never come back for can grow into oak trees. Some forests were planted, one forgotten acorn at a time, by birds.",
+    "question": "Explain how birds plant trees",
+    "topic": "what_is_a_bird",
+    "tiles_active": [
+      "jays",
+      "bury",
+      "acorns"
+    ],
+    "tiles_active_advanced": [
+      "jays",
+      "bury",
+      "acorns"
+    ],
+    "order_active_beginner_1": "jays,bury,acorns",
+    "order_active_1": "jays,bury,acorns",
+    "tiles_progressive": [
+      "jays",
+      "are burying",
+      "acorns"
+    ],
+    "tiles_progressive_advanced": [
+      "jays",
+      "are",
+      "burying",
+      "acorns"
+    ],
+    "order_progressive_beginner_1": "jays,are burying,acorns",
+    "order_progressive_1": "jays,are,burying,acorns",
+    "tiles_passive": [
+      "acorns",
+      "are buried",
+      "by jays"
+    ],
+    "tiles_passive_advanced": [
+      "acorns",
+      "are",
+      "buried",
+      "by",
+      "jays"
+    ],
+    "order_passive_beginner_1": "acorns,are buried,by jays",
+    "order_passive_1": "acorns,are,buried,by,jays",
+    "tiles_subordinate": [
+      "when jays forget acorns",
+      "oak trees",
+      "can grow"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "jays",
+      "forget",
+      "acorns",
+      "oak",
+      "trees",
+      "can",
+      "grow"
+    ],
+    "order_subordinate_beginner_1": "when jays forget acorns,oak trees,can grow",
+    "order_subordinate_1": "when,jays,forget,acorns,oak,trees,can,grow",
+    "order_subordinate_beginner_2": "oak trees,can grow,when jays forget acorns",
+    "order_subordinate_2": "oak,trees,can,grow,when,jays,forget,acorns"
+  },
+  {
+    "text_segment": "Birders use exact names for the parts of a bird so they can describe one clearly. The top of the head is the crown. The back of the neck is the nape. The bill has an upper and a lower half, and below it is the throat. Some birds have a pale ring around the eye, called an eye ring.",
+    "question": "Name the parts of a bird's head",
+    "topic": "bird_anatomy",
+    "tiles_active": [
+      "birders",
+      "use",
+      "exact names"
+    ],
+    "tiles_active_advanced": [
+      "birders",
+      "use",
+      "exact",
+      "names"
+    ],
+    "order_active_beginner_1": "birders,use,exact names",
+    "order_active_1": "birders,use,exact,names",
+    "tiles_progressive": [
+      "birders",
+      "are using",
+      "exact names"
+    ],
+    "tiles_progressive_advanced": [
+      "birders",
+      "are",
+      "using",
+      "exact",
+      "names"
+    ],
+    "order_progressive_beginner_1": "birders,are using,exact names",
+    "order_progressive_1": "birders,are,using,exact,names",
+    "tiles_passive": [
+      "top of head",
+      "is called",
+      "crown"
+    ],
+    "tiles_passive_advanced": [
+      "top",
+      "of",
+      "head",
+      "is",
+      "called",
+      "crown"
+    ],
+    "order_passive_beginner_1": "top of head,is called,crown",
+    "order_passive_1": "top,of,head,is,called,crown",
+    "tiles_subordinate": [
+      "because birders use exact names",
+      "they",
+      "describe birds clearly"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "birders",
+      "use",
+      "exact",
+      "names",
+      "they",
+      "describe",
+      "birds",
+      "clearly"
+    ],
+    "order_subordinate_beginner_1": "because birders use exact names,they,describe birds clearly",
+    "order_subordinate_1": "because,birders,use,exact,names,they,describe,birds,clearly",
+    "order_subordinate_beginner_2": "they,describe birds clearly,because birders use exact names",
+    "order_subordinate_2": "they,describe,birds,clearly,because,birders,use,exact,names"
+  },
+  {
+    "text_segment": "Below the throat comes the breast, then the belly. The sides are the flanks. The lower back, just above the tail, is the rump, and on many birds it is a different color from the back. The thin part of the leg we see above the foot is the tarsus.",
+    "question": "Name the parts of a bird's body",
+    "topic": "bird_anatomy",
+    "tiles_active": [
+      "tarsus",
+      "shows",
+      "above foot"
+    ],
+    "tiles_active_advanced": [
+      "tarsus",
+      "shows",
+      "above",
+      "foot"
+    ],
+    "order_active_beginner_1": "tarsus,shows,above foot",
+    "order_active_1": "tarsus,shows,above,foot",
+    "tiles_progressive": [
+      "tarsus",
+      "is showing",
+      "above foot"
+    ],
+    "tiles_progressive_advanced": [
+      "tarsus",
+      "is",
+      "showing",
+      "above",
+      "foot"
+    ],
+    "order_progressive_beginner_1": "tarsus,is showing,above foot",
+    "order_progressive_1": "tarsus,is,showing,above,foot",
+    "tiles_passive": [
+      "bird's sides",
+      "are called",
+      "flanks"
+    ],
+    "tiles_passive_advanced": [
+      "bird's",
+      "sides",
+      "are",
+      "called",
+      "flanks"
+    ],
+    "order_passive_beginner_1": "bird's sides,are called,flanks",
+    "order_passive_1": "bird's,sides,are,called,flanks",
+    "tiles_subordinate": [
+      "while breast sits below throat",
+      "belly",
+      "comes next"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "breast",
+      "sits",
+      "below",
+      "throat",
+      "belly",
+      "comes",
+      "next"
+    ],
+    "order_subordinate_beginner_1": "while breast sits below throat,belly,comes next",
+    "order_subordinate_1": "while,breast,sits,below,throat,belly,comes,next",
+    "order_subordinate_beginner_2": "belly,comes next,while breast sits below throat",
+    "order_subordinate_2": "belly,comes,next,while,breast,sits,below,throat"
+  },
+  {
+    "text_segment": "The long feathers at the tip of the wing are the primaries, and they pull the bird forward. The secondaries grow along the inner wing and help lift it. The tertials sit closest to the body. Rows of smaller feathers called coverts overlap the bases of the long ones, like shingles on a roof.",
+    "question": "Explain what the wing feathers do",
+    "topic": "bird_anatomy",
+    "tiles_active": [
+      "primaries",
+      "pull",
+      "bird forward"
+    ],
+    "tiles_active_advanced": [
+      "primaries",
+      "pull",
+      "bird",
+      "forward"
+    ],
+    "order_active_beginner_1": "primaries,pull,bird forward",
+    "order_active_1": "primaries,pull,bird,forward",
+    "tiles_progressive": [
+      "primaries",
+      "are pulling",
+      "bird forward"
+    ],
+    "tiles_progressive_advanced": [
+      "primaries",
+      "are",
+      "pulling",
+      "bird",
+      "forward"
+    ],
+    "order_progressive_beginner_1": "primaries,are pulling,bird forward",
+    "order_progressive_1": "primaries,are,pulling,bird,forward",
+    "tiles_passive": [
+      "bird",
+      "is pulled forward",
+      "by primaries"
+    ],
+    "tiles_passive_advanced": [
+      "bird",
+      "is",
+      "pulled",
+      "forward",
+      "by",
+      "primaries"
+    ],
+    "order_passive_beginner_1": "bird,is pulled forward,by primaries",
+    "order_passive_1": "bird,is,pulled,forward,by,primaries",
+    "tiles_subordinate": [
+      "while primaries pull bird forward",
+      "secondaries",
+      "help lift it"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "primaries",
+      "pull",
+      "bird",
+      "forward",
+      "secondaries",
+      "help",
+      "lift",
+      "it"
+    ],
+    "order_subordinate_beginner_1": "while primaries pull bird forward,secondaries,help lift it",
+    "order_subordinate_1": "while,primaries,pull,bird,forward,secondaries,help,lift,it",
+    "order_subordinate_beginner_2": "secondaries,help lift it,while primaries pull bird forward",
+    "order_subordinate_2": "secondaries,help,lift,it,while,primaries,pull,bird,forward"
+  },
+  {
+    "text_segment": "Feathers do more than let a bird fly. Soft down feathers trap warm air close to the body. Most birds spread oil from a gland near the tail over their feathers to keep water out. Feather colors help birds hide, or help them show off. Feathers wear out, so birds replace them in a molt, usually at least once a year.",
+    "question": "Explain what feathers do",
+    "topic": "bird_anatomy",
+    "tiles_active": [
+      "down feathers",
+      "trap",
+      "warm air"
+    ],
+    "tiles_active_advanced": [
+      "down",
+      "feathers",
+      "trap",
+      "warm",
+      "air"
+    ],
+    "order_active_beginner_1": "down feathers,trap,warm air",
+    "order_active_1": "down,feathers,trap,warm,air",
+    "tiles_progressive": [
+      "down feathers",
+      "are trapping",
+      "warm air"
+    ],
+    "tiles_progressive_advanced": [
+      "down",
+      "feathers",
+      "are",
+      "trapping",
+      "warm",
+      "air"
+    ],
+    "order_progressive_beginner_1": "down feathers,are trapping,warm air",
+    "order_progressive_1": "down,feathers,are,trapping,warm,air",
+    "tiles_passive": [
+      "warm air",
+      "is trapped",
+      "by down feathers"
+    ],
+    "tiles_passive_advanced": [
+      "warm",
+      "air",
+      "is",
+      "trapped",
+      "by",
+      "down",
+      "feathers"
+    ],
+    "order_passive_beginner_1": "warm air,is trapped,by down feathers",
+    "order_passive_1": "warm,air,is,trapped,by,down,feathers",
+    "tiles_subordinate": [
+      "because feathers wear out",
+      "birds",
+      "replace them"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "feathers",
+      "wear",
+      "out",
+      "birds",
+      "replace",
+      "them"
+    ],
+    "order_subordinate_beginner_1": "because feathers wear out,birds,replace them",
+    "order_subordinate_1": "because,feathers,wear,out,birds,replace,them",
+    "order_subordinate_beginner_2": "birds,replace them,because feathers wear out",
+    "order_subordinate_2": "birds,replace,them,because,feathers,wear,out"
+  },
+  {
+    "text_segment": "Many of a bird's bones are hollow, braced inside by thin struts, so they are both light and strong. Air sacs connected to the lungs fill much of the body. A large keel on the breastbone anchors the powerful muscles that pull the wings down.",
+    "question": "Explain how a bird's body is built to fly",
+    "topic": "bird_anatomy",
+    "tiles_active": [
+      "keel",
+      "anchors",
+      "wing muscles"
+    ],
+    "tiles_active_advanced": [
+      "keel",
+      "anchors",
+      "wing",
+      "muscles"
+    ],
+    "order_active_beginner_1": "keel,anchors,wing muscles",
+    "order_active_1": "keel,anchors,wing,muscles",
+    "tiles_progressive": [
+      "keel",
+      "is anchoring",
+      "wing muscles"
+    ],
+    "tiles_progressive_advanced": [
+      "keel",
+      "is",
+      "anchoring",
+      "wing",
+      "muscles"
+    ],
+    "order_progressive_beginner_1": "keel,is anchoring,wing muscles",
+    "order_progressive_1": "keel,is,anchoring,wing,muscles",
+    "tiles_passive": [
+      "wing muscles",
+      "are anchored",
+      "by keel"
+    ],
+    "tiles_passive_advanced": [
+      "wing",
+      "muscles",
+      "are",
+      "anchored",
+      "by",
+      "keel"
+    ],
+    "order_passive_beginner_1": "wing muscles,are anchored,by keel",
+    "order_passive_1": "wing,muscles,are,anchored,by,keel",
+    "tiles_subordinate": [
+      "because bones are hollow",
+      "skeleton",
+      "stays light"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "bones",
+      "are",
+      "hollow",
+      "skeleton",
+      "stays",
+      "light"
+    ],
+    "order_subordinate_beginner_1": "because bones are hollow,skeleton,stays light",
+    "order_subordinate_1": "because,bones,are,hollow,skeleton,stays,light",
+    "order_subordinate_beginner_2": "skeleton,stays light,because bones are hollow",
+    "order_subordinate_2": "skeleton,stays,light,because,bones,are,hollow"
+  },
+  {
+    "text_segment": "Every pair of binoculars carries two numbers, such as 8x42. The first number is the magnification: the bird looks eight times closer. The second is the width of each front lens in millimeters. Knowing both numbers tells you what the binoculars are good for.",
+    "question": "Explain what binocular numbers mean",
+    "topic": "optics",
+    "tiles_active": [
+      "first number",
+      "shows",
+      "magnification"
+    ],
+    "tiles_active_advanced": [
+      "first",
+      "number",
+      "shows",
+      "magnification"
+    ],
+    "order_active_beginner_1": "first number,shows,magnification",
+    "order_active_1": "first,number,shows,magnification",
+    "tiles_progressive": [
+      "first number",
+      "is showing",
+      "magnification"
+    ],
+    "tiles_progressive_advanced": [
+      "first",
+      "number",
+      "is",
+      "showing",
+      "magnification"
+    ],
+    "order_progressive_beginner_1": "first number,is showing,magnification",
+    "order_progressive_1": "first,number,is,showing,magnification",
+    "tiles_passive": [
+      "magnification",
+      "is shown",
+      "by first number"
+    ],
+    "tiles_passive_advanced": [
+      "magnification",
+      "is",
+      "shown",
+      "by",
+      "first",
+      "number"
+    ],
+    "order_passive_beginner_1": "magnification,is shown,by first number",
+    "order_passive_1": "magnification,is,shown,by,first,number",
+    "tiles_subordinate": [
+      "when binoculars read 8x42",
+      "bird",
+      "looks eight times closer"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "binoculars",
+      "read",
+      "8x42",
+      "bird",
+      "looks",
+      "eight",
+      "times",
+      "closer"
+    ],
+    "order_subordinate_beginner_1": "when binoculars read 8x42,bird,looks eight times closer",
+    "order_subordinate_1": "when,binoculars,read,8x42,bird,looks,eight,times,closer",
+    "order_subordinate_beginner_2": "bird,looks eight times closer,when binoculars read 8x42",
+    "order_subordinate_2": "bird,looks,eight,times,closer,when,binoculars,read,8x42"
+  },
+  {
+    "text_segment": "A wider front lens gathers more light, so the image looks brighter at dawn, at dusk, and in dark forests. But wider lenses make binoculars heavier. Higher magnification brings the bird closer, but it also shrinks what you can see and makes every shake of your hands easier to notice.",
+    "question": "Explain how lens size and power trade off",
+    "topic": "optics",
+    "tiles_active": [
+      "wider lens",
+      "gathers",
+      "more light"
+    ],
+    "tiles_active_advanced": [
+      "wider",
+      "lens",
+      "gathers",
+      "more",
+      "light"
+    ],
+    "order_active_beginner_1": "wider lens,gathers,more light",
+    "order_active_1": "wider,lens,gathers,more,light",
+    "tiles_progressive": [
+      "wider lens",
+      "is gathering",
+      "more light"
+    ],
+    "tiles_progressive_advanced": [
+      "wider",
+      "lens",
+      "is",
+      "gathering",
+      "more",
+      "light"
+    ],
+    "order_progressive_beginner_1": "wider lens,is gathering,more light",
+    "order_progressive_1": "wider,lens,is,gathering,more,light",
+    "tiles_passive": [
+      "more light",
+      "is gathered",
+      "by wider lens"
+    ],
+    "tiles_passive_advanced": [
+      "more",
+      "light",
+      "is",
+      "gathered",
+      "by",
+      "wider",
+      "lens"
+    ],
+    "order_passive_beginner_1": "more light,is gathered,by wider lens",
+    "order_passive_1": "more,light,is,gathered,by,wider,lens",
+    "tiles_subordinate": [
+      "because wider lens gathers light",
+      "image",
+      "looks brighter"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "wider",
+      "lens",
+      "gathers",
+      "light",
+      "image",
+      "looks",
+      "brighter"
+    ],
+    "order_subordinate_beginner_1": "because wider lens gathers light,image,looks brighter",
+    "order_subordinate_1": "because,wider,lens,gathers,light,image,looks,brighter",
+    "order_subordinate_beginner_2": "image,looks brighter,because wider lens gathers light",
+    "order_subordinate_2": "image,looks,brighter,because,wider,lens,gathers,light"
+  },
+  {
+    "text_segment": "To find a bird in binoculars, first find it with your eyes. Keep watching it, and raise the binoculars to your eyes without looking away. Turn the center wheel to focus. Because most people's eyes are slightly different, one eyepiece has its own adjustment, which you set once for your eyes.",
+    "question": "Explain how to find a bird with binoculars",
+    "topic": "optics",
+    "tiles_active": [
+      "you",
+      "turn",
+      "center wheel to focus"
+    ],
+    "tiles_active_advanced": [
+      "you",
+      "turn",
+      "center",
+      "wheel",
+      "to",
+      "focus"
+    ],
+    "order_active_beginner_1": "you,turn,center wheel to focus",
+    "order_active_1": "you,turn,center,wheel,to,focus",
+    "tiles_progressive": [
+      "you",
+      "are turning",
+      "center wheel to focus"
+    ],
+    "tiles_progressive_advanced": [
+      "you",
+      "are",
+      "turning",
+      "center",
+      "wheel",
+      "to",
+      "focus"
+    ],
+    "order_progressive_beginner_1": "you,are turning,center wheel to focus",
+    "order_progressive_1": "you,are,turning,center,wheel,to,focus",
+    "tiles_passive": [
+      "binoculars",
+      "are focused",
+      "with center wheel"
+    ],
+    "tiles_passive_advanced": [
+      "binoculars",
+      "are",
+      "focused",
+      "with",
+      "center",
+      "wheel"
+    ],
+    "order_passive_beginner_1": "binoculars,are focused,with center wheel",
+    "order_passive_1": "binoculars,are,focused,with,center,wheel",
+    "tiles_subordinate": [
+      "after finding bird by eye",
+      "you",
+      "raise binoculars"
+    ],
+    "tiles_subordinate_advanced": [
+      "after",
+      "finding",
+      "bird",
+      "by",
+      "eye",
+      "you",
+      "raise",
+      "binoculars"
+    ],
+    "order_subordinate_beginner_1": "after finding bird by eye,you,raise binoculars",
+    "order_subordinate_1": "after,finding,bird,by,eye,you,raise,binoculars",
+    "order_subordinate_beginner_2": "you,raise binoculars,after finding bird by eye",
+    "order_subordinate_2": "you,raise,binoculars,after,finding,bird,by,eye"
+  },
+  {
+    "text_segment": "Keep the lens caps on when you are not using your binoculars. Blow or brush off grit before you wipe the lenses, because rubbing grit across the glass will scratch it. Use a soft lens cloth. Never look at the sun through binoculars: it can badly damage your eyes.",
+    "question": "Explain how to care for binocular lenses",
+    "topic": "optics",
+    "tiles_active": [
+      "grit",
+      "scratches",
+      "glass"
+    ],
+    "tiles_active_advanced": [
+      "grit",
+      "scratches",
+      "glass"
+    ],
+    "order_active_beginner_1": "grit,scratches,glass",
+    "order_active_1": "grit,scratches,glass",
+    "tiles_progressive": [
+      "grit",
+      "is scratching",
+      "glass"
+    ],
+    "tiles_progressive_advanced": [
+      "grit",
+      "is",
+      "scratching",
+      "glass"
+    ],
+    "order_progressive_beginner_1": "grit,is scratching,glass",
+    "order_progressive_1": "grit,is,scratching,glass",
+    "tiles_passive": [
+      "glass",
+      "is scratched",
+      "by grit"
+    ],
+    "tiles_passive_advanced": [
+      "glass",
+      "is",
+      "scratched",
+      "by",
+      "grit"
+    ],
+    "order_passive_beginner_1": "glass,is scratched,by grit",
+    "order_passive_1": "glass,is,scratched,by,grit",
+    "tiles_subordinate": [
+      "before wiping lenses",
+      "you",
+      "brush off grit"
+    ],
+    "tiles_subordinate_advanced": [
+      "before",
+      "wiping",
+      "lenses",
+      "you",
+      "brush",
+      "off",
+      "grit"
+    ],
+    "order_subordinate_beginner_1": "before wiping lenses,you,brush off grit",
+    "order_subordinate_1": "before,wiping,lenses,you,brush,off,grit",
+    "order_subordinate_beginner_2": "you,brush off grit,before wiping lenses",
+    "order_subordinate_2": "you,brush,off,grit,before,wiping,lenses"
+  },
+  {
+    "text_segment": "A spotting scope magnifies much more than binoculars, so it needs a tripod to hold it steady. Birders use scopes for birds that are far away and fairly still, like ducks on a lake or shorebirds on a mudflat. For small birds moving quickly through trees, binoculars work better.",
+    "question": "Compare scopes and binoculars",
+    "topic": "optics",
+    "tiles_active": [
+      "tripod",
+      "holds",
+      "scope steady"
+    ],
+    "tiles_active_advanced": [
+      "tripod",
+      "holds",
+      "scope",
+      "steady"
+    ],
+    "order_active_beginner_1": "tripod,holds,scope steady",
+    "order_active_1": "tripod,holds,scope,steady",
+    "tiles_progressive": [
+      "tripod",
+      "is holding",
+      "scope steady"
+    ],
+    "tiles_progressive_advanced": [
+      "tripod",
+      "is",
+      "holding",
+      "scope",
+      "steady"
+    ],
+    "order_progressive_beginner_1": "tripod,is holding,scope steady",
+    "order_progressive_1": "tripod,is,holding,scope,steady",
+    "tiles_passive": [
+      "scope",
+      "is held steady",
+      "by tripod"
+    ],
+    "tiles_passive_advanced": [
+      "scope",
+      "is",
+      "held",
+      "steady",
+      "by",
+      "tripod"
+    ],
+    "order_passive_beginner_1": "scope,is held steady,by tripod",
+    "order_passive_1": "scope,is,held,steady,by,tripod",
+    "tiles_subordinate": [
+      "because scope magnifies more",
+      "it",
+      "needs tripod"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "scope",
+      "magnifies",
+      "more",
+      "it",
+      "needs",
+      "tripod"
+    ],
+    "order_subordinate_beginner_1": "because scope magnifies more,it,needs tripod",
+    "order_subordinate_1": "because,scope,magnifies,more,it,needs,tripod",
+    "order_subordinate_beginner_2": "it,needs tripod,because scope magnifies more",
+    "order_subordinate_2": "it,needs,tripod,because,scope,magnifies,more"
+  },
+  {
+    "text_segment": "A field guide keeps related birds together, family by family, so that all the hawks are in one place and all the warblers in another. Many North American guides begin with ducks and geese. Learning the families first makes the whole book easier to use.",
+    "question": "Explain how a field guide is arranged",
+    "topic": "field_guide",
+    "tiles_active": [
+      "field guide",
+      "groups",
+      "birds by family"
+    ],
+    "tiles_active_advanced": [
+      "field",
+      "guide",
+      "groups",
+      "birds",
+      "by",
+      "family"
+    ],
+    "order_active_beginner_1": "field guide,groups,birds by family",
+    "order_active_1": "field,guide,groups,birds,by,family",
+    "tiles_progressive": [
+      "field guide",
+      "is grouping",
+      "birds by family"
+    ],
+    "tiles_progressive_advanced": [
+      "field",
+      "guide",
+      "is",
+      "grouping",
+      "birds",
+      "by",
+      "family"
+    ],
+    "order_progressive_beginner_1": "field guide,is grouping,birds by family",
+    "order_progressive_1": "field,guide,is,grouping,birds,by,family",
+    "tiles_passive": [
+      "birds",
+      "are grouped",
+      "by family"
+    ],
+    "tiles_passive_advanced": [
+      "birds",
+      "are",
+      "grouped",
+      "by",
+      "family"
+    ],
+    "order_passive_beginner_1": "birds,are grouped,by family",
+    "order_passive_1": "birds,are,grouped,by,family",
+    "tiles_subordinate": [
+      "when you learn families first",
+      "whole book",
+      "gets easier"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "you",
+      "learn",
+      "families",
+      "first",
+      "whole",
+      "book",
+      "gets",
+      "easier"
+    ],
+    "order_subordinate_beginner_1": "when you learn families first,whole book,gets easier",
+    "order_subordinate_1": "when,you,learn,families,first,whole,book,gets,easier",
+    "order_subordinate_beginner_2": "whole book,gets easier,when you learn families first",
+    "order_subordinate_2": "whole,book,gets,easier,when,you,learn,families,first"
+  },
+  {
+    "text_segment": "Next to each bird is a range map. Its colors show where the bird lives in the breeding season, where it spends the winter, and where it stays all year. Different guides use different colors, so check the key. If a range map shows a bird far from where you are, look again before you write it down.",
+    "question": "Explain what a range map shows",
+    "topic": "field_guide",
+    "tiles_active": [
+      "range map",
+      "shows",
+      "where bird lives"
+    ],
+    "tiles_active_advanced": [
+      "range",
+      "map",
+      "shows",
+      "where",
+      "bird",
+      "lives"
+    ],
+    "order_active_beginner_1": "range map,shows,where bird lives",
+    "order_active_1": "range,map,shows,where,bird,lives",
+    "tiles_progressive": [
+      "range map",
+      "is showing",
+      "where bird lives"
+    ],
+    "tiles_progressive_advanced": [
+      "range",
+      "map",
+      "is",
+      "showing",
+      "where",
+      "bird",
+      "lives"
+    ],
+    "order_progressive_beginner_1": "range map,is showing,where bird lives",
+    "order_progressive_1": "range,map,is,showing,where,bird,lives",
+    "tiles_passive": [
+      "bird's range",
+      "is shown",
+      "on map"
+    ],
+    "tiles_passive_advanced": [
+      "bird's",
+      "range",
+      "is",
+      "shown",
+      "on",
+      "map"
+    ],
+    "order_passive_beginner_1": "bird's range,is shown,on map",
+    "order_passive_1": "bird's,range,is,shown,on,map",
+    "tiles_subordinate": [
+      "because guides use different colors",
+      "you",
+      "check key"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "guides",
+      "use",
+      "different",
+      "colors",
+      "you",
+      "check",
+      "key"
+    ],
+    "order_subordinate_beginner_1": "because guides use different colors,you,check key",
+    "order_subordinate_1": "because,guides,use,different,colors,you,check,key",
+    "order_subordinate_beginner_2": "you,check key,because guides use different colors",
+    "order_subordinate_2": "you,check,key,because,guides,use,different,colors"
+  },
+  {
+    "text_segment": "To identify a bird, start with its size and shape, then look for field marks. Field marks are features that set one bird apart from similar ones: bars on the wings, a ring around the eye, a stripe over the eye, a pattern on the tail. Behavior and habitat help too. A bird that bobs its tail on a stream bank is telling you something.",
+    "question": "Explain how to identify a bird",
+    "topic": "field_guide",
+    "tiles_active": [
+      "field marks",
+      "set",
+      "birds apart"
+    ],
+    "tiles_active_advanced": [
+      "field",
+      "marks",
+      "set",
+      "birds",
+      "apart"
+    ],
+    "order_active_beginner_1": "field marks,set,birds apart",
+    "order_active_1": "field,marks,set,birds,apart",
+    "tiles_progressive": [
+      "field marks",
+      "are setting",
+      "birds apart"
+    ],
+    "tiles_progressive_advanced": [
+      "field",
+      "marks",
+      "are",
+      "setting",
+      "birds",
+      "apart"
+    ],
+    "order_progressive_beginner_1": "field marks,are setting,birds apart",
+    "order_progressive_1": "field,marks,are,setting,birds,apart",
+    "tiles_passive": [
+      "birds",
+      "are set apart",
+      "by field marks"
+    ],
+    "tiles_passive_advanced": [
+      "birds",
+      "are",
+      "set",
+      "apart",
+      "by",
+      "field",
+      "marks"
+    ],
+    "order_passive_beginner_1": "birds,are set apart,by field marks",
+    "order_passive_1": "birds,are,set,apart,by,field,marks",
+    "tiles_subordinate": [
+      "after checking size and shape",
+      "you",
+      "look for field marks"
+    ],
+    "tiles_subordinate_advanced": [
+      "after",
+      "checking",
+      "size",
+      "and",
+      "shape",
+      "you",
+      "look",
+      "for",
+      "field",
+      "marks"
+    ],
+    "order_subordinate_beginner_1": "after checking size and shape,you,look for field marks",
+    "order_subordinate_1": "after,checking,size,and,shape,you,look,for,field,marks",
+    "order_subordinate_beginner_2": "you,look for field marks,after checking size and shape",
+    "order_subordinate_2": "you,look,for,field,marks,after,checking,size,and,shape"
+  },
+  {
+    "text_segment": "Apps like Merlin can suggest a bird's name from a photo or from a recording of its song. They are a good start, but they can be wrong. A careful birder checks the suggestion against what they actually saw and heard before writing it in a notebook.",
+    "question": "Explain how to use a bird app",
+    "topic": "field_guide",
+    "tiles_active": [
+      "Merlin",
+      "suggests",
+      "bird names"
+    ],
+    "tiles_active_advanced": [
+      "Merlin",
+      "suggests",
+      "bird",
+      "names"
+    ],
+    "order_active_beginner_1": "Merlin,suggests,bird names",
+    "order_active_1": "Merlin,suggests,bird,names",
+    "tiles_progressive": [
+      "Merlin",
+      "is suggesting",
+      "bird names"
+    ],
+    "tiles_progressive_advanced": [
+      "Merlin",
+      "is",
+      "suggesting",
+      "bird",
+      "names"
+    ],
+    "order_progressive_beginner_1": "Merlin,is suggesting,bird names",
+    "order_progressive_1": "Merlin,is,suggesting,bird,names",
+    "tiles_passive": [
+      "bird names",
+      "are suggested",
+      "by Merlin"
+    ],
+    "tiles_passive_advanced": [
+      "bird",
+      "names",
+      "are",
+      "suggested",
+      "by",
+      "Merlin"
+    ],
+    "order_passive_beginner_1": "bird names,are suggested,by Merlin",
+    "order_passive_1": "bird,names,are,suggested,by,Merlin",
+    "tiles_subordinate": [
+      "although apps help",
+      "they",
+      "can be wrong"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "apps",
+      "help",
+      "they",
+      "can",
+      "be",
+      "wrong"
+    ],
+    "order_subordinate_beginner_1": "although apps help,they,can be wrong",
+    "order_subordinate_1": "although,apps,help,they,can,be,wrong",
+    "order_subordinate_beginner_2": "they,can be wrong,although apps help",
+    "order_subordinate_2": "they,can,be,wrong,although,apps,help"
+  },
+  {
+    "text_segment": "A field notebook turns a glimpse into a record. Each entry notes the date and time, the place, and the kind of habitat. It notes what the bird was eating, and whether it is a migrant or lives in the area. A good entry lets someone else picture exactly what you saw.",
+    "question": "Describe a good notebook entry",
+    "topic": "field_notebook",
+    "tiles_active": [
+      "entry",
+      "records",
+      "date and place"
+    ],
+    "tiles_active_advanced": [
+      "entry",
+      "records",
+      "date",
+      "and",
+      "place"
+    ],
+    "order_active_beginner_1": "entry,records,date and place",
+    "order_active_1": "entry,records,date,and,place",
+    "tiles_progressive": [
+      "entry",
+      "is recording",
+      "date and place"
+    ],
+    "tiles_progressive_advanced": [
+      "entry",
+      "is",
+      "recording",
+      "date",
+      "and",
+      "place"
+    ],
+    "order_progressive_beginner_1": "entry,is recording,date and place",
+    "order_progressive_1": "entry,is,recording,date,and,place",
+    "tiles_passive": [
+      "date and place",
+      "are recorded",
+      "in entry"
+    ],
+    "tiles_passive_advanced": [
+      "date",
+      "and",
+      "place",
+      "are",
+      "recorded",
+      "in",
+      "entry"
+    ],
+    "order_passive_beginner_1": "date and place,are recorded,in entry",
+    "order_passive_1": "date,and,place,are,recorded,in,entry",
+    "tiles_subordinate": [
+      "when entry is good",
+      "others",
+      "picture what you saw"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "entry",
+      "is",
+      "good",
+      "others",
+      "picture",
+      "what",
+      "you",
+      "saw"
+    ],
+    "order_subordinate_beginner_1": "when entry is good,others,picture what you saw",
+    "order_subordinate_1": "when,entry,is,good,others,picture,what,you,saw",
+    "order_subordinate_beginner_2": "others,picture what you saw,when entry is good",
+    "order_subordinate_2": "others,picture,what,you,saw,when,entry,is,good"
+  },
+  {
+    "text_segment": "Some birds stay in one area all year. Summer residents arrive in spring, nest, and leave in fall. Winter residents come down from farther north and leave again in spring. Migrants only pass through, stopping to rest and eat on their way somewhere else.",
+    "question": "Explain residents and migrants",
+    "topic": "field_notebook",
+    "tiles_active": [
+      "winter residents",
+      "leave",
+      "in spring"
+    ],
+    "tiles_active_advanced": [
+      "winter",
+      "residents",
+      "leave",
+      "in",
+      "spring"
+    ],
+    "order_active_beginner_1": "winter residents,leave,in spring",
+    "order_active_1": "winter,residents,leave,in,spring",
+    "tiles_progressive": [
+      "winter residents",
+      "are leaving",
+      "in spring"
+    ],
+    "tiles_progressive_advanced": [
+      "winter",
+      "residents",
+      "are",
+      "leaving",
+      "in",
+      "spring"
+    ],
+    "order_progressive_beginner_1": "winter residents,are leaving,in spring",
+    "order_progressive_1": "winter,residents,are,leaving,in,spring",
+    "tiles_passive": [
+      "area",
+      "is passed through",
+      "by migrants"
+    ],
+    "tiles_passive_advanced": [
+      "area",
+      "is",
+      "passed",
+      "through",
+      "by",
+      "migrants"
+    ],
+    "order_passive_beginner_1": "area,is passed through,by migrants",
+    "order_passive_1": "area,is,passed,through,by,migrants",
+    "tiles_subordinate": [
+      "while residents stay all year",
+      "migrants",
+      "pass through"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "residents",
+      "stay",
+      "all",
+      "year",
+      "migrants",
+      "pass",
+      "through"
+    ],
+    "order_subordinate_beginner_1": "while residents stay all year,migrants,pass through",
+    "order_subordinate_1": "while,residents,stay,all,year,migrants,pass,through",
+    "order_subordinate_beginner_2": "migrants,pass through,while residents stay all year",
+    "order_subordinate_2": "migrants,pass,through,while,residents,stay,all,year"
+  },
+  {
+    "text_segment": "Most migrating birds move to follow food, not only to escape the cold. Birds that eat insects must leave places where insects vanish in winter. Migrating birds find their way using the sun, the stars, Earth's magnetic field, and landmarks like coastlines and mountain ranges.",
+    "question": "Explain why birds migrate",
+    "topic": "field_notebook",
+    "tiles_active": [
+      "birds",
+      "follow",
+      "food"
+    ],
+    "tiles_active_advanced": [
+      "birds",
+      "follow",
+      "food"
+    ],
+    "order_active_beginner_1": "birds,follow,food",
+    "order_active_1": "birds,follow,food",
+    "tiles_progressive": [
+      "birds",
+      "are following",
+      "food"
+    ],
+    "tiles_progressive_advanced": [
+      "birds",
+      "are",
+      "following",
+      "food"
+    ],
+    "order_progressive_beginner_1": "birds,are following,food",
+    "order_progressive_1": "birds,are,following,food",
+    "tiles_passive": [
+      "migrating birds",
+      "are guided",
+      "by sun and stars"
+    ],
+    "tiles_passive_advanced": [
+      "migrating",
+      "birds",
+      "are",
+      "guided",
+      "by",
+      "sun",
+      "and",
+      "stars"
+    ],
+    "order_passive_beginner_1": "migrating birds,are guided,by sun and stars",
+    "order_passive_1": "migrating,birds,are,guided,by,sun,and,stars",
+    "tiles_subordinate": [
+      "because insects vanish in winter",
+      "insect-eaters",
+      "must leave"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "insects",
+      "vanish",
+      "in",
+      "winter",
+      "insect-eaters",
+      "must",
+      "leave"
+    ],
+    "order_subordinate_beginner_1": "because insects vanish in winter,insect-eaters,must leave",
+    "order_subordinate_1": "because,insects,vanish,in,winter,insect-eaters,must,leave",
+    "order_subordinate_beginner_2": "insect-eaters,must leave,because insects vanish in winter",
+    "order_subordinate_2": "insect-eaters,must,leave,because,insects,vanish,in,winter"
+  },
+  {
+    "text_segment": "Many important discoveries about birds were made by amateurs who kept careful notes. Today, birders share their sightings through online checklists, and scientists use millions of these records to follow where birds are going and how their numbers are changing. A careful notebook can become real science.",
+    "question": "Explain how birders help science",
+    "topic": "field_notebook",
+    "tiles_active": [
+      "birders",
+      "share",
+      "sightings online"
+    ],
+    "tiles_active_advanced": [
+      "birders",
+      "share",
+      "sightings",
+      "online"
+    ],
+    "order_active_beginner_1": "birders,share,sightings online",
+    "order_active_1": "birders,share,sightings,online",
+    "tiles_progressive": [
+      "birders",
+      "are sharing",
+      "sightings online"
+    ],
+    "tiles_progressive_advanced": [
+      "birders",
+      "are",
+      "sharing",
+      "sightings",
+      "online"
+    ],
+    "order_progressive_beginner_1": "birders,are sharing,sightings online",
+    "order_progressive_1": "birders,are,sharing,sightings,online",
+    "tiles_passive": [
+      "sightings",
+      "are shared",
+      "online"
+    ],
+    "tiles_passive_advanced": [
+      "sightings",
+      "are",
+      "shared",
+      "online"
+    ],
+    "order_passive_beginner_1": "sightings,are shared,online",
+    "order_passive_1": "sightings,are,shared,online",
+    "tiles_subordinate": [
+      "when notes are careful",
+      "notebook",
+      "can become science"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "notes",
+      "are",
+      "careful",
+      "notebook",
+      "can",
+      "become",
+      "science"
+    ],
+    "order_subordinate_beginner_1": "when notes are careful,notebook,can become science",
+    "order_subordinate_1": "when,notes,are,careful,notebook,can,become,science",
+    "order_subordinate_beginner_2": "notebook,can become science,when notes are careful",
+    "order_subordinate_2": "notebook,can,become,science,when,notes,are,careful"
+  },
+  {
+    "text_segment": "A bird's beak tells you what it eats. Finches and sparrows have short, thick beaks for cracking seeds. Warblers have thin, pointed beaks for picking insects off leaves. Hummingbirds have long, narrow bills for reaching nectar. Hawks and owls have hooked beaks for tearing meat, and ducks have flat bills for straining food from water.",
+    "question": "Explain how beaks fit food",
+    "topic": "adaptations",
+    "tiles_active": [
+      "finches",
+      "crack",
+      "seeds"
+    ],
+    "tiles_active_advanced": [
+      "finches",
+      "crack",
+      "seeds"
+    ],
+    "order_active_beginner_1": "finches,crack,seeds",
+    "order_active_1": "finches,crack,seeds",
+    "tiles_progressive": [
+      "finches",
+      "are cracking",
+      "seeds"
+    ],
+    "tiles_progressive_advanced": [
+      "finches",
+      "are",
+      "cracking",
+      "seeds"
+    ],
+    "order_progressive_beginner_1": "finches,are cracking,seeds",
+    "order_progressive_1": "finches,are,cracking,seeds",
+    "tiles_passive": [
+      "seeds",
+      "are cracked",
+      "by thick beaks"
+    ],
+    "tiles_passive_advanced": [
+      "seeds",
+      "are",
+      "cracked",
+      "by",
+      "thick",
+      "beaks"
+    ],
+    "order_passive_beginner_1": "seeds,are cracked,by thick beaks",
+    "order_passive_1": "seeds,are,cracked,by,thick,beaks",
+    "tiles_subordinate": [
+      "because hummingbirds have long bills",
+      "they",
+      "reach nectar"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "hummingbirds",
+      "have",
+      "long",
+      "bills",
+      "they",
+      "reach",
+      "nectar"
+    ],
+    "order_subordinate_beginner_1": "because hummingbirds have long bills,they,reach nectar",
+    "order_subordinate_1": "because,hummingbirds,have,long,bills,they,reach,nectar",
+    "order_subordinate_beginner_2": "they,reach nectar,because hummingbirds have long bills",
+    "order_subordinate_2": "they,reach,nectar,because,hummingbirds,have,long,bills"
+  },
+  {
+    "text_segment": "Feet fit a bird's life too. Most songbirds have three toes forward and one back for gripping branches. Hawks and owls have sharp talons for seizing prey. Ducks have webbed feet for paddling. Woodpeckers have two toes forward and two back, and they brace against the trunk with their stiff tails.",
+    "question": "Explain how feet fit a bird's life",
+    "topic": "adaptations",
+    "tiles_active": [
+      "talons",
+      "seize",
+      "prey"
+    ],
+    "tiles_active_advanced": [
+      "talons",
+      "seize",
+      "prey"
+    ],
+    "order_active_beginner_1": "talons,seize,prey",
+    "order_active_1": "talons,seize,prey",
+    "tiles_progressive": [
+      "talons",
+      "are seizing",
+      "prey"
+    ],
+    "tiles_progressive_advanced": [
+      "talons",
+      "are",
+      "seizing",
+      "prey"
+    ],
+    "order_progressive_beginner_1": "talons,are seizing,prey",
+    "order_progressive_1": "talons,are,seizing,prey",
+    "tiles_passive": [
+      "prey",
+      "is seized",
+      "by talons"
+    ],
+    "tiles_passive_advanced": [
+      "prey",
+      "is",
+      "seized",
+      "by",
+      "talons"
+    ],
+    "order_passive_beginner_1": "prey,is seized,by talons",
+    "order_passive_1": "prey,is,seized,by,talons",
+    "tiles_subordinate": [
+      "while ducks paddle with webbed feet",
+      "woodpeckers",
+      "brace on stiff tails"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "ducks",
+      "paddle",
+      "with",
+      "webbed",
+      "feet",
+      "woodpeckers",
+      "brace",
+      "on",
+      "stiff",
+      "tails"
+    ],
+    "order_subordinate_beginner_1": "while ducks paddle with webbed feet,woodpeckers,brace on stiff tails",
+    "order_subordinate_1": "while,ducks,paddle,with,webbed,feet,woodpeckers,brace,on,stiff,tails",
+    "order_subordinate_beginner_2": "woodpeckers,brace on stiff tails,while ducks paddle with webbed feet",
+    "order_subordinate_2": "woodpeckers,brace,on,stiff,tails,while,ducks,paddle,with,webbed,feet"
+  },
+  {
+    "text_segment": "Wing shape matches the way a bird flies. Albatrosses have long, narrow wings for gliding over the ocean for hours. Eagles and many hawks have broad wings for soaring on rising warm air. Forest hawks have short, rounded wings for quick turns between trees, and falcons have pointed wings for speed.",
+    "question": "Explain how wing shape matches flight",
+    "topic": "adaptations",
+    "tiles_active": [
+      "eagles",
+      "soar",
+      "on warm air"
+    ],
+    "tiles_active_advanced": [
+      "eagles",
+      "soar",
+      "on",
+      "warm",
+      "air"
+    ],
+    "order_active_beginner_1": "eagles,soar,on warm air",
+    "order_active_1": "eagles,soar,on,warm,air",
+    "tiles_progressive": [
+      "eagles",
+      "are soaring",
+      "on warm air"
+    ],
+    "tiles_progressive_advanced": [
+      "eagles",
+      "are",
+      "soaring",
+      "on",
+      "warm",
+      "air"
+    ],
+    "order_progressive_beginner_1": "eagles,are soaring,on warm air",
+    "order_progressive_1": "eagles,are,soaring,on,warm,air",
+    "tiles_passive": [
+      "pointed wings",
+      "are built",
+      "for speed"
+    ],
+    "tiles_passive_advanced": [
+      "pointed",
+      "wings",
+      "are",
+      "built",
+      "for",
+      "speed"
+    ],
+    "order_passive_beginner_1": "pointed wings,are built,for speed",
+    "order_passive_1": "pointed,wings,are,built,for,speed",
+    "tiles_subordinate": [
+      "because forest hawks have rounded wings",
+      "they",
+      "turn quickly"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "forest",
+      "hawks",
+      "have",
+      "rounded",
+      "wings",
+      "they",
+      "turn",
+      "quickly"
+    ],
+    "order_subordinate_beginner_1": "because forest hawks have rounded wings,they,turn quickly",
+    "order_subordinate_1": "because,forest,hawks,have,rounded,wings,they,turn,quickly",
+    "order_subordinate_beginner_2": "they,turn quickly,because forest hawks have rounded wings",
+    "order_subordinate_2": "they,turn,quickly,because,forest,hawks,have,rounded,wings"
+  },
+  {
+    "text_segment": "Seabirds spend much of their lives over salt water. Many drink seawater, and special glands above their eyes remove the extra salt, which drips out through the nostrils. Some seabirds come to land only to nest.",
+    "question": "Explain how seabirds handle salt",
+    "topic": "adaptations",
+    "tiles_active": [
+      "glands",
+      "remove",
+      "extra salt"
+    ],
+    "tiles_active_advanced": [
+      "glands",
+      "remove",
+      "extra",
+      "salt"
+    ],
+    "order_active_beginner_1": "glands,remove,extra salt",
+    "order_active_1": "glands,remove,extra,salt",
+    "tiles_progressive": [
+      "glands",
+      "are removing",
+      "extra salt"
+    ],
+    "tiles_progressive_advanced": [
+      "glands",
+      "are",
+      "removing",
+      "extra",
+      "salt"
+    ],
+    "order_progressive_beginner_1": "glands,are removing,extra salt",
+    "order_progressive_1": "glands,are,removing,extra,salt",
+    "tiles_passive": [
+      "extra salt",
+      "is removed",
+      "by glands"
+    ],
+    "tiles_passive_advanced": [
+      "extra",
+      "salt",
+      "is",
+      "removed",
+      "by",
+      "glands"
+    ],
+    "order_passive_beginner_1": "extra salt,is removed,by glands",
+    "order_passive_1": "extra,salt,is,removed,by,glands",
+    "tiles_subordinate": [
+      "when seabirds drink seawater",
+      "glands",
+      "remove salt"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "seabirds",
+      "drink",
+      "seawater",
+      "glands",
+      "remove",
+      "salt"
+    ],
+    "order_subordinate_beginner_1": "when seabirds drink seawater,glands,remove salt",
+    "order_subordinate_1": "when,seabirds,drink,seawater,glands,remove,salt",
+    "order_subordinate_beginner_2": "glands,remove salt,when seabirds drink seawater",
+    "order_subordinate_2": "glands,remove,salt,when,seabirds,drink,seawater"
+  },
+  {
+    "text_segment": "Herons and egrets stand in shallow water on long legs, then strike with their long necks and spear-like bills to catch fish. Plovers, like the killdeer, feed differently. They run, stop, look, and peck, using their large eyes to spot food on open ground.",
+    "question": "Compare how herons and plovers feed",
+    "topic": "adaptations",
+    "tiles_active": [
+      "herons",
+      "catch",
+      "fish"
+    ],
+    "tiles_active_advanced": [
+      "herons",
+      "catch",
+      "fish"
+    ],
+    "order_active_beginner_1": "herons,catch,fish",
+    "order_active_1": "herons,catch,fish",
+    "tiles_progressive": [
+      "herons",
+      "are standing",
+      "in shallow water"
+    ],
+    "tiles_progressive_advanced": [
+      "herons",
+      "are",
+      "standing",
+      "in",
+      "shallow",
+      "water"
+    ],
+    "order_progressive_beginner_1": "herons,are standing,in shallow water",
+    "order_progressive_1": "herons,are,standing,in,shallow,water",
+    "tiles_passive": [
+      "fish",
+      "are caught",
+      "by herons"
+    ],
+    "tiles_passive_advanced": [
+      "fish",
+      "are",
+      "caught",
+      "by",
+      "herons"
+    ],
+    "order_passive_beginner_1": "fish,are caught,by herons",
+    "order_passive_1": "fish,are,caught,by,herons",
+    "tiles_subordinate": [
+      "while herons stand in water",
+      "plovers",
+      "run on open ground"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "herons",
+      "stand",
+      "in",
+      "water",
+      "plovers",
+      "run",
+      "on",
+      "open",
+      "ground"
+    ],
+    "order_subordinate_beginner_1": "while herons stand in water,plovers,run on open ground",
+    "order_subordinate_1": "while,herons,stand,in,water,plovers,run,on,open,ground",
+    "order_subordinate_beginner_2": "plovers,run on open ground,while herons stand in water",
+    "order_subordinate_2": "plovers,run,on,open,ground,while,herons,stand,in,water"
+  },
+  {
+    "text_segment": "Owls are built for hunting at night. Soft, fringed edges on their feathers make their flight nearly silent. In many owls, one ear sits higher than the other, which helps them pinpoint a sound. An owl cannot move its eyes in their sockets, so it turns its whole head, as far as 270 degrees.",
+    "question": "Explain how owls hunt at night",
+    "topic": "adaptations",
+    "tiles_active": [
+      "owls",
+      "turn",
+      "heads far"
+    ],
+    "tiles_active_advanced": [
+      "owls",
+      "turn",
+      "heads",
+      "far"
+    ],
+    "order_active_beginner_1": "owls,turn,heads far",
+    "order_active_1": "owls,turn,heads,far",
+    "tiles_progressive": [
+      "owls",
+      "are turning",
+      "heads far"
+    ],
+    "tiles_progressive_advanced": [
+      "owls",
+      "are",
+      "turning",
+      "heads",
+      "far"
+    ],
+    "order_progressive_beginner_1": "owls,are turning,heads far",
+    "order_progressive_1": "owls,are,turning,heads,far",
+    "tiles_passive": [
+      "owl flight",
+      "is quieted",
+      "by fringed feathers"
+    ],
+    "tiles_passive_advanced": [
+      "owl",
+      "flight",
+      "is",
+      "quieted",
+      "by",
+      "fringed",
+      "feathers"
+    ],
+    "order_passive_beginner_1": "owl flight,is quieted,by fringed feathers",
+    "order_passive_1": "owl,flight,is,quieted,by,fringed,feathers",
+    "tiles_subordinate": [
+      "because owls cannot move eyes",
+      "they",
+      "turn whole heads"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "owls",
+      "cannot",
+      "move",
+      "eyes",
+      "they",
+      "turn",
+      "whole",
+      "heads"
+    ],
+    "order_subordinate_beginner_1": "because owls cannot move eyes,they,turn whole heads",
+    "order_subordinate_1": "because,owls,cannot,move,eyes,they,turn,whole,heads",
+    "order_subordinate_beginner_2": "they,turn whole heads,because owls cannot move eyes",
+    "order_subordinate_2": "they,turn,whole,heads,because,owls,cannot,move,eyes"
+  },
+  {
+    "text_segment": "Birds make two kinds of sounds. Songs are longer and more complex, and in most species they are sung mainly in the breeding season. Calls are short and simple, and birds use them all year to keep in touch, to beg for food, or to warn of danger.",
+    "question": "Explain how songs differ from calls",
+    "topic": "song",
+    "tiles_active": [
+      "birds",
+      "use calls",
+      "all year"
+    ],
+    "tiles_active_advanced": [
+      "birds",
+      "use",
+      "calls",
+      "all",
+      "year"
+    ],
+    "order_active_beginner_1": "birds,use calls,all year",
+    "order_active_1": "birds,use,calls,all,year",
+    "tiles_progressive": [
+      "birds",
+      "are using calls",
+      "all year"
+    ],
+    "tiles_progressive_advanced": [
+      "birds",
+      "are",
+      "using",
+      "calls",
+      "all",
+      "year"
+    ],
+    "order_progressive_beginner_1": "birds,are using calls,all year",
+    "order_progressive_1": "birds,are,using,calls,all,year",
+    "tiles_passive": [
+      "calls",
+      "are used",
+      "all year"
+    ],
+    "tiles_passive_advanced": [
+      "calls",
+      "are",
+      "used",
+      "all",
+      "year"
+    ],
+    "order_passive_beginner_1": "calls,are used,all year",
+    "order_passive_1": "calls,are,used,all,year",
+    "tiles_subordinate": [
+      "although songs are complex",
+      "calls",
+      "stay simple"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "songs",
+      "are",
+      "complex",
+      "calls",
+      "stay",
+      "simple"
+    ],
+    "order_subordinate_beginner_1": "although songs are complex,calls,stay simple",
+    "order_subordinate_1": "although,songs,are,complex,calls,stay,simple",
+    "order_subordinate_beginner_2": "calls,stay simple,although songs are complex",
+    "order_subordinate_2": "calls,stay,simple,although,songs,are,complex"
+  },
+  {
+    "text_segment": "In many species, a male sings to claim a territory and to attract a mate. The song tells other males to stay away and tells females where he is. In some species, females sing too, and some pairs sing duets.",
+    "question": "Explain why birds sing",
+    "topic": "song",
+    "tiles_active": [
+      "male",
+      "sings",
+      "to claim territory"
+    ],
+    "tiles_active_advanced": [
+      "male",
+      "sings",
+      "to",
+      "claim",
+      "territory"
+    ],
+    "order_active_beginner_1": "male,sings,to claim territory",
+    "order_active_1": "male,sings,to,claim,territory",
+    "tiles_progressive": [
+      "male",
+      "is singing",
+      "to claim territory"
+    ],
+    "tiles_progressive_advanced": [
+      "male",
+      "is",
+      "singing",
+      "to",
+      "claim",
+      "territory"
+    ],
+    "order_progressive_beginner_1": "male,is singing,to claim territory",
+    "order_progressive_1": "male,is,singing,to,claim,territory",
+    "tiles_passive": [
+      "territory",
+      "is claimed",
+      "by song"
+    ],
+    "tiles_passive_advanced": [
+      "territory",
+      "is",
+      "claimed",
+      "by",
+      "song"
+    ],
+    "order_passive_beginner_1": "territory,is claimed,by song",
+    "order_passive_1": "territory,is,claimed,by,song",
+    "tiles_subordinate": [
+      "when male sings",
+      "song",
+      "warns other males away"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "male",
+      "sings",
+      "song",
+      "warns",
+      "other",
+      "males",
+      "away"
+    ],
+    "order_subordinate_beginner_1": "when male sings,song,warns other males away",
+    "order_subordinate_1": "when,male,sings,song,warns,other,males,away",
+    "order_subordinate_beginner_2": "song,warns other males away,when male sings",
+    "order_subordinate_2": "song,warns,other,males,away,when,male,sings"
+  },
+  {
+    "text_segment": "Songbirds learn their songs by listening to adults while they are young. Because they learn from the birds around them, songs can vary from place to place. White-crowned sparrows in neighboring areas can sing noticeably different dialects of the same song.",
+    "question": "Explain how songbirds learn to sing",
+    "topic": "song",
+    "tiles_active": [
+      "young songbirds",
+      "learn songs",
+      "from adults"
+    ],
+    "tiles_active_advanced": [
+      "young",
+      "songbirds",
+      "learn",
+      "songs",
+      "from",
+      "adults"
+    ],
+    "order_active_beginner_1": "young songbirds,learn songs,from adults",
+    "order_active_1": "young,songbirds,learn,songs,from,adults",
+    "tiles_progressive": [
+      "young songbirds",
+      "are learning songs",
+      "from adults"
+    ],
+    "tiles_progressive_advanced": [
+      "young",
+      "songbirds",
+      "are",
+      "learning",
+      "songs",
+      "from",
+      "adults"
+    ],
+    "order_progressive_beginner_1": "young songbirds,are learning songs,from adults",
+    "order_progressive_1": "young,songbirds,are,learning,songs,from,adults",
+    "tiles_passive": [
+      "songs",
+      "are learned",
+      "from adults"
+    ],
+    "tiles_passive_advanced": [
+      "songs",
+      "are",
+      "learned",
+      "from",
+      "adults"
+    ],
+    "order_passive_beginner_1": "songs,are learned,from adults",
+    "order_passive_1": "songs,are,learned,from,adults",
+    "tiles_subordinate": [
+      "because birds learn locally",
+      "songs",
+      "vary by place"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "birds",
+      "learn",
+      "locally",
+      "songs",
+      "vary",
+      "by",
+      "place"
+    ],
+    "order_subordinate_beginner_1": "because birds learn locally,songs,vary by place",
+    "order_subordinate_1": "because,birds,learn,locally,songs,vary,by,place",
+    "order_subordinate_beginner_2": "songs,vary by place,because birds learn locally",
+    "order_subordinate_2": "songs,vary,by,place,because,birds,learn,locally"
+  },
+  {
+    "text_segment": "When a chickadee spots a predator, it gives its \"chick-a-dee\" call. The more dangerous the predator, the more \"dee\" notes it adds. A small owl, which is more dangerous to a chickadee than a large one, can set off a long string of them. Other birds, like nuthatches, understand the chickadee's warning and react too.",
+    "question": "Explain how chickadee alarm calls work",
+    "topic": "song",
+    "tiles_active": [
+      "chickadee",
+      "adds",
+      "more dee notes"
+    ],
+    "tiles_active_advanced": [
+      "chickadee",
+      "adds",
+      "more",
+      "dee",
+      "notes"
+    ],
+    "order_active_beginner_1": "chickadee,adds,more dee notes",
+    "order_active_1": "chickadee,adds,more,dee,notes",
+    "tiles_progressive": [
+      "chickadee",
+      "is adding",
+      "more dee notes"
+    ],
+    "tiles_progressive_advanced": [
+      "chickadee",
+      "is",
+      "adding",
+      "more",
+      "dee",
+      "notes"
+    ],
+    "order_progressive_beginner_1": "chickadee,is adding,more dee notes",
+    "order_progressive_1": "chickadee,is,adding,more,dee,notes",
+    "tiles_passive": [
+      "dee notes",
+      "are added",
+      "for dangerous predators"
+    ],
+    "tiles_passive_advanced": [
+      "dee",
+      "notes",
+      "are",
+      "added",
+      "for",
+      "dangerous",
+      "predators"
+    ],
+    "order_passive_beginner_1": "dee notes,are added,for dangerous predators",
+    "order_passive_1": "dee,notes,are,added,for,dangerous,predators",
+    "tiles_subordinate": [
+      "when chickadee spots predator",
+      "it",
+      "gives alarm call"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "chickadee",
+      "spots",
+      "predator",
+      "it",
+      "gives",
+      "alarm",
+      "call"
+    ],
+    "order_subordinate_beginner_1": "when chickadee spots predator,it,gives alarm call",
+    "order_subordinate_1": "when,chickadee,spots,predator,it,gives,alarm,call",
+    "order_subordinate_beginner_2": "it,gives alarm call,when chickadee spots predator",
+    "order_subordinate_2": "it,gives,alarm,call,when,chickadee,spots,predator"
+  },
+  {
+    "text_segment": "Birds make sound with an organ called the syrinx, found where the windpipe splits in two. Because each side can work on its own, some birds can sing two notes at once. The wood thrush's song can sound like a bird harmonizing with itself.",
+    "question": "Explain how some birds sing two notes",
+    "topic": "song",
+    "tiles_active": [
+      "syrinx",
+      "makes",
+      "bird sounds"
+    ],
+    "tiles_active_advanced": [
+      "syrinx",
+      "makes",
+      "bird",
+      "sounds"
+    ],
+    "order_active_beginner_1": "syrinx,makes,bird sounds",
+    "order_active_1": "syrinx,makes,bird,sounds",
+    "tiles_progressive": [
+      "syrinx",
+      "is making",
+      "bird sounds"
+    ],
+    "tiles_progressive_advanced": [
+      "syrinx",
+      "is",
+      "making",
+      "bird",
+      "sounds"
+    ],
+    "order_progressive_beginner_1": "syrinx,is making,bird sounds",
+    "order_progressive_1": "syrinx,is,making,bird,sounds",
+    "tiles_passive": [
+      "bird sounds",
+      "are made",
+      "by syrinx"
+    ],
+    "tiles_passive_advanced": [
+      "bird",
+      "sounds",
+      "are",
+      "made",
+      "by",
+      "syrinx"
+    ],
+    "order_passive_beginner_1": "bird sounds,are made,by syrinx",
+    "order_passive_1": "bird,sounds,are,made,by,syrinx",
+    "tiles_subordinate": [
+      "because each side works alone",
+      "birds",
+      "sing two notes"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "each",
+      "side",
+      "works",
+      "alone",
+      "birds",
+      "sing",
+      "two",
+      "notes"
+    ],
+    "order_subordinate_beginner_1": "because each side works alone,birds,sing two notes",
+    "order_subordinate_1": "because,each,side,works,alone,birds,sing,two,notes",
+    "order_subordinate_beginner_2": "birds,sing two notes,because each side works alone",
+    "order_subordinate_2": "birds,sing,two,notes,because,each,side,works,alone"
+  },
+  {
+    "text_segment": "Some birds copy sounds they hear. Northern mockingbirds imitate the songs of many other birds, and European starlings can mimic car alarms and ringing phones. The killdeer is named for its call, which sounds like its name.",
+    "question": "Explain how birds mimic sounds",
+    "topic": "song",
+    "tiles_active": [
+      "mockingbirds",
+      "imitate",
+      "other birds"
+    ],
+    "tiles_active_advanced": [
+      "mockingbirds",
+      "imitate",
+      "other",
+      "birds"
+    ],
+    "order_active_beginner_1": "mockingbirds,imitate,other birds",
+    "order_active_1": "mockingbirds,imitate,other,birds",
+    "tiles_progressive": [
+      "mockingbirds",
+      "are imitating",
+      "other birds"
+    ],
+    "tiles_progressive_advanced": [
+      "mockingbirds",
+      "are",
+      "imitating",
+      "other",
+      "birds"
+    ],
+    "order_progressive_beginner_1": "mockingbirds,are imitating,other birds",
+    "order_progressive_1": "mockingbirds,are,imitating,other,birds",
+    "tiles_passive": [
+      "car alarms",
+      "are mimicked",
+      "by starlings"
+    ],
+    "tiles_passive_advanced": [
+      "car",
+      "alarms",
+      "are",
+      "mimicked",
+      "by",
+      "starlings"
+    ],
+    "order_passive_beginner_1": "car alarms,are mimicked,by starlings",
+    "order_passive_1": "car,alarms,are,mimicked,by,starlings",
+    "tiles_subordinate": [
+      "when starlings hear phones",
+      "they",
+      "can mimic them"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "starlings",
+      "hear",
+      "phones",
+      "they",
+      "can",
+      "mimic",
+      "them"
+    ],
+    "order_subordinate_beginner_1": "when starlings hear phones,they,can mimic them",
+    "order_subordinate_1": "when,starlings,hear,phones,they,can,mimic,them",
+    "order_subordinate_beginner_2": "they,can mimic them,when starlings hear phones",
+    "order_subordinate_2": "they,can,mimic,them,when,starlings,hear,phones"
+  },
+  {
+    "text_segment": "In the 1800s, some people celebrated the holidays with a contest to shoot as many birds as they could. In 1900, the ornithologist Frank Chapman proposed counting birds instead. That first count grew into the Christmas Bird Count, which is still held every winter.",
+    "question": "Explain how the Christmas Bird Count began",
+    "topic": "counting_birds",
+    "tiles_active": [
+      "Frank Chapman",
+      "proposed",
+      "counting birds"
+    ],
+    "tiles_active_advanced": [
+      "Frank",
+      "Chapman",
+      "proposed",
+      "counting",
+      "birds"
+    ],
+    "order_active_beginner_1": "Frank Chapman,proposed,counting birds",
+    "order_active_1": "Frank,Chapman,proposed,counting,birds",
+    "tiles_progressive": [
+      "people",
+      "were shooting",
+      "birds for holidays"
+    ],
+    "tiles_progressive_advanced": [
+      "people",
+      "were",
+      "shooting",
+      "birds",
+      "for",
+      "holidays"
+    ],
+    "order_progressive_beginner_1": "people,were shooting,birds for holidays",
+    "order_progressive_1": "people,were,shooting,birds,for,holidays",
+    "tiles_passive": [
+      "counting",
+      "was proposed",
+      "by Frank Chapman"
+    ],
+    "tiles_passive_advanced": [
+      "counting",
+      "was",
+      "proposed",
+      "by",
+      "Frank",
+      "Chapman"
+    ],
+    "order_passive_beginner_1": "counting,was proposed,by Frank Chapman",
+    "order_passive_1": "counting,was,proposed,by,Frank,Chapman",
+    "tiles_subordinate": [
+      "since count began in 1900",
+      "it",
+      "is held every winter"
+    ],
+    "tiles_subordinate_advanced": [
+      "since",
+      "count",
+      "began",
+      "in",
+      "1900",
+      "it",
+      "is",
+      "held",
+      "every",
+      "winter"
+    ],
+    "order_subordinate_beginner_1": "since count began in 1900,it,is held every winter",
+    "order_subordinate_1": "since,count,began,in,1900,it,is,held,every,winter",
+    "order_subordinate_beginner_2": "it,is held every winter,since count began in 1900",
+    "order_subordinate_2": "it,is,held,every,winter,since,count,began,in,1900"
+  },
+  {
+    "text_segment": "Each count takes place within a circle fifteen miles across, on one day between December 14 and January 5. Volunteers try to find and count every bird in their circle. Because the count has run for more than a century, scientists can compare today's numbers with those from long ago.",
+    "question": "Explain how a bird count works",
+    "topic": "counting_birds",
+    "tiles_active": [
+      "volunteers",
+      "count",
+      "every bird"
+    ],
+    "tiles_active_advanced": [
+      "volunteers",
+      "count",
+      "every",
+      "bird"
+    ],
+    "order_active_beginner_1": "volunteers,count,every bird",
+    "order_active_1": "volunteers,count,every,bird",
+    "tiles_progressive": [
+      "volunteers",
+      "are counting",
+      "every bird"
+    ],
+    "tiles_progressive_advanced": [
+      "volunteers",
+      "are",
+      "counting",
+      "every",
+      "bird"
+    ],
+    "order_progressive_beginner_1": "volunteers,are counting,every bird",
+    "order_progressive_1": "volunteers,are,counting,every,bird",
+    "tiles_passive": [
+      "every bird",
+      "is counted",
+      "in circle"
+    ],
+    "tiles_passive_advanced": [
+      "every",
+      "bird",
+      "is",
+      "counted",
+      "in",
+      "circle"
+    ],
+    "order_passive_beginner_1": "every bird,is counted,in circle",
+    "order_passive_1": "every,bird,is,counted,in,circle",
+    "tiles_subordinate": [
+      "because count is long-running",
+      "scientists",
+      "compare old numbers"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "count",
+      "is",
+      "long-running",
+      "scientists",
+      "compare",
+      "old",
+      "numbers"
+    ],
+    "order_subordinate_beginner_1": "because count is long-running,scientists,compare old numbers",
+    "order_subordinate_1": "because,count,is,long-running,scientists,compare,old,numbers",
+    "order_subordinate_beginner_2": "scientists,compare old numbers,because count is long-running",
+    "order_subordinate_2": "scientists,compare,old,numbers,because,count,is,long-running"
+  },
+  {
+    "text_segment": "Some birds are common because they thrive almost anywhere, including cities and farms. Crows, pigeons, and starlings do well near people. Other birds need one special habitat, like an old forest or a salt marsh, and when that habitat shrinks, so do their numbers.",
+    "question": "Explain why some birds are common",
+    "topic": "counting_birds",
+    "tiles_active": [
+      "crows",
+      "thrive",
+      "near people"
+    ],
+    "tiles_active_advanced": [
+      "crows",
+      "thrive",
+      "near",
+      "people"
+    ],
+    "order_active_beginner_1": "crows,thrive,near people",
+    "order_active_1": "crows,thrive,near,people",
+    "tiles_progressive": [
+      "crows",
+      "are thriving",
+      "near people"
+    ],
+    "tiles_progressive_advanced": [
+      "crows",
+      "are",
+      "thriving",
+      "near",
+      "people"
+    ],
+    "order_progressive_beginner_1": "crows,are thriving,near people",
+    "order_progressive_1": "crows,are,thriving,near,people",
+    "tiles_passive": [
+      "numbers",
+      "are reduced",
+      "when habitat shrinks"
+    ],
+    "tiles_passive_advanced": [
+      "numbers",
+      "are",
+      "reduced",
+      "when",
+      "habitat",
+      "shrinks"
+    ],
+    "order_passive_beginner_1": "numbers,are reduced,when habitat shrinks",
+    "order_passive_1": "numbers,are,reduced,when,habitat,shrinks",
+    "tiles_subordinate": [
+      "when special habitat shrinks",
+      "bird numbers",
+      "shrink too"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "special",
+      "habitat",
+      "shrinks",
+      "bird",
+      "numbers",
+      "shrink",
+      "too"
+    ],
+    "order_subordinate_beginner_1": "when special habitat shrinks,bird numbers,shrink too",
+    "order_subordinate_1": "when,special,habitat,shrinks,bird,numbers,shrink,too",
+    "order_subordinate_beginner_2": "bird numbers,shrink too,when special habitat shrinks",
+    "order_subordinate_2": "bird,numbers,shrink,too,when,special,habitat,shrinks"
+  },
+  {
+    "text_segment": "Scientists sometimes catch wild birds and fit a tiny numbered metal band on one leg. Only trained people with a federal permit may band birds. When a banded bird is found again, its number shows where it has traveled and how long it has lived.",
+    "question": "Explain how bird banding works",
+    "topic": "counting_birds",
+    "tiles_active": [
+      "scientists",
+      "band",
+      "wild birds"
+    ],
+    "tiles_active_advanced": [
+      "scientists",
+      "band",
+      "wild",
+      "birds"
+    ],
+    "order_active_beginner_1": "scientists,band,wild birds",
+    "order_active_1": "scientists,band,wild,birds",
+    "tiles_progressive": [
+      "scientists",
+      "are banding",
+      "wild birds"
+    ],
+    "tiles_progressive_advanced": [
+      "scientists",
+      "are",
+      "banding",
+      "wild",
+      "birds"
+    ],
+    "order_progressive_beginner_1": "scientists,are banding,wild birds",
+    "order_progressive_1": "scientists,are,banding,wild,birds",
+    "tiles_passive": [
+      "birds",
+      "are banded",
+      "by trained people"
+    ],
+    "tiles_passive_advanced": [
+      "birds",
+      "are",
+      "banded",
+      "by",
+      "trained",
+      "people"
+    ],
+    "order_passive_beginner_1": "birds,are banded,by trained people",
+    "order_passive_1": "birds,are,banded,by,trained,people",
+    "tiles_subordinate": [
+      "when banded bird is found",
+      "number",
+      "shows travel"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "banded",
+      "bird",
+      "is",
+      "found",
+      "number",
+      "shows",
+      "travel"
+    ],
+    "order_subordinate_beginner_1": "when banded bird is found,number,shows travel",
+    "order_subordinate_1": "when,banded,bird,is,found,number,shows,travel",
+    "order_subordinate_beginner_2": "number,shows travel,when banded bird is found",
+    "order_subordinate_2": "number,shows,travel,when,banded,bird,is,found"
+  },
+  {
+    "text_segment": "Different foods attract different birds. Black oil sunflower seed draws many kinds. Tiny thistle seed draws finches, and suet, a block of fat, draws woodpeckers. Birds also need clean water, places to hide, and places to nest.",
+    "question": "Explain how foods attract birds",
+    "topic": "attracting_birds",
+    "tiles_active": [
+      "suet",
+      "draws",
+      "woodpeckers"
+    ],
+    "tiles_active_advanced": [
+      "suet",
+      "draws",
+      "woodpeckers"
+    ],
+    "order_active_beginner_1": "suet,draws,woodpeckers",
+    "order_active_1": "suet,draws,woodpeckers",
+    "tiles_progressive": [
+      "suet",
+      "is drawing",
+      "woodpeckers"
+    ],
+    "tiles_progressive_advanced": [
+      "suet",
+      "is",
+      "drawing",
+      "woodpeckers"
+    ],
+    "order_progressive_beginner_1": "suet,is drawing,woodpeckers",
+    "order_progressive_1": "suet,is,drawing,woodpeckers",
+    "tiles_passive": [
+      "finches",
+      "are drawn",
+      "by thistle seed"
+    ],
+    "tiles_passive_advanced": [
+      "finches",
+      "are",
+      "drawn",
+      "by",
+      "thistle",
+      "seed"
+    ],
+    "order_passive_beginner_1": "finches,are drawn,by thistle seed",
+    "order_passive_1": "finches,are,drawn,by,thistle,seed",
+    "tiles_subordinate": [
+      "while thistle attracts finches",
+      "suet",
+      "draws woodpeckers"
+    ],
+    "tiles_subordinate_advanced": [
+      "while",
+      "thistle",
+      "attracts",
+      "finches",
+      "suet",
+      "draws",
+      "woodpeckers"
+    ],
+    "order_subordinate_beginner_1": "while thistle attracts finches,suet,draws woodpeckers",
+    "order_subordinate_1": "while,thistle,attracts,finches,suet,draws,woodpeckers",
+    "order_subordinate_beginner_2": "suet,draws woodpeckers,while thistle attracts finches",
+    "order_subordinate_2": "suet,draws,woodpeckers,while,thistle,attracts,finches"
+  },
+  {
+    "text_segment": "A nest box is only useful if it fits the bird. The size of the entrance hole matters most. A hole about an inch and a half across lets bluebirds in but keeps out larger starlings, which would take over the box.",
+    "question": "Explain how a nest box fits the bird",
+    "topic": "attracting_birds",
+    "tiles_active": [
+      "small hole",
+      "keeps out",
+      "starlings"
+    ],
+    "tiles_active_advanced": [
+      "small",
+      "hole",
+      "keeps",
+      "out",
+      "starlings"
+    ],
+    "order_active_beginner_1": "small hole,keeps out,starlings",
+    "order_active_1": "small,hole,keeps,out,starlings",
+    "tiles_progressive": [
+      "small hole",
+      "is keeping out",
+      "starlings"
+    ],
+    "tiles_progressive_advanced": [
+      "small",
+      "hole",
+      "is",
+      "keeping",
+      "out",
+      "starlings"
+    ],
+    "order_progressive_beginner_1": "small hole,is keeping out,starlings",
+    "order_progressive_1": "small,hole,is,keeping,out,starlings",
+    "tiles_passive": [
+      "starlings",
+      "are kept out",
+      "by small hole"
+    ],
+    "tiles_passive_advanced": [
+      "starlings",
+      "are",
+      "kept",
+      "out",
+      "by",
+      "small",
+      "hole"
+    ],
+    "order_passive_beginner_1": "starlings,are kept out,by small hole",
+    "order_passive_1": "starlings,are,kept,out,by,small,hole",
+    "tiles_subordinate": [
+      "although hole is small",
+      "bluebirds",
+      "fit through"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "hole",
+      "is",
+      "small",
+      "bluebirds",
+      "fit",
+      "through"
+    ],
+    "order_subordinate_beginner_1": "although hole is small,bluebirds,fit through",
+    "order_subordinate_1": "although,hole,is,small,bluebirds,fit,through",
+    "order_subordinate_beginner_2": "bluebirds,fit through,although hole is small",
+    "order_subordinate_2": "bluebirds,fit,through,although,hole,is,small"
+  },
+  {
+    "text_segment": "Native plants feed more than birds. They host the insects that most songbirds feed their chicks, even birds that eat seeds as adults. A yard with native shrubs, trees, and water can support far more birds than a lawn.",
+    "question": "Explain why native plants matter",
+    "topic": "attracting_birds",
+    "tiles_active": [
+      "native plants",
+      "host",
+      "insects"
+    ],
+    "tiles_active_advanced": [
+      "native",
+      "plants",
+      "host",
+      "insects"
+    ],
+    "order_active_beginner_1": "native plants,host,insects",
+    "order_active_1": "native,plants,host,insects",
+    "tiles_progressive": [
+      "native plants",
+      "are hosting",
+      "insects"
+    ],
+    "tiles_progressive_advanced": [
+      "native",
+      "plants",
+      "are",
+      "hosting",
+      "insects"
+    ],
+    "order_progressive_beginner_1": "native plants,are hosting,insects",
+    "order_progressive_1": "native,plants,are,hosting,insects",
+    "tiles_passive": [
+      "insects",
+      "are hosted",
+      "by native plants"
+    ],
+    "tiles_passive_advanced": [
+      "insects",
+      "are",
+      "hosted",
+      "by",
+      "native",
+      "plants"
+    ],
+    "order_passive_beginner_1": "insects,are hosted,by native plants",
+    "order_passive_1": "insects,are,hosted,by,native,plants",
+    "tiles_subordinate": [
+      "because chicks eat insects",
+      "songbirds",
+      "need native plants"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "chicks",
+      "eat",
+      "insects",
+      "songbirds",
+      "need",
+      "native",
+      "plants"
+    ],
+    "order_subordinate_beginner_1": "because chicks eat insects,songbirds,need native plants",
+    "order_subordinate_1": "because,chicks,eat,insects,songbirds,need,native,plants",
+    "order_subordinate_beginner_2": "songbirds,need native plants,because chicks eat insects",
+    "order_subordinate_2": "songbirds,need,native,plants,because,chicks,eat,insects"
+  },
+  {
+    "text_segment": "Hundreds of millions of birds die each year in the United States from flying into windows, because they see reflected sky and trees instead of glass. Outdoor cats kill more than a billion. Marking windows and keeping cats indoors saves many birds.",
+    "question": "Explain how windows and cats harm birds",
+    "topic": "attracting_birds",
+    "tiles_active": [
+      "windows",
+      "reflect",
+      "sky and trees"
+    ],
+    "tiles_active_advanced": [
+      "windows",
+      "reflect",
+      "sky",
+      "and",
+      "trees"
+    ],
+    "order_active_beginner_1": "windows,reflect,sky and trees",
+    "order_active_1": "windows,reflect,sky,and,trees",
+    "tiles_progressive": [
+      "windows",
+      "are reflecting",
+      "sky and trees"
+    ],
+    "tiles_progressive_advanced": [
+      "windows",
+      "are",
+      "reflecting",
+      "sky",
+      "and",
+      "trees"
+    ],
+    "order_progressive_beginner_1": "windows,are reflecting,sky and trees",
+    "order_progressive_1": "windows,are,reflecting,sky,and,trees",
+    "tiles_passive": [
+      "many birds",
+      "are saved",
+      "by marked windows"
+    ],
+    "tiles_passive_advanced": [
+      "many",
+      "birds",
+      "are",
+      "saved",
+      "by",
+      "marked",
+      "windows"
+    ],
+    "order_passive_beginner_1": "many birds,are saved,by marked windows",
+    "order_passive_1": "many,birds,are,saved,by,marked,windows",
+    "tiles_subordinate": [
+      "because birds see reflected sky",
+      "they",
+      "hit windows"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "birds",
+      "see",
+      "reflected",
+      "sky",
+      "they",
+      "hit",
+      "windows"
+    ],
+    "order_subordinate_beginner_1": "because birds see reflected sky,they,hit windows",
+    "order_subordinate_1": "because,birds,see,reflected,sky,they,hit,windows",
+    "order_subordinate_beginner_2": "they,hit windows,because birds see reflected sky",
+    "order_subordinate_2": "they,hit,windows,because,birds,see,reflected,sky"
+  },
+  {
+    "text_segment": "By 1987, fewer than thirty California condors were left, and every wild one was captured for a breeding program. Birds raised in captivity were later released, and today there are more than five hundred. Lead from bullets left in carcasses is still their biggest danger, because condors eat dead animals.",
+    "question": "Explain how condors were saved",
+    "topic": "bird_conservation",
+    "tiles_active": [
+      "condors",
+      "eat",
+      "dead animals"
+    ],
+    "tiles_active_advanced": [
+      "condors",
+      "eat",
+      "dead",
+      "animals"
+    ],
+    "order_active_beginner_1": "condors,eat,dead animals",
+    "order_active_1": "condors,eat,dead,animals",
+    "tiles_progressive": [
+      "condors",
+      "are eating",
+      "dead animals"
+    ],
+    "tiles_progressive_advanced": [
+      "condors",
+      "are",
+      "eating",
+      "dead",
+      "animals"
+    ],
+    "order_progressive_beginner_1": "condors,are eating,dead animals",
+    "order_progressive_1": "condors,are,eating,dead,animals",
+    "tiles_passive": [
+      "every wild condor",
+      "was captured",
+      "for breeding"
+    ],
+    "tiles_passive_advanced": [
+      "every",
+      "wild",
+      "condor",
+      "was",
+      "captured",
+      "for",
+      "breeding"
+    ],
+    "order_passive_beginner_1": "every wild condor,was captured,for breeding",
+    "order_passive_1": "every,wild,condor,was,captured,for,breeding",
+    "tiles_subordinate": [
+      "because condors eat carcasses",
+      "lead",
+      "endangers them"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "condors",
+      "eat",
+      "carcasses",
+      "lead",
+      "endangers",
+      "them"
+    ],
+    "order_subordinate_beginner_1": "because condors eat carcasses,lead,endangers them",
+    "order_subordinate_1": "because,condors,eat,carcasses,lead,endangers,them",
+    "order_subordinate_beginner_2": "lead,endangers them,because condors eat carcasses",
+    "order_subordinate_2": "lead,endangers,them,because,condors,eat,carcasses"
+  },
+  {
+    "text_segment": "In the early 1800s, passenger pigeons may have been the most numerous birds in North America, flying in flocks of millions that darkened the sky. Hunting and the loss of forests destroyed them. The last one, named Martha, died at the Cincinnati Zoo in 1914.",
+    "question": "Explain how passenger pigeons disappeared",
+    "topic": "bird_conservation",
+    "tiles_active": [
+      "hunting",
+      "destroyed",
+      "passenger pigeons"
+    ],
+    "tiles_active_advanced": [
+      "hunting",
+      "destroyed",
+      "passenger",
+      "pigeons"
+    ],
+    "order_active_beginner_1": "hunting,destroyed,passenger pigeons",
+    "order_active_1": "hunting,destroyed,passenger,pigeons",
+    "tiles_progressive": [
+      "flocks",
+      "were darkening",
+      "sky"
+    ],
+    "tiles_progressive_advanced": [
+      "flocks",
+      "were",
+      "darkening",
+      "sky"
+    ],
+    "order_progressive_beginner_1": "flocks,were darkening,sky",
+    "order_progressive_1": "flocks,were,darkening,sky",
+    "tiles_passive": [
+      "passenger pigeons",
+      "were destroyed",
+      "by hunting"
+    ],
+    "tiles_passive_advanced": [
+      "passenger",
+      "pigeons",
+      "were",
+      "destroyed",
+      "by",
+      "hunting"
+    ],
+    "order_passive_beginner_1": "passenger pigeons,were destroyed,by hunting",
+    "order_passive_1": "passenger,pigeons,were,destroyed,by,hunting",
+    "tiles_subordinate": [
+      "when Martha died in 1914",
+      "pigeons",
+      "were gone"
+    ],
+    "tiles_subordinate_advanced": [
+      "when",
+      "Martha",
+      "died",
+      "in",
+      "1914",
+      "pigeons",
+      "were",
+      "gone"
+    ],
+    "order_subordinate_beginner_1": "when Martha died in 1914,pigeons,were gone",
+    "order_subordinate_1": "when,Martha,died,in,1914,pigeons,were,gone",
+    "order_subordinate_beginner_2": "pigeons,were gone,when Martha died in 1914",
+    "order_subordinate_2": "pigeons,were,gone,when,Martha,died,in,1914"
+  },
+  {
+    "text_segment": "About a hundred European starlings were released in New York's Central Park in 1890 and 1891. Today tens of millions live across North America. Starlings take over tree holes that bluebirds and woodpeckers need for nesting.",
+    "question": "Explain how starlings spread",
+    "topic": "bird_conservation",
+    "tiles_active": [
+      "starlings",
+      "take over",
+      "tree holes"
+    ],
+    "tiles_active_advanced": [
+      "starlings",
+      "take",
+      "over",
+      "tree",
+      "holes"
+    ],
+    "order_active_beginner_1": "starlings,take over,tree holes",
+    "order_active_1": "starlings,take,over,tree,holes",
+    "tiles_progressive": [
+      "starlings",
+      "are taking over",
+      "tree holes"
+    ],
+    "tiles_progressive_advanced": [
+      "starlings",
+      "are",
+      "taking",
+      "over",
+      "tree",
+      "holes"
+    ],
+    "order_progressive_beginner_1": "starlings,are taking over,tree holes",
+    "order_progressive_1": "starlings,are,taking,over,tree,holes",
+    "tiles_passive": [
+      "starlings",
+      "were released",
+      "in Central Park"
+    ],
+    "tiles_passive_advanced": [
+      "starlings",
+      "were",
+      "released",
+      "in",
+      "Central",
+      "Park"
+    ],
+    "order_passive_beginner_1": "starlings,were released,in Central Park",
+    "order_passive_1": "starlings,were,released,in,Central,Park",
+    "tiles_subordinate": [
+      "because starlings take tree holes",
+      "bluebirds",
+      "lose nest sites"
+    ],
+    "tiles_subordinate_advanced": [
+      "because",
+      "starlings",
+      "take",
+      "tree",
+      "holes",
+      "bluebirds",
+      "lose",
+      "nest",
+      "sites"
+    ],
+    "order_subordinate_beginner_1": "because starlings take tree holes,bluebirds,lose nest sites",
+    "order_subordinate_1": "because,starlings,take,tree,holes,bluebirds,lose,nest,sites",
+    "order_subordinate_beginner_2": "bluebirds,lose nest sites,because starlings take tree holes",
+    "order_subordinate_2": "bluebirds,lose,nest,sites,because,starlings,take,tree,holes"
+  },
+  {
+    "text_segment": "House sparrows were brought to New York from Europe in the 1850s. Despite the name, they are not closely related to American sparrows. Like starlings, they compete with native birds for nesting holes, and they spread across the whole continent.",
+    "question": "Explain where house sparrows came from",
+    "topic": "bird_conservation",
+    "tiles_active": [
+      "house sparrows",
+      "compete",
+      "for nest holes"
+    ],
+    "tiles_active_advanced": [
+      "house",
+      "sparrows",
+      "compete",
+      "for",
+      "nest",
+      "holes"
+    ],
+    "order_active_beginner_1": "house sparrows,compete,for nest holes",
+    "order_active_1": "house,sparrows,compete,for,nest,holes",
+    "tiles_progressive": [
+      "house sparrows",
+      "are competing",
+      "for nest holes"
+    ],
+    "tiles_progressive_advanced": [
+      "house",
+      "sparrows",
+      "are",
+      "competing",
+      "for",
+      "nest",
+      "holes"
+    ],
+    "order_progressive_beginner_1": "house sparrows,are competing,for nest holes",
+    "order_progressive_1": "house,sparrows,are,competing,for,nest,holes",
+    "tiles_passive": [
+      "house sparrows",
+      "were brought",
+      "from Europe"
+    ],
+    "tiles_passive_advanced": [
+      "house",
+      "sparrows",
+      "were",
+      "brought",
+      "from",
+      "Europe"
+    ],
+    "order_passive_beginner_1": "house sparrows,were brought,from Europe",
+    "order_passive_1": "house,sparrows,were,brought,from,Europe",
+    "tiles_subordinate": [
+      "although named like American sparrows",
+      "they",
+      "are not close relatives"
+    ],
+    "tiles_subordinate_advanced": [
+      "although",
+      "named",
+      "like",
+      "American",
+      "sparrows",
+      "they",
+      "are",
+      "not",
+      "close",
+      "relatives"
+    ],
+    "order_subordinate_beginner_1": "although named like American sparrows,they,are not close relatives",
+    "order_subordinate_1": "although,named,like,American,sparrows,they,are,not,close,relatives",
+    "order_subordinate_beginner_2": "they,are not close relatives,although named like American sparrows",
+    "order_subordinate_2": "they,are,not,close,relatives,although,named,like,American,sparrows"
+  },
+  {
+    "text_segment": "Good birders leave birds as they found them. They watch nests from a distance, stay on trails, and avoid disturbing birds that are feeding or raising young. If a bird changes what it is doing because of you, you are too close.",
+    "question": "Explain how to watch birds without harm",
+    "topic": "bird_conservation",
+    "tiles_active": [
+      "birders",
+      "watch nests",
+      "from distance"
+    ],
+    "tiles_active_advanced": [
+      "birders",
+      "watch",
+      "nests",
+      "from",
+      "distance"
+    ],
+    "order_active_beginner_1": "birders,watch nests,from distance",
+    "order_active_1": "birders,watch,nests,from,distance",
+    "tiles_progressive": [
+      "birders",
+      "are watching nests",
+      "from distance"
+    ],
+    "tiles_progressive_advanced": [
+      "birders",
+      "are",
+      "watching",
+      "nests",
+      "from",
+      "distance"
+    ],
+    "order_progressive_beginner_1": "birders,are watching nests,from distance",
+    "order_progressive_1": "birders,are,watching,nests,from,distance",
+    "tiles_passive": [
+      "nests",
+      "are watched",
+      "from distance"
+    ],
+    "tiles_passive_advanced": [
+      "nests",
+      "are",
+      "watched",
+      "from",
+      "distance"
+    ],
+    "order_passive_beginner_1": "nests,are watched,from distance",
+    "order_passive_1": "nests,are,watched,from,distance",
+    "tiles_subordinate": [
+      "if bird changes behavior",
+      "you",
+      "are too close"
+    ],
+    "tiles_subordinate_advanced": [
+      "if",
+      "bird",
+      "changes",
+      "behavior",
+      "you",
+      "are",
+      "too",
+      "close"
+    ],
+    "order_subordinate_beginner_1": "if bird changes behavior,you,are too close",
+    "order_subordinate_1": "if,bird,changes,behavior,you,are,too,close",
+    "order_subordinate_beginner_2": "you,are too close,if bird changes behavior",
+    "order_subordinate_2": "you,are,too,close,if,bird,changes,behavior"
+  }
+]

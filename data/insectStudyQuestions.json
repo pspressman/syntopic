@@ -6,36 +6,40 @@
     "tiles_active": [
       "barbs",
       "hold",
-      "stinger in skin"
+      "the stinger in the skin"
     ],
     "tiles_active_advanced": [
       "barbs",
       "hold",
+      "the",
       "stinger",
       "in",
+      "the",
       "skin"
     ],
-    "order_active_beginner_1": "barbs,hold,stinger in skin",
-    "order_active_1": "barbs,hold,stinger,in,skin",
+    "order_active_beginner_1": "barbs,hold,the stinger in the skin",
+    "order_active_1": "barbs,hold,the,stinger,in,the,skin",
     "tiles_progressive": [
       "barbs",
       "are holding",
-      "stinger in skin"
+      "the stinger in the skin"
     ],
     "tiles_progressive_advanced": [
       "barbs",
       "are",
       "holding",
+      "the",
       "stinger",
       "in",
+      "the",
       "skin"
     ],
-    "order_progressive_beginner_1": "barbs,are holding,stinger in skin",
-    "order_progressive_1": "barbs,are,holding,stinger,in,skin",
+    "order_progressive_beginner_1": "barbs,are holding,the stinger in the skin",
+    "order_progressive_1": "barbs,are,holding,the,stinger,in,the,skin",
     "tiles_passive": [
       "honeybee stingers",
       "are left",
-      "in skin"
+      "in the skin"
     ],
     "tiles_passive_advanced": [
       "honeybee",
@@ -43,10 +47,11 @@
       "are",
       "left",
       "in",
+      "the",
       "skin"
     ],
-    "order_passive_beginner_1": "honeybee stingers,are left,in skin",
-    "order_passive_1": "honeybee,stingers,are,left,in,skin",
+    "order_passive_beginner_1": "honeybee stingers,are left,in the skin",
+    "order_passive_1": "honeybee,stingers,are,left,in,the,skin",
     "tiles_subordinate": [
       "because wasp stingers are smooth",
       "wasps",
@@ -102,7 +107,7 @@
     "tiles_passive": [
       "most stings",
       "are prevented",
-      "by care"
+      "by being careful"
     ],
     "tiles_passive_advanced": [
       "most",
@@ -110,10 +115,11 @@
       "are",
       "prevented",
       "by",
-      "care"
+      "being",
+      "careful"
     ],
-    "order_passive_beginner_1": "most stings,are prevented,by care",
-    "order_passive_1": "most,stings,are,prevented,by,care",
+    "order_passive_beginner_1": "most stings,are prevented,by being careful",
+    "order_passive_1": "most,stings,are,prevented,by,being,careful",
     "tiles_subordinate": [
       "when bees come near",
       "you",
@@ -141,45 +147,48 @@
     "tiles_active": [
       "you",
       "scrape out",
-      "stinger quickly"
+      "the stinger quickly"
     ],
     "tiles_active_advanced": [
       "you",
       "scrape",
       "out",
+      "the",
       "stinger",
       "quickly"
     ],
-    "order_active_beginner_1": "you,scrape out,stinger quickly",
-    "order_active_1": "you,scrape,out,stinger,quickly",
+    "order_active_beginner_1": "you,scrape out,the stinger quickly",
+    "order_active_1": "you,scrape,out,the,stinger,quickly",
     "tiles_progressive": [
       "you",
       "are scraping out",
-      "stinger quickly"
+      "the stinger quickly"
     ],
     "tiles_progressive_advanced": [
       "you",
       "are",
       "scraping",
       "out",
+      "the",
       "stinger",
       "quickly"
     ],
-    "order_progressive_beginner_1": "you,are scraping out,stinger quickly",
-    "order_progressive_1": "you,are,scraping,out,stinger,quickly",
+    "order_progressive_beginner_1": "you,are scraping out,the stinger quickly",
+    "order_progressive_1": "you,are,scraping,out,the,stinger,quickly",
     "tiles_passive": [
-      "stinger",
+      "the stinger",
       "is removed",
       "quickly"
     ],
     "tiles_passive_advanced": [
+      "the",
       "stinger",
       "is",
       "removed",
       "quickly"
     ],
-    "order_passive_beginner_1": "stinger,is removed,quickly",
-    "order_passive_1": "stinger,is,removed,quickly",
+    "order_passive_beginner_1": "the stinger,is removed,quickly",
+    "order_passive_1": "the,stinger,is,removed,quickly",
     "tiles_subordinate": [
       "because stingers keep pumping venom",
       "speed",
@@ -248,7 +257,7 @@
     "tiles_subordinate": [
       "if breathing gets hard",
       "you",
-      "call for help"
+      "call for help at once"
     ],
     "tiles_subordinate_advanced": [
       "if",
@@ -258,12 +267,14 @@
       "you",
       "call",
       "for",
-      "help"
+      "help",
+      "at",
+      "once"
     ],
-    "order_subordinate_beginner_1": "if breathing gets hard,you,call for help",
-    "order_subordinate_1": "if,breathing,gets,hard,you,call,for,help",
-    "order_subordinate_beginner_2": "you,call for help,if breathing gets hard",
-    "order_subordinate_2": "you,call,for,help,if,breathing,gets,hard"
+    "order_subordinate_beginner_1": "if breathing gets hard,you,call for help at once",
+    "order_subordinate_1": "if,breathing,gets,hard,you,call,for,help,at,once",
+    "order_subordinate_beginner_2": "you,call for help at once,if breathing gets hard",
+    "order_subordinate_2": "you,call,for,help,at,once,if,breathing,gets,hard"
   },
   {
     "text_segment": "Every adult insect has three body parts: a head, a thorax, and an abdomen. It has six legs and two antennae. Most adult insects have wings, either one pair or two. Instead of bones inside, an insect has a hard outer skeleton.",
@@ -284,18 +295,19 @@
     "order_active_1": "insects,have,six,legs",
     "tiles_progressive": [
       "insects",
-      "are using",
-      "six legs"
+      "are walking",
+      "on six legs"
     ],
     "tiles_progressive_advanced": [
       "insects",
       "are",
-      "using",
+      "walking",
+      "on",
       "six",
       "legs"
     ],
-    "order_progressive_beginner_1": "insects,are using,six legs",
-    "order_progressive_1": "insects,are,using,six,legs",
+    "order_progressive_beginner_1": "insects,are walking,on six legs",
+    "order_progressive_1": "insects,are,walking,on,six,legs",
     "tiles_passive": [
       "insect bodies",
       "are protected",
@@ -404,18 +416,19 @@
     "question": "Describe an insect's head",
     "topic": "anatomy",
     "tiles_active": [
-      "antennae",
+      "the antennae",
       "smell",
       "and feel"
     ],
     "tiles_active_advanced": [
+      "the",
       "antennae",
       "smell",
       "and",
       "feel"
     ],
-    "order_active_beginner_1": "antennae,smell,and feel",
-    "order_active_1": "antennae,smell,and,feel",
+    "order_active_beginner_1": "the antennae,smell,and feel",
+    "order_active_1": "the,antennae,smell,and,feel",
     "tiles_progressive": [
       "butterflies",
       "are sipping",
@@ -498,19 +511,21 @@
     "order_progressive_beginner_1": "spiracles,are letting,air in",
     "order_progressive_1": "spiracles,are,letting,air,in",
     "tiles_passive": [
-      "wings",
+      "the wings",
       "are attached",
-      "to thorax"
+      "to the thorax"
     ],
     "tiles_passive_advanced": [
+      "the",
       "wings",
       "are",
       "attached",
       "to",
+      "the",
       "thorax"
     ],
-    "order_passive_beginner_1": "wings,are attached,to thorax",
-    "order_passive_1": "wings,are,attached,to,thorax",
+    "order_passive_beginner_1": "the wings,are attached,to the thorax",
+    "order_passive_1": "the,wings,are,attached,to,the,thorax",
     "tiles_subordinate": [
       "because insects have no lungs",
       "they",
@@ -539,30 +554,32 @@
     "tiles_active": [
       "insects",
       "shed",
-      "outer skeletons"
+      "their outer skeletons"
     ],
     "tiles_active_advanced": [
       "insects",
       "shed",
+      "their",
       "outer",
       "skeletons"
     ],
-    "order_active_beginner_1": "insects,shed,outer skeletons",
-    "order_active_1": "insects,shed,outer,skeletons",
+    "order_active_beginner_1": "insects,shed,their outer skeletons",
+    "order_active_1": "insects,shed,their,outer,skeletons",
     "tiles_progressive": [
       "insects",
       "are shedding",
-      "outer skeletons"
+      "their outer skeletons"
     ],
     "tiles_progressive_advanced": [
       "insects",
       "are",
       "shedding",
+      "their",
       "outer",
       "skeletons"
     ],
-    "order_progressive_beginner_1": "insects,are shedding,outer skeletons",
-    "order_progressive_1": "insects,are,shedding,outer,skeletons",
+    "order_progressive_beginner_1": "insects,are shedding,their outer skeletons",
+    "order_progressive_1": "insects,are,shedding,their,outer,skeletons",
     "tiles_passive": [
       "soft insects",
       "are caught",
@@ -579,12 +596,13 @@
     "order_passive_beginner_1": "soft insects,are caught,by predators",
     "order_passive_1": "soft,insects,are,caught,by,predators",
     "tiles_subordinate": [
-      "until new skin hardens",
+      "until the new skin hardens",
       "insects",
       "stay soft"
     ],
     "tiles_subordinate_advanced": [
       "until",
+      "the",
       "new",
       "skin",
       "hardens",
@@ -592,10 +610,10 @@
       "stay",
       "soft"
     ],
-    "order_subordinate_beginner_1": "until new skin hardens,insects,stay soft",
-    "order_subordinate_1": "until,new,skin,hardens,insects,stay,soft",
-    "order_subordinate_beginner_2": "insects,stay soft,until new skin hardens",
-    "order_subordinate_2": "insects,stay,soft,until,new,skin,hardens"
+    "order_subordinate_beginner_1": "until the new skin hardens,insects,stay soft",
+    "order_subordinate_1": "until,the,new,skin,hardens,insects,stay,soft",
+    "order_subordinate_beginner_2": "insects,stay soft,until the new skin hardens",
+    "order_subordinate_2": "insects,stay,soft,until,the,new,skin,hardens"
   },
   {
     "text_segment": "Insects sense the world in surprising ways. Butterflies and flies taste with their feet. Crickets hear with ears on their front legs. Honeybees can see ultraviolet light, which people cannot, and many flowers have ultraviolet patterns that guide bees to the nectar.",
@@ -604,30 +622,32 @@
     "tiles_active": [
       "butterflies",
       "taste",
-      "with feet"
+      "with their feet"
     ],
     "tiles_active_advanced": [
       "butterflies",
       "taste",
       "with",
+      "their",
       "feet"
     ],
-    "order_active_beginner_1": "butterflies,taste,with feet",
-    "order_active_1": "butterflies,taste,with,feet",
+    "order_active_beginner_1": "butterflies,taste,with their feet",
+    "order_active_1": "butterflies,taste,with,their,feet",
     "tiles_progressive": [
       "butterflies",
       "are tasting",
-      "with feet"
+      "with their feet"
     ],
     "tiles_progressive_advanced": [
       "butterflies",
       "are",
       "tasting",
       "with",
+      "their",
       "feet"
     ],
-    "order_progressive_beginner_1": "butterflies,are tasting,with feet",
-    "order_progressive_1": "butterflies,are,tasting,with,feet",
+    "order_progressive_beginner_1": "butterflies,are tasting,with their feet",
+    "order_progressive_1": "butterflies,are,tasting,with,their,feet",
     "tiles_passive": [
       "ultraviolet light",
       "is seen",
@@ -644,7 +664,7 @@
     "order_passive_beginner_1": "ultraviolet light,is seen,by honeybees",
     "order_passive_1": "ultraviolet,light,is,seen,by,honeybees",
     "tiles_subordinate": [
-      "because bees see ultraviolet",
+      "because bees see ultraviolet light",
       "flower patterns",
       "guide them"
     ],
@@ -653,15 +673,16 @@
       "bees",
       "see",
       "ultraviolet",
+      "light",
       "flower",
       "patterns",
       "guide",
       "them"
     ],
-    "order_subordinate_beginner_1": "because bees see ultraviolet,flower patterns,guide them",
-    "order_subordinate_1": "because,bees,see,ultraviolet,flower,patterns,guide,them",
-    "order_subordinate_beginner_2": "flower patterns,guide them,because bees see ultraviolet",
-    "order_subordinate_2": "flower,patterns,guide,them,because,bees,see,ultraviolet"
+    "order_subordinate_beginner_1": "because bees see ultraviolet light,flower patterns,guide them",
+    "order_subordinate_1": "because,bees,see,ultraviolet,light,flower,patterns,guide,them",
+    "order_subordinate_beginner_2": "flower patterns,guide them,because bees see ultraviolet light",
+    "order_subordinate_2": "flower,patterns,guide,them,because,bees,see,ultraviolet,light"
   },
   {
     "text_segment": "Many insects change completely as they grow, passing through four stages: egg, larva, pupa, and adult. Butterflies, moths, beetles, flies, bees, and ants all grow this way. A caterpillar is the larva of a butterfly or moth; a grub is the larva of a beetle; a maggot is the larva of a fly.",
@@ -772,23 +793,25 @@
     "order_passive_beginner_1": "larval bodies,are rebuilt,inside pupae",
     "order_passive_1": "larval,bodies,are,rebuilt,inside,pupae",
     "tiles_subordinate": [
-      "when change is finished",
-      "adult",
+      "when the change is finished",
+      "the adult",
       "climbs out"
     ],
     "tiles_subordinate_advanced": [
       "when",
+      "the",
       "change",
       "is",
       "finished",
+      "the",
       "adult",
       "climbs",
       "out"
     ],
-    "order_subordinate_beginner_1": "when change is finished,adult,climbs out",
-    "order_subordinate_1": "when,change,is,finished,adult,climbs,out",
-    "order_subordinate_beginner_2": "adult,climbs out,when change is finished",
-    "order_subordinate_2": "adult,climbs,out,when,change,is,finished"
+    "order_subordinate_beginner_1": "when the change is finished,the adult,climbs out",
+    "order_subordinate_1": "when,the,change,is,finished,the,adult,climbs,out",
+    "order_subordinate_beginner_2": "the adult,climbs out,when the change is finished",
+    "order_subordinate_2": "the,adult,climbs,out,when,the,change,is,finished"
   },
   {
     "text_segment": "Other insects grow in three stages: egg, nymph, and adult. A nymph looks like a small adult without wings, and it molts several times as it grows. Grasshoppers, crickets, cicadas, and dragonflies grow this way. Dragonfly nymphs live underwater.",
@@ -899,12 +922,13 @@
     "order_passive_beginner_1": "nectar,is sipped,by adult butterflies",
     "order_passive_1": "nectar,is,sipped,by,adult,butterflies",
     "tiles_subordinate": [
-      "because young and adults eat differently",
+      "because the young and adults eat differently",
       "they",
       "avoid competing"
     ],
     "tiles_subordinate_advanced": [
       "because",
+      "the",
       "young",
       "and",
       "adults",
@@ -914,10 +938,10 @@
       "avoid",
       "competing"
     ],
-    "order_subordinate_beginner_1": "because young and adults eat differently,they,avoid competing",
-    "order_subordinate_1": "because,young,and,adults,eat,differently,they,avoid,competing",
-    "order_subordinate_beginner_2": "they,avoid competing,because young and adults eat differently",
-    "order_subordinate_2": "they,avoid,competing,because,young,and,adults,eat,differently"
+    "order_subordinate_beginner_1": "because the young and adults eat differently,they,avoid competing",
+    "order_subordinate_1": "because,the,young,and,adults,eat,differently,they,avoid,competing",
+    "order_subordinate_beginner_2": "they,avoid competing,because the young and adults eat differently",
+    "order_subordinate_2": "they,avoid,competing,because,the,young,and,adults,eat,differently"
   },
   {
     "text_segment": "A painted lady or monarch caterpillar spends one to two weeks eating and growing, molting several times. Then it hangs upside down and forms a chrysalis. One to two weeks later, the adult emerges. From egg to adult takes about a month. Monarch caterpillars eat only milkweed, which makes them taste bad to birds.",
@@ -990,21 +1014,22 @@
     "tiles_active": [
       "scientists",
       "sort",
-      "insects by wings"
+      "insects by their wings"
     ],
     "tiles_active_advanced": [
       "scientists",
       "sort",
       "insects",
       "by",
+      "their",
       "wings"
     ],
-    "order_active_beginner_1": "scientists,sort,insects by wings",
-    "order_active_1": "scientists,sort,insects,by,wings",
+    "order_active_beginner_1": "scientists,sort,insects by their wings",
+    "order_active_1": "scientists,sort,insects,by,their,wings",
     "tiles_progressive": [
       "scientists",
       "are sorting",
-      "insects by wings"
+      "insects by their wings"
     ],
     "tiles_progressive_advanced": [
       "scientists",
@@ -1012,10 +1037,11 @@
       "sorting",
       "insects",
       "by",
+      "their",
       "wings"
     ],
-    "order_progressive_beginner_1": "scientists,are sorting,insects by wings",
-    "order_progressive_1": "scientists,are,sorting,insects,by,wings",
+    "order_progressive_beginner_1": "scientists,are sorting,insects by their wings",
+    "order_progressive_1": "scientists,are,sorting,insects,by,their,wings",
     "tiles_passive": [
       "insects",
       "are sorted",
@@ -1059,47 +1085,51 @@
     "tiles_active": [
       "hard covers",
       "protect",
-      "flying wings"
+      "the flying wings"
     ],
     "tiles_active_advanced": [
       "hard",
       "covers",
       "protect",
+      "the",
       "flying",
       "wings"
     ],
-    "order_active_beginner_1": "hard covers,protect,flying wings",
-    "order_active_1": "hard,covers,protect,flying,wings",
+    "order_active_beginner_1": "hard covers,protect,the flying wings",
+    "order_active_1": "hard,covers,protect,the,flying,wings",
     "tiles_progressive": [
       "hard covers",
       "are protecting",
-      "flying wings"
+      "the flying wings"
     ],
     "tiles_progressive_advanced": [
       "hard",
       "covers",
       "are",
       "protecting",
+      "the",
       "flying",
       "wings"
     ],
-    "order_progressive_beginner_1": "hard covers,are protecting,flying wings",
-    "order_progressive_1": "hard,covers,are,protecting,flying,wings",
+    "order_progressive_beginner_1": "hard covers,are protecting,the flying wings",
+    "order_progressive_1": "hard,covers,are,protecting,the,flying,wings",
     "tiles_passive": [
-      "flying wings",
+      "the flying wings",
       "are folded",
-      "under covers"
+      "under the covers"
     ],
     "tiles_passive_advanced": [
+      "the",
       "flying",
       "wings",
       "are",
       "folded",
       "under",
+      "the",
       "covers"
     ],
-    "order_passive_beginner_1": "flying wings,are folded,under covers",
-    "order_passive_1": "flying,wings,are,folded,under,covers",
+    "order_passive_beginner_1": "the flying wings,are folded,under the covers",
+    "order_passive_1": "the,flying,wings,are,folded,under,the,covers",
     "tiles_subordinate": [
       "because beetles are so numerous",
       "they",
@@ -1168,7 +1198,7 @@
     "order_passive_beginner_1": "wings,are covered,in scales",
     "order_passive_1": "wings,are,covered,in,scales",
     "tiles_subordinate": [
-      "while butterflies fold wings up",
+      "while butterflies fold their wings up",
       "moths",
       "spread them flat"
     ],
@@ -1176,6 +1206,7 @@
       "while",
       "butterflies",
       "fold",
+      "their",
       "wings",
       "up",
       "moths",
@@ -1183,42 +1214,48 @@
       "them",
       "flat"
     ],
-    "order_subordinate_beginner_1": "while butterflies fold wings up,moths,spread them flat",
-    "order_subordinate_1": "while,butterflies,fold,wings,up,moths,spread,them,flat",
-    "order_subordinate_beginner_2": "moths,spread them flat,while butterflies fold wings up",
-    "order_subordinate_2": "moths,spread,them,flat,while,butterflies,fold,wings,up"
+    "order_subordinate_beginner_1": "while butterflies fold their wings up,moths,spread them flat",
+    "order_subordinate_1": "while,butterflies,fold,their,wings,up,moths,spread,them,flat",
+    "order_subordinate_beginner_2": "moths,spread them flat,while butterflies fold their wings up",
+    "order_subordinate_2": "moths,spread,them,flat,while,butterflies,fold,their,wings,up"
   },
   {
     "text_segment": "Bees, wasps, and ants belong to one order. They have two pairs of thin, clear wings and a narrow waist, though worker ants have no wings. Many live in colonies. A stinger is a changed egg-laying tube, so only females can sting.",
     "question": "Describe bees, wasps, and ants",
     "topic": "orders",
     "tiles_active": [
-      "many",
+      "many ants and bees",
       "live",
       "in colonies"
     ],
     "tiles_active_advanced": [
       "many",
+      "ants",
+      "and",
+      "bees",
       "live",
       "in",
       "colonies"
     ],
-    "order_active_beginner_1": "many,live,in colonies",
-    "order_active_1": "many,live,in,colonies",
+    "order_active_beginner_1": "many ants and bees,live,in colonies",
+    "order_active_1": "many,ants,and,bees,live,in,colonies",
     "tiles_progressive": [
-      "many",
+      "many ants and bees",
       "are living",
       "in colonies"
     ],
     "tiles_progressive_advanced": [
       "many",
+      "ants",
+      "and",
+      "bees",
       "are",
       "living",
       "in",
       "colonies"
     ],
-    "order_progressive_beginner_1": "many,are living,in colonies",
-    "order_progressive_1": "many,are,living,in,colonies",
+    "order_progressive_beginner_1": "many ants and bees,are living,in colonies",
+    "order_progressive_1": "many,ants,and,bees,are,living,in,colonies",
     "tiles_passive": [
       "stingers",
       "are carried",
@@ -1370,7 +1407,7 @@
     "order_passive_1": "ladybugs,are,classed,as,beetles",
     "tiles_subordinate": [
       "although its name says bug",
-      "ladybug",
+      "the ladybug",
       "is a beetle"
     ],
     "tiles_subordinate_advanced": [
@@ -1379,15 +1416,16 @@
       "name",
       "says",
       "bug",
+      "the",
       "ladybug",
       "is",
       "a",
       "beetle"
     ],
-    "order_subordinate_beginner_1": "although its name says bug,ladybug,is a beetle",
-    "order_subordinate_1": "although,its,name,says,bug,ladybug,is,a,beetle",
-    "order_subordinate_beginner_2": "ladybug,is a beetle,although its name says bug",
-    "order_subordinate_2": "ladybug,is,a,beetle,although,its,name,says,bug"
+    "order_subordinate_beginner_1": "although its name says bug,the ladybug,is a beetle",
+    "order_subordinate_1": "although,its,name,says,bug,the,ladybug,is,a,beetle",
+    "order_subordinate_beginner_2": "the ladybug,is a beetle,although its name says bug",
+    "order_subordinate_2": "the,ladybug,is,a,beetle,although,its,name,says,bug"
   },
   {
     "text_segment": "Grasshoppers and crickets have big back legs for jumping. Male crickets chirp by rubbing their wings together to attract females. Crickets chirp faster when it is warm and slower when it is cool.",
@@ -1396,32 +1434,34 @@
     "tiles_active": [
       "male crickets",
       "rub",
-      "wings together"
+      "their wings together"
     ],
     "tiles_active_advanced": [
       "male",
       "crickets",
       "rub",
+      "their",
       "wings",
       "together"
     ],
-    "order_active_beginner_1": "male crickets,rub,wings together",
-    "order_active_1": "male,crickets,rub,wings,together",
+    "order_active_beginner_1": "male crickets,rub,their wings together",
+    "order_active_1": "male,crickets,rub,their,wings,together",
     "tiles_progressive": [
       "male crickets",
       "are rubbing",
-      "wings together"
+      "their wings together"
     ],
     "tiles_progressive_advanced": [
       "male",
       "crickets",
       "are",
       "rubbing",
+      "their",
       "wings",
       "together"
     ],
-    "order_progressive_beginner_1": "male crickets,are rubbing,wings together",
-    "order_progressive_1": "male,crickets,are,rubbing,wings,together",
+    "order_progressive_beginner_1": "male crickets,are rubbing,their wings together",
+    "order_progressive_1": "male,crickets,are,rubbing,their,wings,together",
     "tiles_passive": [
       "females",
       "are attracted",
@@ -1437,12 +1477,13 @@
     "order_passive_beginner_1": "females,are attracted,by chirps",
     "order_passive_1": "females,are,attracted,by,chirps",
     "tiles_subordinate": [
-      "when weather is warm",
+      "when the weather is warm",
       "crickets",
       "chirp faster"
     ],
     "tiles_subordinate_advanced": [
       "when",
+      "the",
       "weather",
       "is",
       "warm",
@@ -1450,10 +1491,10 @@
       "chirp",
       "faster"
     ],
-    "order_subordinate_beginner_1": "when weather is warm,crickets,chirp faster",
-    "order_subordinate_1": "when,weather,is,warm,crickets,chirp,faster",
-    "order_subordinate_beginner_2": "crickets,chirp faster,when weather is warm",
-    "order_subordinate_2": "crickets,chirp,faster,when,weather,is,warm"
+    "order_subordinate_beginner_1": "when the weather is warm,crickets,chirp faster",
+    "order_subordinate_1": "when,the,weather,is,warm,crickets,chirp,faster",
+    "order_subordinate_beginner_2": "crickets,chirp faster,when the weather is warm",
+    "order_subordinate_2": "crickets,chirp,faster,when,the,weather,is,warm"
   },
   {
     "text_segment": "Dragonflies are among the best fliers on Earth. They can hover, dart sideways, and even fly backward, and they catch mosquitoes and other insects in midair. Before they ever fly, dragonflies spend months or years underwater as nymphs, hunting tadpoles and small fish.",
@@ -1541,7 +1582,7 @@
     "tiles_progressive": [
       "you",
       "are watching",
-      "insects where found"
+      "insects where you found them"
     ],
     "tiles_progressive_advanced": [
       "you",
@@ -1549,10 +1590,12 @@
       "watching",
       "insects",
       "where",
-      "found"
+      "you",
+      "found",
+      "them"
     ],
-    "order_progressive_beginner_1": "you,are watching,insects where found",
-    "order_progressive_1": "you,are,watching,insects,where,found",
+    "order_progressive_beginner_1": "you,are watching,insects where you found them",
+    "order_progressive_1": "you,are,watching,insects,where,you,found,them",
     "tiles_passive": [
       "protected species",
       "are never collected"
@@ -1567,23 +1610,24 @@
     "order_passive_beginner_1": "protected species,are never collected",
     "order_passive_1": "protected,species,are,never,collected",
     "tiles_subordinate": [
-      "after picking one up",
+      "after picking up an insect",
       "you",
       "return it"
     ],
     "tiles_subordinate_advanced": [
       "after",
       "picking",
-      "one",
       "up",
+      "an",
+      "insect",
       "you",
       "return",
       "it"
     ],
-    "order_subordinate_beginner_1": "after picking one up,you,return it",
-    "order_subordinate_1": "after,picking,one,up,you,return,it",
-    "order_subordinate_beginner_2": "you,return it,after picking one up",
-    "order_subordinate_2": "you,return,it,after,picking,one,up"
+    "order_subordinate_beginner_1": "after picking up an insect,you,return it",
+    "order_subordinate_1": "after,picking,up,an,insect,you,return,it",
+    "order_subordinate_beginner_2": "you,return it,after picking up an insect",
+    "order_subordinate_2": "you,return,it,after,picking,up,an,insect"
   },
   {
     "text_segment": "Social insects live together in colonies and divide the work. Usually one queen lays the eggs while workers find food, build, and raise the young. Most insects, though, live alone. Even most kinds of bees are solitary: each female builds her own small nest.",
@@ -1615,19 +1659,21 @@
     "order_progressive_beginner_1": "workers,are finding,food",
     "order_progressive_1": "workers,are,finding,food",
     "tiles_passive": [
-      "eggs",
+      "the eggs",
       "are laid",
-      "by queen"
+      "by the queen"
     ],
     "tiles_passive_advanced": [
+      "the",
       "eggs",
       "are",
       "laid",
       "by",
+      "the",
       "queen"
     ],
-    "order_passive_beginner_1": "eggs,are laid,by queen",
-    "order_passive_1": "eggs,are,laid,by,queen",
+    "order_passive_beginner_1": "the eggs,are laid,by the queen",
+    "order_passive_1": "the,eggs,are,laid,by,the,queen",
     "tiles_subordinate": [
       "although many insects form colonies",
       "most",
@@ -1745,11 +1791,12 @@
     "order_progressive_beginner_1": "young workers,are feeding,larvae",
     "order_progressive_1": "young,workers,are,feeding,larvae",
     "tiles_passive": [
-      "entrance",
+      "the entrance",
       "is guarded",
       "by older workers"
     ],
     "tiles_passive_advanced": [
+      "the",
       "entrance",
       "is",
       "guarded",
@@ -1757,8 +1804,8 @@
       "older",
       "workers"
     ],
-    "order_passive_beginner_1": "entrance,is guarded,by older workers",
-    "order_passive_1": "entrance,is,guarded,by,older,workers",
+    "order_passive_beginner_1": "the entrance,is guarded,by older workers",
+    "order_passive_1": "the,entrance,is,guarded,by,older,workers",
     "tiles_subordinate": [
       "as workers age",
       "their jobs",
@@ -1784,49 +1831,59 @@
     "tiles_active": [
       "dancers",
       "show",
-      "flower direction"
+      "the direction of the flowers"
     ],
     "tiles_active_advanced": [
       "dancers",
       "show",
-      "flower",
-      "direction"
+      "the",
+      "direction",
+      "of",
+      "the",
+      "flowers"
     ],
-    "order_active_beginner_1": "dancers,show,flower direction",
-    "order_active_1": "dancers,show,flower,direction",
+    "order_active_beginner_1": "dancers,show,the direction of the flowers",
+    "order_active_1": "dancers,show,the,direction,of,the,flowers",
     "tiles_progressive": [
       "dancers",
       "are showing",
-      "flower direction"
+      "the direction of the flowers"
     ],
     "tiles_progressive_advanced": [
       "dancers",
       "are",
       "showing",
-      "flower",
-      "direction"
+      "the",
+      "direction",
+      "of",
+      "the",
+      "flowers"
     ],
-    "order_progressive_beginner_1": "dancers,are showing,flower direction",
-    "order_progressive_1": "dancers,are,showing,flower,direction",
+    "order_progressive_beginner_1": "dancers,are showing,the direction of the flowers",
+    "order_progressive_1": "dancers,are,showing,the,direction,of,the,flowers",
     "tiles_passive": [
-      "distance",
+      "the distance",
       "is shown",
-      "by waggle length"
+      "by the length of the waggle"
     ],
     "tiles_passive_advanced": [
+      "the",
       "distance",
       "is",
       "shown",
       "by",
-      "waggle",
-      "length"
+      "the",
+      "length",
+      "of",
+      "the",
+      "waggle"
     ],
-    "order_passive_beginner_1": "distance,is shown,by waggle length",
-    "order_passive_1": "distance,is,shown,by,waggle,length",
+    "order_passive_beginner_1": "the distance,is shown,by the length of the waggle",
+    "order_passive_1": "the,distance,is,shown,by,the,length,of,the,waggle",
     "tiles_subordinate": [
       "when bees find good flowers",
       "they",
-      "dance on comb"
+      "dance on the comb"
     ],
     "tiles_subordinate_advanced": [
       "when",
@@ -1837,12 +1894,13 @@
       "they",
       "dance",
       "on",
+      "the",
       "comb"
     ],
-    "order_subordinate_beginner_1": "when bees find good flowers,they,dance on comb",
-    "order_subordinate_1": "when,bees,find,good,flowers,they,dance,on,comb",
-    "order_subordinate_beginner_2": "they,dance on comb,when bees find good flowers",
-    "order_subordinate_2": "they,dance,on,comb,when,bees,find,good,flowers"
+    "order_subordinate_beginner_1": "when bees find good flowers,they,dance on the comb",
+    "order_subordinate_1": "when,bees,find,good,flowers,they,dance,on,the,comb",
+    "order_subordinate_beginner_2": "they,dance on the comb,when bees find good flowers",
+    "order_subordinate_2": "they,dance,on,the,comb,when,bees,find,good,flowers"
   },
   {
     "text_segment": "Bees make honey from flower nectar, drying it until it is thick and sealing it in wax cells. Workers make the wax from glands on their bodies. The six-sided cells hold the most honey for the least wax. New queens are raised in large, peanut-shaped cells and fed a rich food called royal jelly.",
@@ -1893,12 +1951,13 @@
     "order_passive_beginner_1": "honey,is sealed,in wax cells",
     "order_passive_1": "honey,is,sealed,in,wax,cells",
     "tiles_subordinate": [
-      "because cells are six-sided",
+      "because the cells are six-sided",
       "they",
       "save wax"
     ],
     "tiles_subordinate_advanced": [
       "because",
+      "the",
       "cells",
       "are",
       "six-sided",
@@ -1906,10 +1965,10 @@
       "save",
       "wax"
     ],
-    "order_subordinate_beginner_1": "because cells are six-sided,they,save wax",
-    "order_subordinate_1": "because,cells,are,six-sided,they,save,wax",
-    "order_subordinate_beginner_2": "they,save wax,because cells are six-sided",
-    "order_subordinate_2": "they,save,wax,because,cells,are,six-sided"
+    "order_subordinate_beginner_1": "because the cells are six-sided,they,save wax",
+    "order_subordinate_1": "because,the,cells,are,six-sided,they,save,wax",
+    "order_subordinate_beginner_2": "they,save wax,because the cells are six-sided",
+    "order_subordinate_2": "they,save,wax,because,the,cells,are,six-sided"
   },
   {
     "text_segment": "Beekeepers wear veils and gloves and puff cool smoke at the hive entrance, which calms the bees. Frames lift out like pages in a book. Sealed cells in the upper part of each frame hold honey, and the capped cells below hold growing bees. A good beekeeper can estimate the honey by how many frames are full and capped.",
@@ -1932,17 +1991,18 @@
     "tiles_progressive": [
       "beekeepers",
       "are lifting",
-      "frames out"
+      "the frames out"
     ],
     "tiles_progressive_advanced": [
       "beekeepers",
       "are",
       "lifting",
+      "the",
       "frames",
       "out"
     ],
-    "order_progressive_beginner_1": "beekeepers,are lifting,frames out",
-    "order_progressive_1": "beekeepers,are,lifting,frames,out",
+    "order_progressive_beginner_1": "beekeepers,are lifting,the frames out",
+    "order_progressive_1": "beekeepers,are,lifting,the,frames,out",
     "tiles_passive": [
       "honey",
       "is stored",
@@ -1959,23 +2019,25 @@
     "order_passive_beginner_1": "honey,is stored,in sealed cells",
     "order_passive_1": "honey,is,stored,in,sealed,cells",
     "tiles_subordinate": [
-      "when frames are full",
+      "when the frames are full",
       "beekeepers",
-      "estimate honey"
+      "estimate the honey"
     ],
     "tiles_subordinate_advanced": [
       "when",
+      "the",
       "frames",
       "are",
       "full",
       "beekeepers",
       "estimate",
+      "the",
       "honey"
     ],
-    "order_subordinate_beginner_1": "when frames are full,beekeepers,estimate honey",
-    "order_subordinate_1": "when,frames,are,full,beekeepers,estimate,honey",
-    "order_subordinate_beginner_2": "beekeepers,estimate honey,when frames are full",
-    "order_subordinate_2": "beekeepers,estimate,honey,when,frames,are,full"
+    "order_subordinate_beginner_1": "when the frames are full,beekeepers,estimate the honey",
+    "order_subordinate_1": "when,the,frames,are,full,beekeepers,estimate,the,honey",
+    "order_subordinate_beginner_2": "beekeepers,estimate the honey,when the frames are full",
+    "order_subordinate_2": "beekeepers,estimate,the,honey,when,the,frames,are,full"
   },
   {
     "text_segment": "As bees, butterflies, moths, flies, and beetles visit flowers, they carry pollen from one flower to another, and the flowers can then make seeds and fruit. About one of every three bites of food people eat depends on pollinators.",
@@ -2090,7 +2152,7 @@
     "tiles_subordinate": [
       "because recyclers work",
       "nutrients",
-      "return to soil"
+      "return to the soil"
     ],
     "tiles_subordinate_advanced": [
       "because",
@@ -2099,12 +2161,13 @@
       "nutrients",
       "return",
       "to",
+      "the",
       "soil"
     ],
-    "order_subordinate_beginner_1": "because recyclers work,nutrients,return to soil",
-    "order_subordinate_1": "because,recyclers,work,nutrients,return,to,soil",
-    "order_subordinate_beginner_2": "nutrients,return to soil,because recyclers work",
-    "order_subordinate_2": "nutrients,return,to,soil,because,recyclers,work"
+    "order_subordinate_beginner_1": "because recyclers work,nutrients,return to the soil",
+    "order_subordinate_1": "because,recyclers,work,nutrients,return,to,the,soil",
+    "order_subordinate_beginner_2": "nutrients,return to the soil,because recyclers work",
+    "order_subordinate_2": "nutrients,return,to,the,soil,because,recyclers,work"
   },
   {
     "text_segment": "Insects feed much of the animal world. Most songbirds feed their chicks insects. Trout rise to catch mayflies. Bats eat moths by the thousands, and frogs, lizards, and spiders eat insects every day. Without insects, many of these animals would starve.",
@@ -2281,7 +2344,7 @@
     "tiles_subordinate": [
       "because these insects need clean water",
       "finding them",
-      "means health"
+      "means a healthy stream"
     ],
     "tiles_subordinate_advanced": [
       "because",
@@ -2293,12 +2356,14 @@
       "finding",
       "them",
       "means",
-      "health"
+      "a",
+      "healthy",
+      "stream"
     ],
-    "order_subordinate_beginner_1": "because these insects need clean water,finding them,means health",
-    "order_subordinate_1": "because,these,insects,need,clean,water,finding,them,means,health",
-    "order_subordinate_beginner_2": "finding them,means health,because these insects need clean water",
-    "order_subordinate_2": "finding,them,means,health,because,these,insects,need,clean,water"
+    "order_subordinate_beginner_1": "because these insects need clean water,finding them,means a healthy stream",
+    "order_subordinate_1": "because,these,insects,need,clean,water,finding,them,means,a,healthy,stream",
+    "order_subordinate_beginner_2": "finding them,means a healthy stream,because these insects need clean water",
+    "order_subordinate_2": "finding,them,means,a,healthy,stream,because,these,insects,need,clean,water"
   },
   {
     "text_segment": "Each kind of firefly flashes its own pattern. A male flashes as he flies, and a female of his kind answers from the grass. But the females of one group of fireflies copy the answer of a different kind. When a male of that kind flies down, she eats him.",
@@ -2437,30 +2502,34 @@
     "tiles_active": [
       "termites",
       "eat",
-      "house wood"
+      "the wood in houses"
     ],
     "tiles_active_advanced": [
       "termites",
       "eat",
-      "house",
-      "wood"
+      "the",
+      "wood",
+      "in",
+      "houses"
     ],
-    "order_active_beginner_1": "termites,eat,house wood",
-    "order_active_1": "termites,eat,house,wood",
+    "order_active_beginner_1": "termites,eat,the wood in houses",
+    "order_active_1": "termites,eat,the,wood,in,houses",
     "tiles_progressive": [
       "termites",
       "are eating",
-      "house wood"
+      "the wood in houses"
     ],
     "tiles_progressive_advanced": [
       "termites",
       "are",
       "eating",
-      "house",
-      "wood"
+      "the",
+      "wood",
+      "in",
+      "houses"
     ],
-    "order_progressive_beginner_1": "termites,are eating,house wood",
-    "order_progressive_1": "termites,are,eating,house,wood",
+    "order_progressive_beginner_1": "termites,are eating,the wood in houses",
+    "order_progressive_1": "termites,are,eating,the,wood,in,houses",
     "tiles_passive": [
       "many crops",
       "are pollinated",
@@ -2546,7 +2615,7 @@
     "tiles_subordinate": [
       "when standing water is emptied",
       "mosquitoes",
-      "decrease"
+      "become fewer"
     ],
     "tiles_subordinate_advanced": [
       "when",
@@ -2555,12 +2624,13 @@
       "is",
       "emptied",
       "mosquitoes",
-      "decrease"
+      "become",
+      "fewer"
     ],
-    "order_subordinate_beginner_1": "when standing water is emptied,mosquitoes,decrease",
-    "order_subordinate_1": "when,standing,water,is,emptied,mosquitoes,decrease",
-    "order_subordinate_beginner_2": "mosquitoes,decrease,when standing water is emptied",
-    "order_subordinate_2": "mosquitoes,decrease,when,standing,water,is,emptied"
+    "order_subordinate_beginner_1": "when standing water is emptied,mosquitoes,become fewer",
+    "order_subordinate_1": "when,standing,water,is,emptied,mosquitoes,become,fewer",
+    "order_subordinate_beginner_2": "mosquitoes,become fewer,when standing water is emptied",
+    "order_subordinate_2": "mosquitoes,become,fewer,when,standing,water,is,emptied"
   },
   {
     "text_segment": "Insecticides kill pests, but they can kill helpful insects too, including bees and the insects that eat pests. Pests can also become resistant, so the same spray works less well each year. And chemicals can wash from fields into streams.",
@@ -2904,17 +2974,18 @@
     "tiles_progressive": [
       "milkweed",
       "is disappearing",
-      "from land"
+      "from the land"
     ],
     "tiles_progressive_advanced": [
       "milkweed",
       "is",
       "disappearing",
       "from",
+      "the",
       "land"
     ],
-    "order_progressive_beginner_1": "milkweed,is disappearing,from land",
-    "order_progressive_1": "milkweed,is,disappearing,from,land",
+    "order_progressive_beginner_1": "milkweed,is disappearing,from the land",
+    "order_progressive_1": "milkweed,is,disappearing,from,the,land",
     "tiles_passive": [
       "monarchs",
       "are harmed",
@@ -2995,26 +3066,26 @@
     "order_passive_beginner_1": "the bumblebee,was listed,as endangered",
     "order_passive_1": "the,bumblebee,was,listed,as,endangered",
     "tiles_subordinate": [
-      "since it vanished from most places",
-      "the bumblebee",
+      "since the bumblebee vanished from most places",
+      "it",
       "is endangered"
     ],
     "tiles_subordinate_advanced": [
       "since",
-      "it",
+      "the",
+      "bumblebee",
       "vanished",
       "from",
       "most",
       "places",
-      "the",
-      "bumblebee",
+      "it",
       "is",
       "endangered"
     ],
-    "order_subordinate_beginner_1": "since it vanished from most places,the bumblebee,is endangered",
-    "order_subordinate_1": "since,it,vanished,from,most,places,the,bumblebee,is,endangered",
-    "order_subordinate_beginner_2": "the bumblebee,is endangered,since it vanished from most places",
-    "order_subordinate_2": "the,bumblebee,is,endangered,since,it,vanished,from,most,places"
+    "order_subordinate_beginner_1": "since the bumblebee vanished from most places,it,is endangered",
+    "order_subordinate_1": "since,the,bumblebee,vanished,from,most,places,it,is,endangered",
+    "order_subordinate_beginner_2": "it,is endangered,since the bumblebee vanished from most places",
+    "order_subordinate_2": "it,is,endangered,since,the,bumblebee,vanished,from,most,places"
   },
   {
     "text_segment": "Anyone with a yard, a balcony, or a school garden can help. Plant native flowers that bloom from spring through fall. Leave some bare ground and old plant stems, because most native bees nest in the ground or in stems. Avoid pesticides. And join a community science project to count bees or butterflies.",
@@ -3023,21 +3094,22 @@
     "tiles_active": [
       "native bees",
       "nest",
-      "in ground"
+      "in the ground"
     ],
     "tiles_active_advanced": [
       "native",
       "bees",
       "nest",
       "in",
+      "the",
       "ground"
     ],
-    "order_active_beginner_1": "native bees,nest,in ground",
-    "order_active_1": "native,bees,nest,in,ground",
+    "order_active_beginner_1": "native bees,nest,in the ground",
+    "order_active_1": "native,bees,nest,in,the,ground",
     "tiles_progressive": [
       "native bees",
       "are nesting",
-      "in ground"
+      "in the ground"
     ],
     "tiles_progressive_advanced": [
       "native",
@@ -3045,10 +3117,11 @@
       "are",
       "nesting",
       "in",
+      "the",
       "ground"
     ],
-    "order_progressive_beginner_1": "native bees,are nesting,in ground",
-    "order_progressive_1": "native,bees,are,nesting,in,ground",
+    "order_progressive_beginner_1": "native bees,are nesting,in the ground",
+    "order_progressive_1": "native,bees,are,nesting,in,the,ground",
     "tiles_passive": [
       "native flowers",
       "are planted",
@@ -3268,7 +3341,7 @@
     "order_passive_beginner_1": "their path,is guided,by the Milky Way",
     "order_passive_1": "their,path,is,guided,by,the,Milky,Way",
     "tiles_subordinate": [
-      "because beetles steer by Milky Way",
+      "because beetles steer by the Milky Way",
       "they",
       "roll straight at night"
     ],
@@ -3277,6 +3350,7 @@
       "beetles",
       "steer",
       "by",
+      "the",
       "Milky",
       "Way",
       "they",
@@ -3285,9 +3359,9 @@
       "at",
       "night"
     ],
-    "order_subordinate_beginner_1": "because beetles steer by Milky Way,they,roll straight at night",
-    "order_subordinate_1": "because,beetles,steer,by,Milky,Way,they,roll,straight,at,night",
-    "order_subordinate_beginner_2": "they,roll straight at night,because beetles steer by Milky Way",
-    "order_subordinate_2": "they,roll,straight,at,night,because,beetles,steer,by,Milky,Way"
+    "order_subordinate_beginner_1": "because beetles steer by the Milky Way,they,roll straight at night",
+    "order_subordinate_1": "because,beetles,steer,by,the,Milky,Way,they,roll,straight,at,night",
+    "order_subordinate_beginner_2": "they,roll straight at night,because beetles steer by the Milky Way",
+    "order_subordinate_2": "they,roll,straight,at,night,because,beetles,steer,by,the,Milky,Way"
   }
 ]

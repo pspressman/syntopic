@@ -74,21 +74,22 @@
     "tiles_active": [
       "many amphibians",
       "breathe",
-      "through skin"
+      "through their skin"
     ],
     "tiles_active_advanced": [
       "many",
       "amphibians",
       "breathe",
       "through",
+      "their",
       "skin"
     ],
-    "order_active_beginner_1": "many amphibians,breathe,through skin",
-    "order_active_1": "many,amphibians,breathe,through,skin",
+    "order_active_beginner_1": "many amphibians,breathe,through their skin",
+    "order_active_1": "many,amphibians,breathe,through,their,skin",
     "tiles_progressive": [
       "many amphibians",
       "are breathing",
-      "through skin"
+      "through their skin"
     ],
     "tiles_progressive_advanced": [
       "many",
@@ -96,10 +97,11 @@
       "are",
       "breathing",
       "through",
+      "their",
       "skin"
     ],
-    "order_progressive_beginner_1": "many amphibians,are breathing,through skin",
-    "order_progressive_1": "many,amphibians,are,breathing,through,skin",
+    "order_progressive_beginner_1": "many amphibians,are breathing,through their skin",
+    "order_progressive_1": "many,amphibians,are,breathing,through,their,skin",
     "tiles_passive": [
       "amphibian eggs",
       "are laid",
@@ -210,44 +212,47 @@
     "tiles_active": [
       "lizards",
       "bask",
-      "in sun"
+      "in the sun"
     ],
     "tiles_active_advanced": [
       "lizards",
       "bask",
       "in",
+      "the",
       "sun"
     ],
-    "order_active_beginner_1": "lizards,bask,in sun",
-    "order_active_1": "lizards,bask,in,sun",
+    "order_active_beginner_1": "lizards,bask,in the sun",
+    "order_active_1": "lizards,bask,in,the,sun",
     "tiles_progressive": [
       "lizards",
       "are basking",
-      "in sun"
+      "in the sun"
     ],
     "tiles_progressive_advanced": [
       "lizards",
       "are",
       "basking",
       "in",
+      "the",
       "sun"
     ],
-    "order_progressive_beginner_1": "lizards,are basking,in sun",
-    "order_progressive_1": "lizards,are,basking,in,sun",
+    "order_progressive_beginner_1": "lizards,are basking,in the sun",
+    "order_progressive_1": "lizards,are,basking,in,the,sun",
     "tiles_passive": [
       "lizards",
       "are warmed",
-      "by sun"
+      "by the sun"
     ],
     "tiles_passive_advanced": [
       "lizards",
       "are",
       "warmed",
       "by",
+      "the",
       "sun"
     ],
-    "order_passive_beginner_1": "lizards,are warmed,by sun",
-    "order_passive_1": "lizards,are,warmed,by,sun",
+    "order_passive_beginner_1": "lizards,are warmed,by the sun",
+    "order_passive_1": "lizards,are,warmed,by,the,sun",
     "tiles_subordinate": [
       "when mornings are cold",
       "lizards",
@@ -272,56 +277,62 @@
     "question": "Explain where reptiles and amphibians live",
     "topic": "where_they_live",
     "tiles_active": [
-      "Southeast",
+      "the Southeast",
       "has",
-      "most species"
+      "the most species"
     ],
     "tiles_active_advanced": [
+      "the",
       "Southeast",
       "has",
+      "the",
       "most",
       "species"
     ],
-    "order_active_beginner_1": "Southeast,has,most species",
-    "order_active_1": "Southeast,has,most,species",
+    "order_active_beginner_1": "the Southeast,has,the most species",
+    "order_active_1": "the,Southeast,has,the,most,species",
     "tiles_progressive": [
-      "Southwest deserts",
-      "are holding",
-      "many lizards"
+      "many lizards",
+      "are living",
+      "in the Southwest deserts"
     ],
     "tiles_progressive_advanced": [
-      "Southwest",
-      "deserts",
-      "are",
-      "holding",
       "many",
-      "lizards"
+      "lizards",
+      "are",
+      "living",
+      "in",
+      "the",
+      "Southwest",
+      "deserts"
     ],
-    "order_progressive_beginner_1": "Southwest deserts,are holding,many lizards",
-    "order_progressive_1": "Southwest,deserts,are,holding,many,lizards",
+    "order_progressive_beginner_1": "many lizards,are living,in the Southwest deserts",
+    "order_progressive_1": "many,lizards,are,living,in,the,Southwest,deserts",
     "tiles_passive": [
       "salamanders",
       "are found",
-      "in Appalachian mountains"
+      "in the Appalachian Mountains"
     ],
     "tiles_passive_advanced": [
       "salamanders",
       "are",
       "found",
       "in",
+      "the",
       "Appalachian",
-      "mountains"
+      "Mountains"
     ],
-    "order_passive_beginner_1": "salamanders,are found,in Appalachian mountains",
-    "order_passive_1": "salamanders,are,found,in,Appalachian,mountains",
+    "order_passive_beginner_1": "salamanders,are found,in the Appalachian Mountains",
+    "order_passive_1": "salamanders,are,found,in,the,Appalachian,Mountains",
     "tiles_subordinate": [
-      "although they live in every state",
+      "although these animals live in every state",
       "species",
       "are spread unevenly"
     ],
     "tiles_subordinate_advanced": [
       "although",
-      "they",
+      "these",
+      "animals",
       "live",
       "in",
       "every",
@@ -331,10 +342,10 @@
       "spread",
       "unevenly"
     ],
-    "order_subordinate_beginner_1": "although they live in every state,species,are spread unevenly",
-    "order_subordinate_1": "although,they,live,in,every,state,species,are,spread,unevenly",
-    "order_subordinate_beginner_2": "species,are spread unevenly,although they live in every state",
-    "order_subordinate_2": "species,are,spread,unevenly,although,they,live,in,every,state"
+    "order_subordinate_beginner_1": "although these animals live in every state,species,are spread unevenly",
+    "order_subordinate_1": "although,these,animals,live,in,every,state,species,are,spread,unevenly",
+    "order_subordinate_beginner_2": "species,are spread unevenly,although these animals live in every state",
+    "order_subordinate_2": "species,are,spread,unevenly,although,these,animals,live,in,every,state"
   },
   {
     "text_segment": "To identify a reptile or amphibian, notice its size and shape, its colors and pattern, and where you found it. A stripe down the back, a pattern of blotches, or the color of the belly can tell two similar species apart. Habitat helps too, since many species live only in certain places.",
@@ -385,8 +396,8 @@
     "order_passive_1": "similar,species,are,told,apart,by,patterns",
     "tiles_subordinate": [
       "because many species need certain places",
-      "habitat",
-      "helps identification"
+      "the habitat",
+      "helps with identification"
     ],
     "tiles_subordinate_advanced": [
       "because",
@@ -395,14 +406,16 @@
       "need",
       "certain",
       "places",
+      "the",
       "habitat",
       "helps",
+      "with",
       "identification"
     ],
-    "order_subordinate_beginner_1": "because many species need certain places,habitat,helps identification",
-    "order_subordinate_1": "because,many,species,need,certain,places,habitat,helps,identification",
-    "order_subordinate_beginner_2": "habitat,helps identification,because many species need certain places",
-    "order_subordinate_2": "habitat,helps,identification,because,many,species,need,certain,places"
+    "order_subordinate_beginner_1": "because many species need certain places,the habitat,helps with identification",
+    "order_subordinate_1": "because,many,species,need,certain,places,the,habitat,helps,with,identification",
+    "order_subordinate_beginner_2": "the habitat,helps with identification,because many species need certain places",
+    "order_subordinate_2": "the,habitat,helps,with,identification,because,many,species,need,certain,places"
   },
   {
     "text_segment": "Each species has its own habits. Box turtles wander through woods and fields. Painted turtles bask on logs in ponds. Garter snakes hunt in grass near water. Many salamanders spend the day hidden under logs and rocks and come out on damp nights to hunt.",
@@ -618,39 +631,42 @@
     "tiles_active": [
       "clear scales",
       "cover",
-      "snake eyes"
+      "a snake's eyes"
     ],
     "tiles_active_advanced": [
       "clear",
       "scales",
       "cover",
-      "snake",
+      "a",
+      "snake's",
       "eyes"
     ],
-    "order_active_beginner_1": "clear scales,cover,snake eyes",
-    "order_active_1": "clear,scales,cover,snake,eyes",
+    "order_active_beginner_1": "clear scales,cover,a snake's eyes",
+    "order_active_1": "clear,scales,cover,a,snake's,eyes",
     "tiles_progressive": [
       "clear scales",
       "are covering",
-      "snake eyes"
+      "a snake's eyes"
     ],
     "tiles_progressive_advanced": [
       "clear",
       "scales",
       "are",
       "covering",
-      "snake",
+      "a",
+      "snake's",
       "eyes"
     ],
-    "order_progressive_beginner_1": "clear scales,are covering,snake eyes",
-    "order_progressive_1": "clear,scales,are,covering,snake,eyes",
+    "order_progressive_beginner_1": "clear scales,are covering,a snake's eyes",
+    "order_progressive_1": "clear,scales,are,covering,a,snake's,eyes",
     "tiles_passive": [
-      "snake eyes",
+      "a snake's eyes",
       "are protected",
       "by clear scales"
     ],
     "tiles_passive_advanced": [
-      "snake",
+      "a",
+      "snake's",
       "eyes",
       "are",
       "protected",
@@ -658,8 +674,8 @@
       "clear",
       "scales"
     ],
-    "order_passive_beginner_1": "snake eyes,are protected,by clear scales",
-    "order_passive_1": "snake,eyes,are,protected,by,clear,scales",
+    "order_passive_beginner_1": "a snake's eyes,are protected,by clear scales",
+    "order_passive_1": "a,snake's,eyes,are,protected,by,clear,scales",
     "tiles_subordinate": [
       "because snakes have no eyelids",
       "they",
@@ -767,17 +783,18 @@
     "tiles_progressive": [
       "salamanders",
       "are keeping",
-      "moist skin"
+      "their skin moist"
     ],
     "tiles_progressive_advanced": [
       "salamanders",
       "are",
       "keeping",
-      "moist",
-      "skin"
+      "their",
+      "skin",
+      "moist"
     ],
-    "order_progressive_beginner_1": "salamanders,are keeping,moist skin",
-    "order_progressive_1": "salamanders,are,keeping,moist,skin",
+    "order_progressive_beginner_1": "salamanders,are keeping,their skin moist",
+    "order_progressive_1": "salamanders,are,keeping,their,skin,moist",
     "tiles_passive": [
       "claws",
       "are found",
@@ -1060,7 +1077,7 @@
     "tiles_subordinate": [
       "when frogs swallow",
       "their eyes",
-      "push food down"
+      "push the food down"
     ],
     "tiles_subordinate_advanced": [
       "when",
@@ -1069,13 +1086,14 @@
       "their",
       "eyes",
       "push",
+      "the",
       "food",
       "down"
     ],
-    "order_subordinate_beginner_1": "when frogs swallow,their eyes,push food down",
-    "order_subordinate_1": "when,frogs,swallow,their,eyes,push,food,down",
-    "order_subordinate_beginner_2": "their eyes,push food down,when frogs swallow",
-    "order_subordinate_2": "their,eyes,push,food,down,when,frogs,swallow"
+    "order_subordinate_beginner_1": "when frogs swallow,their eyes,push the food down",
+    "order_subordinate_1": "when,frogs,swallow,their,eyes,push,the,food,down",
+    "order_subordinate_beginner_2": "their eyes,push the food down,when frogs swallow",
+    "order_subordinate_2": "their,eyes,push,the,food,down,when,frogs,swallow"
   },
   {
     "text_segment": "Snakes swallow their food whole, usually headfirst. The two halves of a snake's lower jaw are joined by stretchy tissue, and its skull bones can spread apart, so it can swallow prey wider than its own head. A big meal can last a snake for weeks.",
@@ -1122,12 +1140,13 @@
     "order_passive_beginner_1": "prey,is swallowed,headfirst",
     "order_passive_1": "prey,is,swallowed,headfirst",
     "tiles_subordinate": [
-      "because jaws are joined by stretchy tissue",
+      "because the jaws are joined by stretchy tissue",
       "snakes",
       "swallow wide prey"
     ],
     "tiles_subordinate_advanced": [
       "because",
+      "the",
       "jaws",
       "are",
       "joined",
@@ -1139,10 +1158,10 @@
       "wide",
       "prey"
     ],
-    "order_subordinate_beginner_1": "because jaws are joined by stretchy tissue,snakes,swallow wide prey",
-    "order_subordinate_1": "because,jaws,are,joined,by,stretchy,tissue,snakes,swallow,wide,prey",
-    "order_subordinate_beginner_2": "snakes,swallow wide prey,because jaws are joined by stretchy tissue",
-    "order_subordinate_2": "snakes,swallow,wide,prey,because,jaws,are,joined,by,stretchy,tissue"
+    "order_subordinate_beginner_1": "because the jaws are joined by stretchy tissue,snakes,swallow wide prey",
+    "order_subordinate_1": "because,the,jaws,are,joined,by,stretchy,tissue,snakes,swallow,wide,prey",
+    "order_subordinate_beginner_2": "snakes,swallow wide prey,because the jaws are joined by stretchy tissue",
+    "order_subordinate_2": "snakes,swallow,wide,prey,because,the,jaws,are,joined,by,stretchy,tissue"
   },
   {
     "text_segment": "Turtles have no teeth. Instead they have hard, sharp-edged beaks. Many turtles eat both plants and animals: box turtles eat berries, mushrooms, worms, and slugs. Snapping turtles grab fish and frogs, and they also eat water plants and dead animals.",
@@ -1324,7 +1343,7 @@
     "order_passive_beginner_1": "chytrid,is spread,by people",
     "order_passive_1": "chytrid,is,spread,by,people",
     "tiles_subordinate": [
-      "because chytrid infects skin",
+      "because chytrid infects the skin",
       "frogs",
       "struggle to breathe"
     ],
@@ -1332,16 +1351,17 @@
       "because",
       "chytrid",
       "infects",
+      "the",
       "skin",
       "frogs",
       "struggle",
       "to",
       "breathe"
     ],
-    "order_subordinate_beginner_1": "because chytrid infects skin,frogs,struggle to breathe",
-    "order_subordinate_1": "because,chytrid,infects,skin,frogs,struggle,to,breathe",
-    "order_subordinate_beginner_2": "frogs,struggle to breathe,because chytrid infects skin",
-    "order_subordinate_2": "frogs,struggle,to,breathe,because,chytrid,infects,skin"
+    "order_subordinate_beginner_1": "because chytrid infects the skin,frogs,struggle to breathe",
+    "order_subordinate_1": "because,chytrid,infects,the,skin,frogs,struggle,to,breathe",
+    "order_subordinate_beginner_2": "frogs,struggle to breathe,because chytrid infects the skin",
+    "order_subordinate_2": "frogs,struggle,to,breathe,because,chytrid,infects,the,skin"
   },
   {
     "text_segment": "Some species are protected by law because so few are left. The Endangered Species Act of 1973 protects species in danger across the country, and states protect others. All the sea turtles that nest on United States beaches are protected, and so are the desert tortoise and the eastern indigo snake. Collecting a protected species is against the law.",
@@ -1416,32 +1436,34 @@
     "tiles_active": [
       "hatchlings",
       "head",
-      "toward brightest horizon"
+      "toward the brightest horizon"
     ],
     "tiles_active_advanced": [
       "hatchlings",
       "head",
       "toward",
+      "the",
       "brightest",
       "horizon"
     ],
-    "order_active_beginner_1": "hatchlings,head,toward brightest horizon",
-    "order_active_1": "hatchlings,head,toward,brightest,horizon",
+    "order_active_beginner_1": "hatchlings,head,toward the brightest horizon",
+    "order_active_1": "hatchlings,head,toward,the,brightest,horizon",
     "tiles_progressive": [
       "hatchlings",
       "are heading",
-      "toward brightest horizon"
+      "toward the brightest horizon"
     ],
     "tiles_progressive_advanced": [
       "hatchlings",
       "are",
       "heading",
       "toward",
+      "the",
       "brightest",
       "horizon"
     ],
-    "order_progressive_beginner_1": "hatchlings,are heading,toward brightest horizon",
-    "order_progressive_1": "hatchlings,are,heading,toward,brightest,horizon",
+    "order_progressive_beginner_1": "hatchlings,are heading,toward the brightest horizon",
+    "order_progressive_1": "hatchlings,are,heading,toward,the,brightest,horizon",
     "tiles_passive": [
       "hatchlings",
       "are confused",
@@ -1593,22 +1615,24 @@
     "order_passive_beginner_1": "tails,are absorbed,as frogs grow",
     "order_passive_1": "tails,are,absorbed,as,frogs,grow",
     "tiles_subordinate": [
-      "as lungs develop",
-      "tail",
+      "as the lungs develop",
+      "the tail",
       "shrinks away"
     ],
     "tiles_subordinate_advanced": [
       "as",
+      "the",
       "lungs",
       "develop",
+      "the",
       "tail",
       "shrinks",
       "away"
     ],
-    "order_subordinate_beginner_1": "as lungs develop,tail,shrinks away",
-    "order_subordinate_1": "as,lungs,develop,tail,shrinks,away",
-    "order_subordinate_beginner_2": "tail,shrinks away,as lungs develop",
-    "order_subordinate_2": "tail,shrinks,away,as,lungs,develop"
+    "order_subordinate_beginner_1": "as the lungs develop,the tail,shrinks away",
+    "order_subordinate_1": "as,the,lungs,develop,the,tail,shrinks,away",
+    "order_subordinate_beginner_2": "the tail,shrinks away,as the lungs develop",
+    "order_subordinate_2": "the,tail,shrinks,away,as,the,lungs,develop"
   },
   {
     "text_segment": "Salamanders hatch as larvae with feathery gills on the outsides of their heads. Unlike tadpoles, the larvae already look much like small salamanders. Most lose their gills as they grow up and leave the water, but some salamanders keep their gills and live in water all their lives.",
@@ -1682,32 +1706,36 @@
     "question": "Describe reptile eggs",
     "topic": "new_life",
     "tiles_active": [
-      "shells",
+      "the shells",
       "keep",
-      "babies moist"
+      "the babies moist"
     ],
     "tiles_active_advanced": [
+      "the",
       "shells",
       "keep",
+      "the",
       "babies",
       "moist"
     ],
-    "order_active_beginner_1": "shells,keep,babies moist",
-    "order_active_1": "shells,keep,babies,moist",
+    "order_active_beginner_1": "the shells,keep,the babies moist",
+    "order_active_1": "the,shells,keep,the,babies,moist",
     "tiles_progressive": [
-      "shells",
+      "the shells",
       "are keeping",
-      "babies moist"
+      "the babies moist"
     ],
     "tiles_progressive_advanced": [
+      "the",
       "shells",
       "are",
       "keeping",
+      "the",
       "babies",
       "moist"
     ],
-    "order_progressive_beginner_1": "shells,are keeping,babies moist",
-    "order_progressive_1": "shells,are,keeping,babies,moist",
+    "order_progressive_beginner_1": "the shells,are keeping,the babies moist",
+    "order_progressive_1": "the,shells,are,keeping,the,babies,moist",
     "tiles_passive": [
       "reptile eggs",
       "are laid",
@@ -1752,38 +1780,41 @@
     "tiles_active": [
       "nest temperature",
       "decides",
-      "babies' sex"
+      "the babies' sex"
     ],
     "tiles_active_advanced": [
       "nest",
       "temperature",
       "decides",
+      "the",
       "babies'",
       "sex"
     ],
-    "order_active_beginner_1": "nest temperature,decides,babies' sex",
-    "order_active_1": "nest,temperature,decides,babies',sex",
+    "order_active_beginner_1": "nest temperature,decides,the babies' sex",
+    "order_active_1": "nest,temperature,decides,the,babies',sex",
     "tiles_progressive": [
       "nest temperature",
       "is deciding",
-      "babies' sex"
+      "the babies' sex"
     ],
     "tiles_progressive_advanced": [
       "nest",
       "temperature",
       "is",
       "deciding",
+      "the",
       "babies'",
       "sex"
     ],
-    "order_progressive_beginner_1": "nest temperature,is deciding,babies' sex",
-    "order_progressive_1": "nest,temperature,is,deciding,babies',sex",
+    "order_progressive_beginner_1": "nest temperature,is deciding,the babies' sex",
+    "order_progressive_1": "nest,temperature,is,deciding,the,babies',sex",
     "tiles_passive": [
-      "babies' sex",
+      "the babies' sex",
       "is decided",
       "by nest temperature"
     ],
     "tiles_passive_advanced": [
+      "the",
       "babies'",
       "sex",
       "is",
@@ -1792,8 +1823,8 @@
       "nest",
       "temperature"
     ],
-    "order_passive_beginner_1": "babies' sex,is decided,by nest temperature",
-    "order_passive_1": "babies',sex,is,decided,by,nest,temperature",
+    "order_passive_beginner_1": "the babies' sex,is decided,by nest temperature",
+    "order_passive_1": "the,babies',sex,is,decided,by,nest,temperature",
     "tiles_subordinate": [
       "because nest warmth decides sex",
       "one clutch",
@@ -1824,32 +1855,34 @@
     "tiles_active": [
       "females",
       "return",
-      "to home beaches"
+      "to their home beaches"
     ],
     "tiles_active_advanced": [
       "females",
       "return",
       "to",
+      "their",
       "home",
       "beaches"
     ],
-    "order_active_beginner_1": "females,return,to home beaches",
-    "order_active_1": "females,return,to,home,beaches",
+    "order_active_beginner_1": "females,return,to their home beaches",
+    "order_active_1": "females,return,to,their,home,beaches",
     "tiles_progressive": [
       "females",
       "are returning",
-      "to home beaches"
+      "to their home beaches"
     ],
     "tiles_progressive_advanced": [
       "females",
       "are",
       "returning",
       "to",
+      "their",
       "home",
       "beaches"
     ],
-    "order_progressive_beginner_1": "females,are returning,to home beaches",
-    "order_progressive_1": "females,are,returning,to,home,beaches",
+    "order_progressive_beginner_1": "females,are returning,to their home beaches",
+    "order_progressive_1": "females,are,returning,to,their,home,beaches",
     "tiles_passive": [
       "eggs",
       "are laid",
@@ -1866,63 +1899,68 @@
     "order_passive_beginner_1": "eggs,are laid,where mothers hatched",
     "order_passive_1": "eggs,are,laid,where,mothers,hatched",
     "tiles_subordinate": [
-      "because they may sense magnetism",
-      "turtles",
+      "because turtles may sense magnetism",
+      "they",
       "find their way"
     ],
     "tiles_subordinate_advanced": [
       "because",
-      "they",
+      "turtles",
       "may",
       "sense",
       "magnetism",
-      "turtles",
+      "they",
       "find",
       "their",
       "way"
     ],
-    "order_subordinate_beginner_1": "because they may sense magnetism,turtles,find their way",
-    "order_subordinate_1": "because,they,may,sense,magnetism,turtles,find,their,way",
-    "order_subordinate_beginner_2": "turtles,find their way,because they may sense magnetism",
-    "order_subordinate_2": "turtles,find,their,way,because,they,may,sense,magnetism"
+    "order_subordinate_beginner_1": "because turtles may sense magnetism,they,find their way",
+    "order_subordinate_1": "because,turtles,may,sense,magnetism,they,find,their,way",
+    "order_subordinate_beginner_2": "they,find their way,because turtles may sense magnetism",
+    "order_subordinate_2": "they,find,their,way,because,turtles,may,sense,magnetism"
   },
   {
     "text_segment": "A snake has a long backbone with hundreds of ribs. Strong muscles connect the ribs, the backbone, and the wide scales on its belly, called belly plates. By tightening these muscles in waves, a snake pushes its body against the ground and moves forward.",
     "question": "Explain how muscles move a snake",
     "topic": "how_snakes_move",
     "tiles_active": [
-      "muscles",
+      "the muscles",
       "push",
-      "snake forward"
+      "the snake forward"
     ],
     "tiles_active_advanced": [
+      "the",
       "muscles",
       "push",
+      "the",
       "snake",
       "forward"
     ],
-    "order_active_beginner_1": "muscles,push,snake forward",
-    "order_active_1": "muscles,push,snake,forward",
+    "order_active_beginner_1": "the muscles,push,the snake forward",
+    "order_active_1": "the,muscles,push,the,snake,forward",
     "tiles_progressive": [
-      "muscles",
+      "the muscles",
       "are pushing",
-      "snake forward"
+      "the snake forward"
     ],
     "tiles_progressive_advanced": [
+      "the",
       "muscles",
       "are",
       "pushing",
+      "the",
       "snake",
       "forward"
     ],
-    "order_progressive_beginner_1": "muscles,are pushing,snake forward",
-    "order_progressive_1": "muscles,are,pushing,snake,forward",
+    "order_progressive_beginner_1": "the muscles,are pushing,the snake forward",
+    "order_progressive_1": "the,muscles,are,pushing,the,snake,forward",
     "tiles_passive": [
-      "belly plates",
+      "the belly plates",
       "are moved",
       "by muscles"
     ],
     "tiles_passive_advanced": [
+      "the",
       "belly",
       "plates",
       "are",
@@ -1930,27 +1968,29 @@
       "by",
       "muscles"
     ],
-    "order_passive_beginner_1": "belly plates,are moved,by muscles",
-    "order_passive_1": "belly,plates,are,moved,by,muscles",
+    "order_passive_beginner_1": "the belly plates,are moved,by muscles",
+    "order_passive_1": "the,belly,plates,are,moved,by,muscles",
     "tiles_subordinate": [
-      "when muscles tighten in waves",
-      "snake",
+      "when the muscles tighten in waves",
+      "the snake",
       "moves forward"
     ],
     "tiles_subordinate_advanced": [
       "when",
+      "the",
       "muscles",
       "tighten",
       "in",
       "waves",
+      "the",
       "snake",
       "moves",
       "forward"
     ],
-    "order_subordinate_beginner_1": "when muscles tighten in waves,snake,moves forward",
-    "order_subordinate_1": "when,muscles,tighten,in,waves,snake,moves,forward",
-    "order_subordinate_beginner_2": "snake,moves forward,when muscles tighten in waves",
-    "order_subordinate_2": "snake,moves,forward,when,muscles,tighten,in,waves"
+    "order_subordinate_beginner_1": "when the muscles tighten in waves,the snake,moves forward",
+    "order_subordinate_1": "when,the,muscles,tighten,in,waves,the,snake,moves,forward",
+    "order_subordinate_beginner_2": "the snake,moves forward,when the muscles tighten in waves",
+    "order_subordinate_2": "the,snake,moves,forward,when,the,muscles,tighten,in,waves"
   },
   {
     "text_segment": "Snakes move in several ways. Most wriggle in S-shaped curves, pushing against bumps in the ground, while their belly scales catch so that they slide forward more easily than sideways. Heavy snakes can creep in a straight line, lifting and pulling their belly plates forward like a caterpillar. In tunnels, snakes bunch up and stretch out like an accordion. On loose sand, some rattlesnakes sidewind, throwing their bodies sideways in loops.",
@@ -2025,30 +2065,32 @@
     "question": "Explain how pit vipers find prey",
     "topic": "venomous_species",
     "tiles_active": [
-      "pits",
+      "the pits",
       "sense",
       "heat"
     ],
     "tiles_active_advanced": [
+      "the",
       "pits",
       "sense",
       "heat"
     ],
-    "order_active_beginner_1": "pits,sense,heat",
-    "order_active_1": "pits,sense,heat",
+    "order_active_beginner_1": "the pits,sense,heat",
+    "order_active_1": "the,pits,sense,heat",
     "tiles_progressive": [
-      "pits",
+      "the pits",
       "are sensing",
       "heat"
     ],
     "tiles_progressive_advanced": [
+      "the",
       "pits",
       "are",
       "sensing",
       "heat"
     ],
-    "order_progressive_beginner_1": "pits,are sensing,heat",
-    "order_progressive_1": "pits,are,sensing,heat",
+    "order_progressive_beginner_1": "the pits,are sensing,heat",
+    "order_progressive_1": "the,pits,are,sensing,heat",
     "tiles_passive": [
       "warm mice",
       "are found",
@@ -2065,12 +2107,13 @@
     "order_passive_beginner_1": "warm mice,are found,in darkness",
     "order_passive_1": "warm,mice,are,found,in,darkness",
     "tiles_subordinate": [
-      "because pits sense heat",
+      "because the pits sense heat",
       "vipers",
       "find mice at night"
     ],
     "tiles_subordinate_advanced": [
       "because",
+      "the",
       "pits",
       "sense",
       "heat",
@@ -2080,10 +2123,10 @@
       "at",
       "night"
     ],
-    "order_subordinate_beginner_1": "because pits sense heat,vipers,find mice at night",
-    "order_subordinate_1": "because,pits,sense,heat,vipers,find,mice,at,night",
-    "order_subordinate_beginner_2": "vipers,find mice at night,because pits sense heat",
-    "order_subordinate_2": "vipers,find,mice,at,night,because,pits,sense,heat"
+    "order_subordinate_beginner_1": "because the pits sense heat,vipers,find mice at night",
+    "order_subordinate_1": "because,the,pits,sense,heat,vipers,find,mice,at,night",
+    "order_subordinate_beginner_2": "vipers,find mice at night,because the pits sense heat",
+    "order_subordinate_2": "vipers,find,mice,at,night,because,the,pits,sense,heat"
   },
   {
     "text_segment": "Rattlesnakes are pit vipers with a rattle at the tip of the tail, made of loose, hollow segments. When a rattlesnake shakes it, the buzzing warns large animals to keep away. The eastern diamondback of the southeastern pine lands is the largest venomous snake in North America. The western diamondback lives in the Southwest, and the timber rattlesnake lives in eastern forests.",
@@ -2133,7 +2176,7 @@
     "order_passive_1": "large,animals,are,warned,by,rattles",
     "tiles_subordinate": [
       "when rattlesnakes shake their tails",
-      "buzzing",
+      "the buzzing",
       "warns animals away"
     ],
     "tiles_subordinate_advanced": [
@@ -2142,15 +2185,16 @@
       "shake",
       "their",
       "tails",
+      "the",
       "buzzing",
       "warns",
       "animals",
       "away"
     ],
-    "order_subordinate_beginner_1": "when rattlesnakes shake their tails,buzzing,warns animals away",
-    "order_subordinate_1": "when,rattlesnakes,shake,their,tails,buzzing,warns,animals,away",
-    "order_subordinate_beginner_2": "buzzing,warns animals away,when rattlesnakes shake their tails",
-    "order_subordinate_2": "buzzing,warns,animals,away,when,rattlesnakes,shake,their,tails"
+    "order_subordinate_beginner_1": "when rattlesnakes shake their tails,the buzzing,warns animals away",
+    "order_subordinate_1": "when,rattlesnakes,shake,their,tails,the,buzzing,warns,animals,away",
+    "order_subordinate_beginner_2": "the buzzing,warns animals away,when rattlesnakes shake their tails",
+    "order_subordinate_2": "the,buzzing,warns,animals,away,when,rattlesnakes,shake,their,tails"
   },
   {
     "text_segment": "Copperheads have tan bodies crossed with bands shaped like hourglasses, and they blend into dead leaves in eastern woods. Cottonmouths, also called water moccasins, live in southeastern swamps and streams. When threatened, a cottonmouth opens its mouth wide to show the white inside, which gives the snake its name.",
@@ -2337,7 +2381,7 @@
     "order_passive_1": "venom,is,carried,along,tooth,grooves",
     "tiles_subordinate": [
       "although its venom is real",
-      "Gila monster",
+      "the Gila monster",
       "rarely bites people"
     ],
     "tiles_subordinate_advanced": [
@@ -2346,16 +2390,17 @@
       "venom",
       "is",
       "real",
+      "the",
       "Gila",
       "monster",
       "rarely",
       "bites",
       "people"
     ],
-    "order_subordinate_beginner_1": "although its venom is real,Gila monster,rarely bites people",
-    "order_subordinate_1": "although,its,venom,is,real,Gila,monster,rarely,bites,people",
-    "order_subordinate_beginner_2": "Gila monster,rarely bites people,although its venom is real",
-    "order_subordinate_2": "Gila,monster,rarely,bites,people,although,its,venom,is,real"
+    "order_subordinate_beginner_1": "although its venom is real,the Gila monster,rarely bites people",
+    "order_subordinate_1": "although,its,venom,is,real,the,Gila,monster,rarely,bites,people",
+    "order_subordinate_beginner_2": "the Gila monster,rarely bites people,although its venom is real",
+    "order_subordinate_2": "the,Gila,monster,rarely,bites,people,although,its,venom,is,real"
   },
   {
     "text_segment": "If someone is bitten by a venomous snake, stay calm, move away from the snake, and call for emergency help at once. Keep the person still and remove rings or tight clothing near the bite, because it may swell. Do not cut the bite, try to suck out venom, apply ice, or use a tight band. The treatment that works is antivenom, given at a hospital.",
@@ -2428,7 +2473,7 @@
     "tiles_active": [
       "reptiles",
       "move",
-      "between warm and cool"
+      "between warm and cool spots"
     ],
     "tiles_active_advanced": [
       "reptiles",
@@ -2436,14 +2481,15 @@
       "between",
       "warm",
       "and",
-      "cool"
+      "cool",
+      "spots"
     ],
-    "order_active_beginner_1": "reptiles,move,between warm and cool",
-    "order_active_1": "reptiles,move,between,warm,and,cool",
+    "order_active_beginner_1": "reptiles,move,between warm and cool spots",
+    "order_active_1": "reptiles,move,between,warm,and,cool,spots",
     "tiles_progressive": [
       "reptiles",
       "are moving",
-      "between warm and cool"
+      "between warm and cool spots"
     ],
     "tiles_progressive_advanced": [
       "reptiles",
@@ -2452,10 +2498,11 @@
       "between",
       "warm",
       "and",
-      "cool"
+      "cool",
+      "spots"
     ],
-    "order_progressive_beginner_1": "reptiles,are moving,between warm and cool",
-    "order_progressive_1": "reptiles,are,moving,between,warm,and,cool",
+    "order_progressive_beginner_1": "reptiles,are moving,between warm and cool spots",
+    "order_progressive_1": "reptiles,are,moving,between,warm,and,cool,spots",
     "tiles_passive": [
       "enclosures",
       "are given",
@@ -2591,36 +2638,39 @@
     "tiles_passive": [
       "chlorine",
       "is removed",
-      "from water"
+      "from the water"
     ],
     "tiles_passive_advanced": [
       "chlorine",
       "is",
       "removed",
       "from",
+      "the",
       "water"
     ],
-    "order_passive_beginner_1": "chlorine,is removed,from water",
-    "order_passive_1": "chlorine,is,removed,from,water",
+    "order_passive_beginner_1": "chlorine,is removed,from the water",
+    "order_passive_1": "chlorine,is,removed,from,the,water",
     "tiles_subordinate": [
-      "because skin absorbs everything",
-      "water",
+      "because the skin absorbs everything",
+      "the water",
       "must be clean"
     ],
     "tiles_subordinate_advanced": [
       "because",
+      "the",
       "skin",
       "absorbs",
       "everything",
+      "the",
       "water",
       "must",
       "be",
       "clean"
     ],
-    "order_subordinate_beginner_1": "because skin absorbs everything,water,must be clean",
-    "order_subordinate_1": "because,skin,absorbs,everything,water,must,be,clean",
-    "order_subordinate_beginner_2": "water,must be clean,because skin absorbs everything",
-    "order_subordinate_2": "water,must,be,clean,because,skin,absorbs,everything"
+    "order_subordinate_beginner_1": "because the skin absorbs everything,the water,must be clean",
+    "order_subordinate_1": "because,the,skin,absorbs,everything,the,water,must,be,clean",
+    "order_subordinate_beginner_2": "the water,must be clean,because the skin absorbs everything",
+    "order_subordinate_2": "the,water,must,be,clean,because,the,skin,absorbs,everything"
   },
   {
     "text_segment": "Always wash your hands after handling a reptile or amphibian, because many carry germs that can make people sick. When a study is over, an animal taken from the wild should go back to the exact place it was found, or to a caretaker approved by an expert. Pet reptiles and amphibians must never be released into the wild.",
@@ -2629,30 +2679,32 @@
     "tiles_active": [
       "you",
       "wash",
-      "hands afterward"
+      "your hands afterward"
     ],
     "tiles_active_advanced": [
       "you",
       "wash",
+      "your",
       "hands",
       "afterward"
     ],
-    "order_active_beginner_1": "you,wash,hands afterward",
-    "order_active_1": "you,wash,hands,afterward",
+    "order_active_beginner_1": "you,wash,your hands afterward",
+    "order_active_1": "you,wash,your,hands,afterward",
     "tiles_progressive": [
       "you",
       "are washing",
-      "hands afterward"
+      "your hands afterward"
     ],
     "tiles_progressive_advanced": [
       "you",
       "are",
       "washing",
+      "your",
       "hands",
       "afterward"
     ],
-    "order_progressive_beginner_1": "you,are washing,hands afterward",
-    "order_progressive_1": "you,are,washing,hands,afterward",
+    "order_progressive_beginner_1": "you,are washing,your hands afterward",
+    "order_progressive_1": "you,are,washing,your,hands,afterward",
     "tiles_passive": [
       "wild animals",
       "are returned",
@@ -2672,24 +2724,25 @@
     "order_passive_beginner_1": "wild animals,are returned,to where they were found",
     "order_passive_1": "wild,animals,are,returned,to,where,they,were,found",
     "tiles_subordinate": [
-      "when studies end",
+      "when a study ends",
       "wild animals",
       "go back home"
     ],
     "tiles_subordinate_advanced": [
       "when",
-      "studies",
-      "end",
+      "a",
+      "study",
+      "ends",
       "wild",
       "animals",
       "go",
       "back",
       "home"
     ],
-    "order_subordinate_beginner_1": "when studies end,wild animals,go back home",
-    "order_subordinate_1": "when,studies,end,wild,animals,go,back,home",
-    "order_subordinate_beginner_2": "wild animals,go back home,when studies end",
-    "order_subordinate_2": "wild,animals,go,back,home,when,studies,end"
+    "order_subordinate_beginner_1": "when a study ends,wild animals,go back home",
+    "order_subordinate_1": "when,a,study,ends,wild,animals,go,back,home",
+    "order_subordinate_beginner_2": "wild animals,go back home,when a study ends",
+    "order_subordinate_2": "wild,animals,go,back,home,when,a,study,ends"
   },
   {
     "text_segment": "On warm, wet nights in spring, male frogs and toads call to attract females. Each species has its own call, so females can find males of their own kind even in a crowded pond.",
@@ -2809,22 +2862,24 @@
     "order_passive_beginner_1": "calls,are made louder,by vocal sacs",
     "order_passive_1": "calls,are,made,louder,by,vocal,sacs",
     "tiles_subordinate": [
-      "as sacs swell",
-      "calls",
+      "as the sacs swell",
+      "the calls",
       "grow louder"
     ],
     "tiles_subordinate_advanced": [
       "as",
+      "the",
       "sacs",
       "swell",
+      "the",
       "calls",
       "grow",
       "louder"
     ],
-    "order_subordinate_beginner_1": "as sacs swell,calls,grow louder",
-    "order_subordinate_1": "as,sacs,swell,calls,grow,louder",
-    "order_subordinate_beginner_2": "calls,grow louder,as sacs swell",
-    "order_subordinate_2": "calls,grow,louder,as,sacs,swell"
+    "order_subordinate_beginner_1": "as the sacs swell,the calls,grow louder",
+    "order_subordinate_1": "as,the,sacs,swell,the,calls,grow,louder",
+    "order_subordinate_beginner_2": "the calls,grow louder,as the sacs swell",
+    "order_subordinate_2": "the,calls,grow,louder,as,the,sacs,swell"
   },
   {
     "text_segment": "You can learn frogs by ear. Spring peepers make a high, sharp peep. American toads give a long, musical trill. Bullfrogs, the largest frogs in North America, make a deep \"jug-o-rum.\" The famous \"ribbit\" heard in movies is the call of the Pacific chorus frog.",
@@ -3013,7 +3068,7 @@
     "tiles_subordinate": [
       "because snakes shed often",
       "rattles",
-      "do not show age"
+      "do not show a snake's age"
     ],
     "tiles_subordinate_advanced": [
       "because",
@@ -3024,12 +3079,14 @@
       "do",
       "not",
       "show",
+      "a",
+      "snake's",
       "age"
     ],
-    "order_subordinate_beginner_1": "because snakes shed often,rattles,do not show age",
-    "order_subordinate_1": "because,snakes,shed,often,rattles,do,not,show,age",
-    "order_subordinate_beginner_2": "rattles,do not show age,because snakes shed often",
-    "order_subordinate_2": "rattles,do,not,show,age,because,snakes,shed,often"
+    "order_subordinate_beginner_1": "because snakes shed often,rattles,do not show a snake's age",
+    "order_subordinate_1": "because,snakes,shed,often,rattles,do,not,show,a,snake's,age",
+    "order_subordinate_beginner_2": "rattles,do not show a snake's age,because snakes shed often",
+    "order_subordinate_2": "rattles,do,not,show,a,snake's,age,because,snakes,shed,often"
   },
   {
     "text_segment": "Snakes do not really unhinge their jaws; stretchy tissue lets the jaw open wide. And milk snakes do not drink milk from cows, as an old story claimed. They were probably seen in barns hunting mice.",
@@ -3038,17 +3095,18 @@
     "tiles_active": [
       "stretchy tissue",
       "opens",
-      "jaws wide"
+      "the jaws wide"
     ],
     "tiles_active_advanced": [
       "stretchy",
       "tissue",
       "opens",
+      "the",
       "jaws",
       "wide"
     ],
-    "order_active_beginner_1": "stretchy tissue,opens,jaws wide",
-    "order_active_1": "stretchy,tissue,opens,jaws,wide",
+    "order_active_beginner_1": "stretchy tissue,opens,the jaws wide",
+    "order_active_1": "stretchy,tissue,opens,the,jaws,wide",
     "tiles_progressive": [
       "milk snakes",
       "were hunting",
@@ -3066,11 +3124,12 @@
     "order_progressive_beginner_1": "milk snakes,were hunting,mice in barns",
     "order_progressive_1": "milk,snakes,were,hunting,mice,in,barns",
     "tiles_passive": [
-      "jaws",
+      "the jaws",
       "are opened wide",
       "by stretchy tissue"
     ],
     "tiles_passive_advanced": [
+      "the",
       "jaws",
       "are",
       "opened",
@@ -3079,11 +3138,11 @@
       "stretchy",
       "tissue"
     ],
-    "order_passive_beginner_1": "jaws,are opened wide,by stretchy tissue",
-    "order_passive_1": "jaws,are,opened,wide,by,stretchy,tissue",
+    "order_passive_beginner_1": "the jaws,are opened wide,by stretchy tissue",
+    "order_passive_1": "the,jaws,are,opened,wide,by,stretchy,tissue",
     "tiles_subordinate": [
       "although old stories said so",
-      "these snakes",
+      "milk snakes",
       "never drink milk"
     ],
     "tiles_subordinate_advanced": [
@@ -3092,16 +3151,16 @@
       "stories",
       "said",
       "so",
-      "these",
+      "milk",
       "snakes",
       "never",
       "drink",
       "milk"
     ],
-    "order_subordinate_beginner_1": "although old stories said so,these snakes,never drink milk",
-    "order_subordinate_1": "although,old,stories,said,so,these,snakes,never,drink,milk",
-    "order_subordinate_beginner_2": "these snakes,never drink milk,although old stories said so",
-    "order_subordinate_2": "these,snakes,never,drink,milk,although,old,stories,said,so"
+    "order_subordinate_beginner_1": "although old stories said so,milk snakes,never drink milk",
+    "order_subordinate_1": "although,old,stories,said,so,milk,snakes,never,drink,milk",
+    "order_subordinate_beginner_2": "milk snakes,never drink milk,although old stories said so",
+    "order_subordinate_2": "milk,snakes,never,drink,milk,although,old,stories,said,so"
   },
   {
     "text_segment": "When the eastern hognose snake is threatened, it flattens its neck and hisses. If that fails, it rolls onto its back, opens its mouth, and plays dead. If someone turns it right side up, it rolls onto its back again, as if a dead snake had to lie belly up.",
@@ -3150,22 +3209,23 @@
     "order_passive_1": "threats,are,met,with,hissing",
     "tiles_subordinate": [
       "if hissing fails",
-      "hognose snake",
+      "the hognose snake",
       "rolls over"
     ],
     "tiles_subordinate_advanced": [
       "if",
       "hissing",
       "fails",
+      "the",
       "hognose",
       "snake",
       "rolls",
       "over"
     ],
-    "order_subordinate_beginner_1": "if hissing fails,hognose snake,rolls over",
-    "order_subordinate_1": "if,hissing,fails,hognose,snake,rolls,over",
-    "order_subordinate_beginner_2": "hognose snake,rolls over,if hissing fails",
-    "order_subordinate_2": "hognose,snake,rolls,over,if,hissing,fails"
+    "order_subordinate_beginner_1": "if hissing fails,the hognose snake,rolls over",
+    "order_subordinate_1": "if,hissing,fails,the,hognose,snake,rolls,over",
+    "order_subordinate_beginner_2": "the hognose snake,rolls over,if hissing fails",
+    "order_subordinate_2": "the,hognose,snake,rolls,over,if,hissing,fails"
   },
   {
     "text_segment": "Wood frogs survive winter by freezing. Much of the water in their bodies turns to ice, and their hearts stop beating. Sugar in their cells keeps the cells from being destroyed. In spring they thaw out and hop away.",
